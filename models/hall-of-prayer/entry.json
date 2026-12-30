@@ -1,0 +1,17 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "hall-of-prayer",
+  "kind": "study",
+  "revision": 1,
+  "city": "Beijing",
+  "country": "China",
+  "view": [
+    0.43,
+    0.28
+  ],
+  "license": "MIT",
+  "authors": [
+    "EveryLandmark contributors"
+  ],
+  "keys": []
+}

@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "United States Capitol",
+  "height": 88,
+  "signature": "A ribbed white dome rises over three projecting porticos and two long wings.",
+  "sources": [
+    "https://www.aoc.gov/explore-capitol-campus/buildings-grounds/capitol-building/capitol-dome",
+    "https://www.wikidata.org/wiki/Q54109"
+  ],
+  "estimates": [
+    "Independent visual study in metres. Do not use for measurements or navigation.",
+    "Proportions, finishes and ornamental details are simplified. The study has no surveyed placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 29376,
+      "bytes": 2119892,
+      "sha256": "7d901c0f07095262547ee5952c84379fc1d6802d788e40d59ce76cc66fb250fc",
+      "min": [
+        -126.4000015258789,
+        0,
+        -44
+      ],
+      "max": [
+        126.4000015258789,
+        88,
+        44
+      ]
+    },
+    "far": {
+      "triangles": 10696,
+      "bytes": 773068,
+      "sha256": "19be21639a8784730bfa812810d7d1f73dddaeab98bccb00c5ee7cec31edeac2",
+      "min": [
+        -126.4000015258789,
+        0,
+        -44
+      ],
+      "max": [
+        126.4000015258789,
+        88,
+        44
+      ]
+    }
+  }
+}

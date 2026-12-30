@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Bell Tower of Xi’an",
+  "height": 36,
+  "signature": "Three flared jade roofs above a brick base with open cross passages.",
+  "sources": [
+    "https://en.xa.gov.cn/CultureTravel/Attractions/1691691501245550594.html",
+    "https://www.wikidata.org/wiki/Q1151087"
+  ],
+  "estimates": [
+    "Independent visual study in metres. Do not use for measurements or navigation.",
+    "Proportions, finishes and ornamental details are simplified. The study has no surveyed placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 5780,
+      "bytes": 421592,
+      "sha256": "0dd3b24da05fa7face4e5ca785bf726f0f3948d6dc4440188da101604b2b401c",
+      "min": [
+        -18,
+        0,
+        -18
+      ],
+      "max": [
+        18,
+        36,
+        18
+      ]
+    },
+    "far": {
+      "triangles": 2324,
+      "bytes": 172076,
+      "sha256": "033ebef45d4e0ce152f312355218114871e71c2a743310c42009688d2e290c6e",
+      "min": [
+        -18,
+        0,
+        -18
+      ],
+      "max": [
+        18,
+        36,
+        18
+      ]
+    }
+  }
+}

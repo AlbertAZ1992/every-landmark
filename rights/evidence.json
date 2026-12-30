@@ -1,0 +1,725 @@
+{
+  "belem-tower": {
+    "digest": "14a6fe2dbe78ac4677be57f692a24f20871f20a88589cf5c2785529f098b3868",
+    "qid": "Q215003",
+    "checked": "2026-12-30",
+    "facts": {
+      "name": "Belém Tower",
+      "inception": [
+        1515
+      ],
+      "opened": [],
+      "countries": [
+        "Q45"
+      ],
+      "architects": [
+        {
+          "id": "Q2885210",
+          "name": "Francisco de Arruda",
+          "human": true,
+          "died": [
+            1547
+          ]
+        }
+      ]
+    },
+    "route": "download",
+    "note": "The heritage authority dates construction to 1514–20. The imported start date is 1515. Review Francisco de Arruda’s bastion and turrets separately from later restoration details.",
+    "source": "https://www.patrimoniocultural.gov.pt/pat_mun/torre-de-belem/",
+    "additional": [
+      "https://www.trienaldelisboa.com/ohl/en/espaco/torre-de-belem/",
+      "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475-67089784",
+      "https://whc.unesco.org/en/list/263/",
+      "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475-214566505"
+    ]
+  },
+  "blue-mosque": {
+    "digest": "012deb34731e1c22aead7c1a6814efc59d4db4b8e0a5c221536be3203a59709a",
+    "qid": "Q80541",
+    "checked": "2026-12-30",
+    "facts": {
+      "name": "Sultan Ahmed Mosque",
+      "inception": [
+        1609
+      ],
+      "opened": [
+        1616
+      ],
+      "countries": [
+        "Q43"
+      ],
+      "architects": [
+        {
+          "id": "Q2533343",
+          "name": "Sedefkar Mehmed Ağa",
+          "human": true,
+          "died": [
+            1617
+          ]
+        }
+      ]
+    },
+    "route": "download",
+    "note": "The 1609–16 complex by Sedefkar Mehmed Ağa supplies the silhouette. Six minarets and stacked domes only. No tile reproductions or calligraphy. Check the historic exterior and the Turkish term guidance.",
+    "source": "https://www.ktb.gov.tr/EN-113785/sultanahmet-blue-mosque.html",
+    "additional": [
+      "https://telifhaklari.ktb.gov.tr/TR-332373/telif-hakki-kac-yil-sureyle-korunur.html",
+      "https://www.wipo.int/wipolex/en/legislation/details/17020",
+      "https://teftis.ktb.gov.tr/TR-263866/muzelerle-muzelere-bagli-birimlerde-ve-orenyerlerindeki-kultur-varliklarinin-film-ve-fotograflarinin-cekilmesi-mulaj-ve-kopyalarinin-cikarilmasi-hakkinda-yonetmelik.html",
+      "https://www.diyanet.gov.tr/tr-TR/Kurumsal/Detay/35412/cumhurbaskani-erdogan-sultanahmet-camiinin-acilisini-gerceklestirdi"
+    ]
+  },
+  "brandenburg-gate": {
+    "digest": "e7b7ebb1cb2c70e7da7ae4095c703879629bfc359906acc60764447ad8819453",
+    "checked": "2026-12-30",
+    "route": "download",
+    "source": "https://www.berlin.de/en/attractions-and-sights/3560266-3104052-brandenburg-gate.en.html",
+    "additional": [
+      "https://www.gesetze-im-internet.de/urhg/__64.html",
+      "https://www.berlin.de/museum/3109434-2926344-gipsformerei.html"
+    ],
+    "note": "Langhans’s 1788–91 gate. The rooftop group is reduced to abstract blocks, without a cast, reliefs or insignia.",
+    "qid": "Q82425",
+    "facts": {
+      "name": "Brandenburg Gate",
+      "inception": [
+        1791
+      ],
+      "opened": [
+        1791
+      ],
+      "countries": [
+        "Q183",
+        "Q16957",
+        "Q1206012",
+        "Q27306"
+      ],
+      "architects": [
+        {
+          "id": "Q313181",
+          "name": "Carl Gotthard Langhans",
+          "human": true,
+          "died": [
+            1808
+          ]
+        },
+        {
+          "id": "Q72120",
+          "name": "Heinrich Strack",
+          "human": true,
+          "died": [
+            1880
+          ]
+        }
+      ],
+      "websites": [
+        "https://www.brandenburg-gate.de/"
+      ]
+    }
+  },
+  "brooklyn-bridge": {
+    "digest": "7ed7cf5b1e0ccbb2f907e8d89d6467cb245bd0353c8b12c020d695ab1a1bd111",
+    "checked": "2026-12-30",
+    "route": "download",
+    "source": "https://www.nyc.gov/html/dot/html/infrastructure/brooklyn-bridge.shtml",
+    "additional": [
+      "https://copyright.gov/help/faq/faq-protect.html",
+      "https://www.copyright.gov/circs/circ41.pdf",
+      "https://www.nyc.gov/html/dot/downloads/pdf/dot_bridgereport2025.pdf#page=17"
+    ],
+    "note": "An independent model of the 1883 crossing. Only the central span and abbreviated approaches are shown. No engineering sheets or logos.",
+    "qid": "Q125006",
+    "facts": {
+      "name": "Brooklyn Bridge",
+      "inception": [],
+      "opened": [
+        1883
+      ],
+      "countries": [
+        "Q30"
+      ],
+      "architects": [
+        {
+          "id": "Q77237",
+          "name": "John Augustus Roebling",
+          "human": true,
+          "died": [
+            1869
+          ]
+        }
+      ],
+      "websites": []
+    }
+  },
+  "cape-hatteras-light": {
+    "digest": "9512eb23db9a86bc12d52221cb913d5b3448d9362d1dc253d72b2d9386cb0908",
+    "checked": "2026-12-30",
+    "route": "download",
+    "source": "https://www.nps.gov/places/cape-hatteras-light-station.htm",
+    "additional": [
+      "https://www.copyright.gov/title37/202/37cfr202-11.html",
+      "https://www.copyright.gov/circs/circ41.pdf"
+    ],
+    "note": "This study depicts the nineteenth-century daymark and lantern. No modern visitor buildings or park insignia.",
+    "qid": "Q2508238",
+    "facts": {
+      "name": "Cape Hatteras Lighthouse",
+      "inception": [
+        1870
+      ],
+      "opened": [],
+      "countries": [
+        "Q30"
+      ],
+      "architects": [],
+      "websites": []
+    }
+  },
+  "castillo-san-marcos": {
+    "digest": "c2663797b0382d05205aa1cccd7300e04bd12cab594aa404d41a690d174fba57",
+    "checked": "2026-12-30",
+    "route": "download",
+    "source": "https://www.nps.gov/casa/learn/historyculture/construction.htm",
+    "additional": [
+      "https://www.copyright.gov/title37/202/37cfr202-11.html",
+      "https://www.nps.gov/npgallery/GetAsset/e518cd67-f4cb-432a-b38c-f263be0d7e7e#page=2",
+      "https://www.copyright.gov/circs/circ41.pdf"
+    ],
+    "note": "The Spanish colonial fort is shown with simplified bastions and a watch turret. No park signage, artwork or modern exhibits.",
+    "qid": "Q101094405",
+    "facts": {
+      "name": "Castillo de San Marcos",
+      "inception": [
+        1695
+      ],
+      "opened": [],
+      "countries": [
+        "Q30"
+      ],
+      "architects": [],
+      "websites": []
+    }
+  },
+  "cologne-cathedral": {
+    "digest": "0f3897d57a3845cd8fb59b5caae094b2073f1b35d4d6a59d178dc50fa9d7295e",
+    "checked": "2026-12-30",
+    "route": "download",
+    "source": "https://whc.unesco.org/en/list/292/",
+    "additional": [
+      "https://www.gesetze-im-internet.de/urhg/__64.html",
+      "https://www.koelner-dom.de/erleben/geschichte"
+    ],
+    "note": "The study follows the skyline completed in 1880. It omits stained glass, figural portals and contemporary fittings.",
+    "qid": "Q4176",
+    "facts": {
+      "name": "Cologne Cathedral",
+      "inception": [
+        1248
+      ],
+      "opened": [
+        1880
+      ],
+      "countries": [
+        "Q183"
+      ],
+      "architects": [],
+      "websites": []
+    }
+  },
+  "eiffel-tower": {
+    "digest": "0cfb96e85d283dfbb1e1c12cd377aaee0349ad45c4602a5db7c50bc564e217d6",
+    "qid": "Q243",
+    "checked": "2026-12-30",
+    "facts": {
+      "name": "Eiffel Tower",
+      "inception": [
+        1887
+      ],
+      "opened": [
+        1889
+      ],
+      "countries": [
+        "Q142"
+      ],
+      "architects": [
+        {
+          "id": "Q778243",
+          "name": "Stéphen Sauvestre",
+          "human": true,
+          "died": [
+            1919
+          ]
+        }
+      ]
+    },
+    "route": "download",
+    "note": "The 1889 ironwork is modeled with original beams and arches. Check the design term, including Koechlin (d. 1946). Exclude lighting and logos. Daytime photo guidance alone does not cover a mesh.",
+    "source": "https://www.toureiffel.paris/en/business/use-image-of-eiffel-tower",
+    "additional": [
+      "https://www.toureiffel.paris/en/news/history-and-culture/maurice-koechlin-engineer-without-whom-tower-would-not-exist",
+      "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006278937/2026-02-19",
+      "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006278937/2026-06-26",
+      "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006278938",
+      "https://www.courdecassation.fr/decision/6079430e9ba5988459c411c2"
+    ]
+  },
+  "elizabeth-tower": {
+    "digest": "24d9c5232a4d3d83ab4000fe55f851d56e2838e4a0085853792591a25802cb13",
+    "qid": "Q41225",
+    "checked": "2026-12-30",
+    "facts": {
+      "name": "Big Ben",
+      "inception": [
+        1843,
+        1858
+      ],
+      "opened": [],
+      "countries": [
+        "Q145"
+      ],
+      "architects": [
+        {
+          "id": "Q313288",
+          "name": "Augustus Pugin",
+          "human": true,
+          "died": [
+            1852
+          ]
+        },
+        {
+          "id": "Q552584",
+          "name": "Charles Barry",
+          "human": true,
+          "died": [
+            1860
+          ]
+        }
+      ]
+    },
+    "route": "download",
+    "note": "Parliament credits Barry and Pugin for the 1859 clock tower. Review the historic silhouette and generic dial against the UK term. No parliamentary emblem or downloaded dial artwork.",
+    "source": "https://www.parliament.uk/about/living-heritage/building/palace/big-ben/building-clock-tower/designing-a-new-palace-of-westminster/",
+    "additional": [
+      "https://www.parliament.uk/about/living-heritage/building/palace/architecture/palacestructure/the-architects/",
+      "https://www.parliament.uk/about/living-heritage/building/palace/big-ben/building-clock-tower/key-dates-/",
+      "https://www.gov.uk/copyright/how-long-copyright-lasts",
+      "https://www.legislation.gov.uk/ukpga/1988/48/section/12"
+    ]
+  },
+  "flatiron": {
+    "digest": "3cefc122ee217840719427efb8b0b26b05761c117eedd641c1e5c3bd709950f5",
+    "checked": "2026-12-30",
+    "route": "download",
+    "source": "https://s-media.nyc.gov/agencies/lpc/lp/0219.pdf#page=1",
+    "additional": [
+      "https://www.copyright.gov/title37/202/37cfr202-11.html",
+      "https://www.copyright.gov/circs/circ41.pdf"
+    ],
+    "note": "The 1902 building’s triangular mass and cornice are modeled without shopfronts, signage or later alterations.",
+    "qid": "Q220728",
+    "facts": {
+      "name": "Flatiron Building",
+      "inception": [
+        1902
+      ],
+      "opened": [
+        1930
+      ],
+      "countries": [
+        "Q30"
+      ],
+      "architects": [
+        {
+          "id": "Q316639",
+          "name": "Daniel Burnham",
+          "human": true,
+          "died": [
+            1912
+          ]
+        }
+      ],
+      "websites": []
+    }
+  },
+  "giant-wild-goose": {
+    "digest": "0e529c9db8fee6070d1e418dbb323416dfd26f683ebbfb70e580db09b1301bda",
+    "checked": "2026-12-30",
+    "route": "download",
+    "source": "https://xadfz.xa.gov.cn/xadq/rwxa/1802954373708996609.html",
+    "additional": [
+      "https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html",
+      "https://wwj.beijing.gov.cn/bjww/362760/362767/556574/556607/wwzpdbsyjbhxf/556998/index.html"
+    ],
+    "note": "Xi’an dates the pagoda to 652 and describes seven tiers. The imported lead says 648. Use the municipal description for the tower and check later rebuilding separately. The model omits the modern plaza and statues.",
+    "qid": "Q1047061",
+    "facts": {
+      "name": "Giant Wild Goose Pagoda",
+      "inception": [
+        648
+      ],
+      "opened": [],
+      "countries": [
+        "Q148"
+      ],
+      "architects": [],
+      "websites": []
+    }
+  },
+  "hall-of-prayer": {
+    "digest": "11add5e0b748feca3eab79f564c2dcf5c79e529fca8fe818b78d35f8a9c93039",
+    "checked": "2026-12-30",
+    "route": "download",
+    "source": "https://gygl.beijing.gov.cn/whgy/whgy_wsgc/201912/t20191206_885769.html",
+    "additional": [
+      "https://english.beijing.gov.cn/specials/parktours/guidevisitors/templeofheaven/mustsee/202301/t20230112_2897330.html",
+      "https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html",
+      "https://gygl.beijing.gov.cn/mlgy/mlgy_gyjg01/201912/t20191211_1048233.html",
+      "https://wwj.beijing.gov.cn/bjww/362760/362767/556574/556607/wwzpdbsyjbhxf/556998/index.html",
+      "https://www.mct.gov.cn/whzx/tpxw/200604/t20060430_828301.htm"
+    ],
+    "note": "Beijing’s park authority describes a round hall with three blue roof tiers. Check the rebuilt exterior separately from painted decoration. The study uses plain tiles and symbolic railings."
+  },
+  "independence-hall": {
+    "digest": "0dfb3149b3ce3085615fb19919cfc86820081e06e67249effa8a03fd17de5cba",
+    "checked": "2026-12-30",
+    "route": "download",
+    "source": "https://www.nps.gov/places/steeple-of-independence-hall.htm",
+    "additional": [
+      "https://www.copyright.gov/title37/202/37cfr202-11.html",
+      "https://www.nps.gov/inde/learn/historyculture/tower-faqs.htm",
+      "https://www.copyright.gov/circs/circ41.pdf"
+    ],
+    "note": "The 1828 Strickland steeple and historic facade are abstracted. No replicas of the bell, seals or dials.",
+    "qid": "Q390028",
+    "facts": {
+      "name": "Independence Hall",
+      "inception": [
+        1753
+      ],
+      "opened": [],
+      "countries": [
+        "Q30"
+      ],
+      "architects": [
+        {
+          "id": "Q5339932",
+          "name": "Edmund Woolley",
+          "human": true,
+          "died": [
+            1771
+          ]
+        },
+        {
+          "id": "Q4757224",
+          "name": "Andrew Hamilton",
+          "human": true,
+          "died": [
+            1741
+          ]
+        },
+        {
+          "id": "Q1132047",
+          "name": "William Strickland",
+          "human": true,
+          "died": [
+            1854
+          ]
+        },
+        {
+          "id": "Q956665",
+          "name": "Robert Mills",
+          "human": true,
+          "died": [
+            1855
+          ]
+        }
+      ],
+      "websites": [
+        "https://www.nps.gov/inde/planyourvisit/independencehall.htm"
+      ]
+    }
+  },
+  "lincoln-memorial": {
+    "digest": "22f6cf37bfbad03f29a2ca342ab2cfa5bda9185f1bc3db626a116108ab6b6358",
+    "checked": "2026-12-30",
+    "route": "download",
+    "source": "https://www.nps.gov/linc/learn/historyculture/lincoln-memorial-building-statistics.htm",
+    "additional": [
+      "https://www.copyright.gov/title37/202/37cfr202-11.html",
+      "https://www.nps.gov/linc/learn/historyculture/exterior-features.htm",
+      "https://www.copyright.gov/circs/circ41.pdf"
+    ],
+    "note": "Henry Bacon’s 1922 exterior. This study omits the seated sculpture, murals and inscriptions.",
+    "qid": "Q213559",
+    "facts": {
+      "name": "Lincoln Memorial",
+      "inception": [
+        1922
+      ],
+      "opened": [],
+      "countries": [
+        "Q30"
+      ],
+      "architects": [
+        {
+          "id": "Q2530379",
+          "name": "Henry Bacon",
+          "human": true,
+          "died": [
+            1924
+          ]
+        },
+        {
+          "id": "Q720910",
+          "name": "Daniel Chester French",
+          "human": true,
+          "died": [
+            1931
+          ]
+        }
+      ],
+      "websites": [
+        "https://www.nps.gov/linc/index.htm"
+      ]
+    }
+  },
+  "liuhe-pagoda": {
+    "digest": "7e1c56f9115e38027e41f4b37df90494cd2097094a602c1b96b6f46f2ab70af2",
+    "qid": "Q1195294",
+    "checked": "2026-12-30",
+    "facts": {
+      "name": "Liuhe Pagoda",
+      "inception": [
+        970
+      ],
+      "opened": [],
+      "countries": [
+        "Q148"
+      ],
+      "architects": []
+    },
+    "route": "download",
+    "note": "Hangzhou archives distinguish the earlier brick core from the 1899 timber exterior. The study interprets the outer eaves. Inspect the historic design under article 23 without reproducing the archival photographs.",
+    "source": "https://www.hzarchives.org.cn/info/1551",
+    "additional": [
+      "https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html",
+      "https://nthm.jsjc.gov.cn/zt/fzsp/202404/t20240424_642825.shtml",
+      "https://wwj.beijing.gov.cn/bjww/362760/362767/556574/556607/wwzpdbsyjbhxf/556998/index.html"
+    ]
+  },
+  "old-point-loma": {
+    "digest": "9bdaf9ff75b4b544181f11846e83546c770c22b3b5b57c88512ef9a336614f28",
+    "checked": "2026-12-30",
+    "route": "download",
+    "source": "https://www.nps.gov/places/old-point-loma-lighthouse-grounds.htm",
+    "additional": [
+      "https://www.copyright.gov/title37/202/37cfr202-11.html",
+      "https://www.copyright.gov/circs/circ41.pdf"
+    ],
+    "note": "The 1855 lighthouse and cottage roof are modeled together. No modern exhibit features or signs.",
+    "qid": "Q7084751",
+    "facts": {
+      "name": "Old Point Loma lighthouse",
+      "inception": [
+        1855
+      ],
+      "opened": [],
+      "countries": [
+        "Q30"
+      ],
+      "architects": [],
+      "websites": []
+    }
+  },
+  "songyue-pagoda": {
+    "digest": "ba1d64dcbbf1c98acc9d7c088685c8d18bb0be64b3fbc4f1b7493d9eca9c989b",
+    "checked": "2026-12-30",
+    "route": "download",
+    "source": "https://wwj.zhengzhou.gov.cn/country/3174965.jhtml",
+    "additional": [
+      "https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html",
+      "https://wwj.beijing.gov.cn/bjww/362760/362767/556574/556607/wwzpdbsyjbhxf/556998/index.html"
+    ],
+    "note": "Zhengzhou dates the start to 509. The imported lead says 523. Check the twelve-sided tower and fifteen eave bands against the historic structure. No sculpted figures are modeled.",
+    "qid": "Q2046262",
+    "facts": {
+      "name": "Songyue Pagoda",
+      "inception": [
+        523
+      ],
+      "opened": [],
+      "countries": [
+        "Q148"
+      ],
+      "architects": [],
+      "websites": []
+    }
+  },
+  "tower-bridge": {
+    "digest": "0e1122ceb4a8f19f48c778b168ce0cf47936d5054bbd4ce96ae71da3032bf1e3",
+    "qid": "Q83125",
+    "checked": "2026-12-30",
+    "facts": {
+      "name": "Tower Bridge",
+      "inception": [
+        1886
+      ],
+      "opened": [
+        1894
+      ],
+      "countries": [
+        "Q145"
+      ],
+      "architects": [
+        {
+          "id": "Q3140459",
+          "name": "Horace Jones",
+          "human": true,
+          "died": [
+            1887
+          ]
+        }
+      ]
+    },
+    "route": "download",
+    "note": "The 1894 structure is documented by Historic England. Review Jones and Barry’s towers and chains against the UK term. The simplified palette omits crests and text. Check branding separately.",
+    "source": "https://historicengland.org.uk/listing/the-list/list-entry/1357515",
+    "additional": [
+      "https://www.towerbridge.org.uk/stories/sir-john-wolfe-barry",
+      "https://www.gov.uk/copyright/how-long-copyright-lasts",
+      "https://www.towerbridge.org.uk/sites/default/files/2020-04/Self_guided_visit_resource_-_key_stage_1.pdf#page=2",
+      "https://www.towerbridge.org.uk/stories/people",
+      "https://www.legislation.gov.uk/ukpga/1988/48/section/12",
+      "https://ice.org.uk/what-is-civil-engineering/infrastructure-projects/tower-bridge"
+    ]
+  },
+  "us-capitol": {
+    "digest": "ac6a3e6ff3bfb20bb775593ea2ea8d2cdee46cd954306136a1bfc5e1dd957762",
+    "checked": "2026-12-30",
+    "route": "download",
+    "source": "https://www.aoc.gov/explore-capitol-campus/buildings-grounds/capitol-building/capitol-dome",
+    "additional": [
+      "https://www.copyright.gov/title37/202/37cfr202-11.html",
+      "https://www.copyright.gov/circs/circ41.pdf"
+    ],
+    "note": "The nineteenth-century Walter dome and wings are the basis. No murals, seals, copied sculpture, contemporary extensions or security features.",
+    "qid": "Q54109",
+    "facts": {
+      "name": "United States Capitol",
+      "inception": [
+        1793
+      ],
+      "opened": [],
+      "countries": [
+        "Q30"
+      ],
+      "architects": [],
+      "websites": [
+        "https://www.aoc.gov/explore-capitol-campus/buildings-grounds/capitol-building",
+        "https://www.capitol.gov/"
+      ]
+    }
+  },
+  "washington-monument": {
+    "digest": "2320471c259d3742f968028efc298ed5f071568e7192c9f23f01038b7d998123",
+    "checked": "2026-12-30",
+    "route": "download",
+    "source": "https://www.nps.gov/articles/the-washington-monument-tribute-in-stone-teaching-with-historic-places.htm",
+    "additional": [
+      "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/66000035.pdf#page=163",
+      "https://www.copyright.gov/title37/202/37cfr202-11.html",
+      "https://www.nps.gov/articles/000/build-your-own-washington-monument.htm",
+      "https://www.copyright.gov/what-is-copyright/",
+      "https://www.copyright.gov/circs/circ41.pdf"
+    ],
+    "note": "The National Park Service distinguishes Mills’s proposal from the obelisk Casey completed in 1884. The study uses plain bands without tablets, inscriptions or copied plans.",
+    "qid": "Q178114",
+    "facts": {
+      "name": "Washington Monument",
+      "inception": [
+        1848
+      ],
+      "opened": [
+        1885,
+        1886,
+        1888
+      ],
+      "countries": [
+        "Q30"
+      ],
+      "architects": [
+        {
+          "id": "Q956665",
+          "name": "Robert Mills",
+          "human": true,
+          "died": [
+            1855
+          ]
+        },
+        {
+          "id": "Q7791861",
+          "name": "Thomas Lincoln Casey, Sr.",
+          "human": true,
+          "died": [
+            1896
+          ]
+        },
+        {
+          "id": "Q1049334",
+          "name": "United States Army Corps of Engineers",
+          "human": false,
+          "died": []
+        }
+      ],
+      "websites": [
+        "https://www.nps.gov/wamo/index.htm"
+      ]
+    }
+  },
+  "white-tower": {
+    "digest": "bd5747caac41cf6f9bd85719589fd367a30af1f656377ac4ec20ec97e383b8fd",
+    "checked": "2026-12-30",
+    "route": "download",
+    "source": "https://www.hrp.org.uk/blog/the-norman-white-tower-and-the-origins-of-the-tower-of-london/",
+    "additional": [
+      "https://www.gov.uk/copyright/how-long-copyright-lasts",
+      "https://www.hrp.org.uk/blog/astronomy-at-the-top-of-the-white-tower/",
+      "https://www.legislation.gov.uk/ukpga/1988/48/section/12"
+    ],
+    "note": "The keep dates to the late eleventh century. The study omits the royal emblems, displays and surrounding visitor works.",
+    "qid": "Q1528473",
+    "facts": {
+      "name": "White Tower",
+      "inception": [],
+      "opened": [],
+      "countries": [
+        "Q145"
+      ],
+      "architects": [],
+      "websites": []
+    }
+  },
+  "xian-bell-tower": {
+    "digest": "b3b1d2a0f8fc419f98e2c24aff6e4997158742f299e3acbda0c746d28aba5438",
+    "checked": "2026-12-30",
+    "route": "download",
+    "source": "https://en.xa.gov.cn/CultureTravel/Attractions/1691691501245550594.html",
+    "additional": [
+      "https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html",
+      "https://xadfz.xa.gov.cn/xadq/yxxa/2081926328441991170.html",
+      "https://wwj.beijing.gov.cn/bjww/362760/362767/556574/556607/wwzpdbsyjbhxf/556998/index.html"
+    ],
+    "note": "The municipal record separates construction in 1384 from relocation in 1582. Check the triple roof and later alterations separately. The model omits inscriptions and decorated panels.",
+    "qid": "Q1151087",
+    "facts": {
+      "name": "Bell Tower of Xi'an",
+      "inception": [],
+      "opened": [],
+      "countries": [
+        "Q148"
+      ],
+      "architects": [],
+      "websites": []
+    }
+  }
+}

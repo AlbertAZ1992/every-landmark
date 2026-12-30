@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Brooklyn Bridge",
+  "height": 84.3,
+  "signature": "Four suspension cables and diagonal stays frame paired Gothic openings in each stone pier.",
+  "sources": [
+    "https://www.nyc.gov/html/dot/html/infrastructure/brooklyn-bridge.shtml",
+    "https://www.wikidata.org/wiki/Q125006"
+  ],
+  "estimates": [
+    "Independent visual study in metres. Do not use for measurements or navigation.",
+    "Proportions, finishes and ornamental details are simplified. The study has no surveyed placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 3328,
+      "bytes": 242608,
+      "sha256": "075b203880a2fe94300016e18c80fe9a5f7da980e9fa6722d8ae58332218f2a4",
+      "min": [
+        -420.2364196777344,
+        0,
+        -24.5
+      ],
+      "max": [
+        420.2364196777344,
+        84.30000305175781,
+        24.5
+      ]
+    },
+    "far": {
+      "triangles": 1312,
+      "bytes": 97440,
+      "sha256": "96b2bc7ed3aa466fd0321bd504494ded149805ee15718b829a00361a180b0e78",
+      "min": [
+        -420.2364196777344,
+        0,
+        -24.5
+      ],
+      "max": [
+        420.2364196777344,
+        84.30000305175781,
+        24.5
+      ]
+    }
+  }
+}

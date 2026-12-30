@@ -1,0 +1,52 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Eiffel Tower",
+  "height": 330,
+  "signature": "Four splayed lattice piers, curved open arches and a tapered iron spine.",
+  "sources": [
+    "https://www.toureiffel.paris/fr/le-monument/chiffres-cle"
+  ],
+  "estimates": [
+    "Height, base width and three platform elevations follow the published dimensions.",
+    "All other profiles, bracing, colors and antenna details are stylized estimates."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 10276,
+      "bytes": 742892,
+      "sha256": "3478cd245226af46752081659d801106e9d03257f4888893ceec0f4894198ca0",
+      "min": [
+        -62.5,
+        0,
+        -62.5
+      ],
+      "max": [
+        62.5,
+        330,
+        62.5
+      ]
+    },
+    "far": {
+      "triangles": 4964,
+      "bytes": 360352,
+      "sha256": "66e72a1b1582bdf5bdafac3f9efeaa5586baefd37ac38c3a982aa39a0809d2ab",
+      "min": [
+        -62.5,
+        0,
+        -62.5
+      ],
+      "max": [
+        62.5,
+        330,
+        62.5
+      ]
+    }
+  }
+}

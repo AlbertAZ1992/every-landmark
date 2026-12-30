@@ -1,0 +1,19 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "eiffel-tower",
+  "revision": 1,
+  "kind": "study",
+  "city": "Paris",
+  "country": "France",
+  "view": [
+    0.53,
+    0.21
+  ],
+  "authors": [
+    "EveryLandmark contributors"
+  ],
+  "license": "MIT",
+  "keys": [
+    "wikidata:Q243"
+  ]
+}

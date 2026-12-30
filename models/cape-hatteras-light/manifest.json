@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Cape Hatteras Lighthouse",
+  "height": 60,
+  "signature": "Spiral black bands wind around a tapered white shaft above a red octagonal base.",
+  "sources": [
+    "https://www.nps.gov/places/cape-hatteras-light-station.htm",
+    "https://www.wikidata.org/wiki/Q2508238"
+  ],
+  "estimates": [
+    "Independent visual study in metres. Do not use for measurements or navigation.",
+    "Proportions, finishes and ornamental details are simplified. The study has no surveyed placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 7844,
+      "bytes": 568540,
+      "sha256": "2c28567117442c5b5487801db75c475ef1f58e5dfb2d2aaf7c20126d5d032ebd",
+      "min": [
+        -7.5,
+        0,
+        -7.5
+      ],
+      "max": [
+        7.5,
+        60,
+        7.5
+      ]
+    },
+    "far": {
+      "triangles": 4148,
+      "bytes": 302428,
+      "sha256": "c6f4d449ab91cddb66cbe24c78640770814136f8c0582ecd83c519358cde7d35",
+      "min": [
+        -7.5,
+        0,
+        -7.5
+      ],
+      "max": [
+        7.5,
+        60,
+        7.5
+      ]
+    }
+  }
+}

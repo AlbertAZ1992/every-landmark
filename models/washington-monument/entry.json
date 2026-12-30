@@ -1,0 +1,19 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "washington-monument",
+  "kind": "study",
+  "revision": 1,
+  "city": "Washington, DC",
+  "country": "United States",
+  "view": [
+    0.62,
+    0.14
+  ],
+  "license": "MIT",
+  "authors": [
+    "EveryLandmark contributors"
+  ],
+  "keys": [
+    "wikidata:Q178114"
+  ]
+}

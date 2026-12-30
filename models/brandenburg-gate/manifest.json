@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Brandenburg Gate",
+  "height": 26,
+  "signature": "Six pairs of columns define five passages beneath a stepped attic.",
+  "sources": [
+    "https://www.berlin.de/en/attractions-and-sights/3560266-3104052-brandenburg-gate.en.html",
+    "https://www.wikidata.org/wiki/Q82425"
+  ],
+  "estimates": [
+    "Independent visual study in metres. Do not use for measurements or navigation.",
+    "Proportions, finishes and ornamental details are simplified. The study has no surveyed placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 5396,
+      "bytes": 394600,
+      "sha256": "e86c427ddef80a5075b1d31d0f7fd76f62d365a420d3f64770e00d4485b68bdf",
+      "min": [
+        -33.5,
+        0,
+        -8
+      ],
+      "max": [
+        33.5,
+        26,
+        8
+      ]
+    },
+    "far": {
+      "triangles": 3500,
+      "bytes": 257456,
+      "sha256": "99bcca33360b4bc88242159221dfbf846f48f5a4e754094dd37838671f21c38b",
+      "min": [
+        -33.5,
+        0,
+        -8
+      ],
+      "max": [
+        33.5,
+        26,
+        8
+      ]
+    }
+  }
+}

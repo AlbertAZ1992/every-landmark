@@ -1,0 +1,19 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "elizabeth-tower",
+  "revision": 1,
+  "kind": "study",
+  "city": "London",
+  "country": "United Kingdom",
+  "view": [
+    0.58,
+    0.21
+  ],
+  "authors": [
+    "EveryLandmark contributors"
+  ],
+  "license": "MIT",
+  "keys": [
+    "wikidata:Q41225"
+  ]
+}

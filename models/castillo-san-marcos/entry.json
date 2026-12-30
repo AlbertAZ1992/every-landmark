@@ -1,0 +1,19 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "castillo-san-marcos",
+  "kind": "study",
+  "revision": 1,
+  "city": "St. Augustine",
+  "country": "United States",
+  "view": [
+    0.7,
+    0.51
+  ],
+  "license": "MIT",
+  "authors": [
+    "EveryLandmark contributors"
+  ],
+  "keys": [
+    "wikidata:Q101094405"
+  ]
+}

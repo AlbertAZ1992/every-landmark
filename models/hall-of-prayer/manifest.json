@@ -1,0 +1,52 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Hall of Prayer for Good Harvests",
+  "height": 38.2,
+  "signature": "Three concentric blue roofs rise above a circular marble altar.",
+  "sources": [
+    "https://english.beijing.gov.cn/specials/parktours/guidevisitors/templeofheaven/mustsee/202301/t20230112_2897330.html"
+  ],
+  "estimates": [
+    "Independent visual study in metres. Do not use for measurements or navigation.",
+    "Proportions, finishes and ornamental details are simplified. The study has no surveyed placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 17632,
+      "bytes": 1275704,
+      "sha256": "e2b3c7136f846658d4e68a858bbd1ded4d46ec115500c2efd0f225c4d7ea998a",
+      "min": [
+        -26,
+        0,
+        -26
+      ],
+      "max": [
+        26,
+        38.20000076293945,
+        26
+      ]
+    },
+    "far": {
+      "triangles": 4180,
+      "bytes": 307124,
+      "sha256": "2260483b1cded959061e15cf3cdbc452e4ae63b90b4db3598d848696c1fdef0b",
+      "min": [
+        -26,
+        0,
+        -26
+      ],
+      "max": [
+        26,
+        38.20000076293945,
+        26
+      ]
+    }
+  }
+}

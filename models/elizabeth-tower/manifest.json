@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Elizabeth Tower",
+  "height": 96,
+  "signature": "A square clock tower with a stepped, pointed roof.",
+  "sources": [
+    "Original EveryLandmark architectural study of Elizabeth Tower.",
+    "https://www.wikidata.org/wiki/Q41225"
+  ],
+  "estimates": [
+    "Approximate proportions and facade details. The reference identifies the subject.",
+    "The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 8696,
+      "bytes": 488492,
+      "sha256": "de84867a327770ce04b2ee2823e1539816d9a5dc28abb35a49aa96262e67c694",
+      "min": [
+        -7.800000190734863,
+        0,
+        -7.800000190734863
+      ],
+      "max": [
+        7.800000190734863,
+        96,
+        7.800000190734863
+      ]
+    },
+    "far": {
+      "triangles": 2272,
+      "bytes": 139588,
+      "sha256": "cd4f6277aa540d11ff773e556885df557e4491e862da2ba06db639672c955efa",
+      "min": [
+        -7.800000190734863,
+        0,
+        -7.800000190734863
+      ],
+      "max": [
+        7.800000190734863,
+        96,
+        7.800000190734863
+      ]
+    }
+  }
+}

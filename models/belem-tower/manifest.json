@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Belém Tower",
+  "height": 35,
+  "signature": "Projecting bastion, corner turrets and a crenellated tower.",
+  "sources": [
+    "Original EveryLandmark architectural study of Belém Tower.",
+    "https://www.wikidata.org/wiki/Q215003"
+  ],
+  "estimates": [
+    "Approximate proportions and facade details. The reference identifies the subject.",
+    "The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 3936,
+      "bytes": 273336,
+      "sha256": "7cbb99a21604fac45dc14675d8050f675d29fc6cf5981b11e04d1824c280265a",
+      "min": [
+        -17.489717483520508,
+        0,
+        -21.998876571655273
+      ],
+      "max": [
+        17.00880241394043,
+        35,
+        22.837621688842773
+      ]
+    },
+    "far": {
+      "triangles": 1072,
+      "bytes": 83320,
+      "sha256": "1373ec605219181de1e41c7a3e06079249382b01782d9f711fdb33feb79faae7",
+      "min": [
+        -17.489717483520508,
+        0,
+        -21.88734245300293
+      ],
+      "max": [
+        17.00880241394043,
+        35,
+        22.837621688842773
+      ]
+    }
+  }
+}

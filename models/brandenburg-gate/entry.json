@@ -1,0 +1,19 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "brandenburg-gate",
+  "kind": "study",
+  "revision": 1,
+  "city": "Berlin",
+  "country": "Germany",
+  "view": [
+    0.36,
+    0.24
+  ],
+  "license": "MIT",
+  "authors": [
+    "EveryLandmark contributors"
+  ],
+  "keys": [
+    "wikidata:Q82425"
+  ]
+}

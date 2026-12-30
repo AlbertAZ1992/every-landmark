@@ -1,0 +1,11 @@
+{
+  "origin": "EveryLandmark contributors built this daytime lattice study from procedural parts.",
+  "reuse": "The package contains solid-color geometry. It embeds no reference photos or textures. The links document the subject and the review, without licensing the underlying design.",
+  "subject": "The 1889 ironwork is modeled with original beams and arches. Check the design term, including Koechlin (d. 1946). Exclude lighting and logos. Daytime photo guidance alone does not cover a mesh.",
+  "sources": [
+    "https://www.toureiffel.paris/en/business/use-image-of-eiffel-tower",
+    "https://www.toureiffel.paris/en/news/history-and-culture/maurice-koechlin-engineer-without-whom-tower-would-not-exist",
+    "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006278937/2026-02-19"
+  ],
+  "requested": "download"
+}

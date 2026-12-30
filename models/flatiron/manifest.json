@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Flatiron Building",
+  "height": 87,
+  "signature": "A narrow rounded prow links two long windowed facades beneath a deep cornice.",
+  "sources": [
+    "https://s-media.nyc.gov/agencies/lpc/lp/0219.pdf#page=1",
+    "https://www.wikidata.org/wiki/Q220728"
+  ],
+  "estimates": [
+    "Independent visual study in metres. Do not use for measurements or navigation.",
+    "Proportions, finishes and ornamental details are simplified. The study has no surveyed placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 13564,
+      "bytes": 979208,
+      "sha256": "9f836024cd49362bdeb60d276196ecce6516085ef5e47268a1a89a70f90e53d5",
+      "min": [
+        -15.449999809265137,
+        0,
+        -30.135000228881836
+      ],
+      "max": [
+        15.449999809265137,
+        87,
+        32.6349983215332
+      ]
+    },
+    "far": {
+      "triangles": 1468,
+      "bytes": 107676,
+      "sha256": "d67d75dbb6a9ef4690d28df06a34b0ad25cae5ece383b985d8e3fc6790bc9270",
+      "min": [
+        -15.449999809265137,
+        0,
+        -30.135000228881836
+      ],
+      "max": [
+        15.449999809265137,
+        87,
+        32.6349983215332
+      ]
+    }
+  }
+}

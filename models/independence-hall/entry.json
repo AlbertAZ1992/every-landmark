@@ -1,0 +1,19 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "independence-hall",
+  "kind": "study",
+  "revision": 1,
+  "city": "Philadelphia",
+  "country": "United States",
+  "view": [
+    -0.44,
+    0.27
+  ],
+  "license": "MIT",
+  "authors": [
+    "EveryLandmark contributors"
+  ],
+  "keys": [
+    "wikidata:Q390028"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "liuhe-pagoda",
+  "revision": 1,
+  "kind": "study",
+  "city": "Hangzhou",
+  "country": "China",
+  "view": [
+    0.65,
+    0.31
+  ],
+  "authors": [
+    "EveryLandmark contributors"
+  ],
+  "license": "MIT",
+  "keys": [
+    "wikidata:Q1195294"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "white-tower",
+  "kind": "study",
+  "revision": 1,
+  "city": "London",
+  "country": "United Kingdom",
+  "view": [
+    -0.65,
+    0.37
+  ],
+  "license": "MIT",
+  "authors": [
+    "EveryLandmark contributors"
+  ],
+  "keys": [
+    "wikidata:Q1528473"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Old Point Loma Lighthouse",
+  "height": 14,
+  "signature": "A dark lantern emerges through the high pitched roof of a white keeper’s cottage.",
+  "sources": [
+    "https://www.nps.gov/places/old-point-loma-lighthouse-grounds.htm",
+    "https://www.wikidata.org/wiki/Q7084751"
+  ],
+  "estimates": [
+    "Independent visual study in metres. Do not use for measurements or navigation.",
+    "Proportions, finishes and ornamental details are simplified. The study has no surveyed placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 1396,
+      "bytes": 107268,
+      "sha256": "be712c8e7e5db05b1317a708b3d5ef4ef9a9757a0d10ba5a8db5d544033de692",
+      "min": [
+        -8.180000305175781,
+        0,
+        -5.480000019073486
+      ],
+      "max": [
+        8.180000305175781,
+        14,
+        5.900000095367432
+      ]
+    },
+    "far": {
+      "triangles": 812,
+      "bytes": 64584,
+      "sha256": "4a19f9f437fef55c85fae89cac7c03dc0d874e7596d506ef2b819dbf42c39f28",
+      "min": [
+        -8.180000305175781,
+        0,
+        -5.480000019073486
+      ],
+      "max": [
+        8.180000305175781,
+        14,
+        5.900000095367432
+      ]
+    }
+  }
+}

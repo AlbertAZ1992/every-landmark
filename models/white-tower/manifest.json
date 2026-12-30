@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "White Tower",
+  "height": 30,
+  "signature": "A Norman keep with one round corner turret, three square turrets and a projecting apse.",
+  "sources": [
+    "https://www.hrp.org.uk/blog/the-norman-white-tower-and-the-origins-of-the-tower-of-london/",
+    "https://www.wikidata.org/wiki/Q1528473"
+  ],
+  "estimates": [
+    "Independent visual study in metres. Do not use for measurements or navigation.",
+    "Proportions, finishes and ornamental details are simplified. The study has no surveyed placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 3656,
+      "bytes": 268772,
+      "sha256": "874c1a78ff4a4eb0b103ca8dced499a9423dda61e32111109dc6d8dafee82e8b",
+      "min": [
+        -19.5,
+        0,
+        -16.700000762939453
+      ],
+      "max": [
+        24.450000762939453,
+        30,
+        18.780000686645508
+      ]
+    },
+    "far": {
+      "triangles": 1352,
+      "bytes": 102252,
+      "sha256": "6a2c40ccfaba55f2382cce690d6a9e0297a8fbde01d04203194815485535d295",
+      "min": [
+        -19.5,
+        0,
+        -16.700000762939453
+      ],
+      "max": [
+        24.450000762939453,
+        30,
+        18.780000686645508
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Washington Monument",
+  "height": 169.3,
+  "signature": "A two-tone tapered shaft ends in a steep pyramidion with small observation windows.",
+  "sources": [
+    "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/66000035.pdf#page=163",
+    "https://www.wikidata.org/wiki/Q178114"
+  ],
+  "estimates": [
+    "Independent visual study in metres. Do not use for measurements or navigation.",
+    "Proportions, finishes and ornamental details are simplified. The study has no surveyed placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 732,
+      "bytes": 56492,
+      "sha256": "84a90363ec23b60df2ab7daf4a4b44b847f1b53a14cecf43734e1624f6790529",
+      "min": [
+        -8.399999618530273,
+        0,
+        -8.399999618530273
+      ],
+      "max": [
+        8.399999618530273,
+        169.3000030517578,
+        8.5600004196167
+      ]
+    },
+    "far": {
+      "triangles": 156,
+      "bytes": 14980,
+      "sha256": "070960579a0ad33bacb962b4bf104f583aa82f9c778a4c22f31c8e5c6c0a8004",
+      "min": [
+        -8.399999618530273,
+        0,
+        -8.399999618530273
+      ],
+      "max": [
+        8.399999618530273,
+        169.3000030517578,
+        8.5600004196167
+      ]
+    }
+  }
+}

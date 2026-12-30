@@ -1,0 +1,19 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "old-point-loma",
+  "kind": "study",
+  "revision": 1,
+  "city": "San Diego",
+  "country": "United States",
+  "view": [
+    0.64,
+    0.27
+  ],
+  "license": "MIT",
+  "authors": [
+    "EveryLandmark contributors"
+  ],
+  "keys": [
+    "wikidata:Q7084751"
+  ]
+}

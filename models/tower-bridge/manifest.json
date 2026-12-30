@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Tower Bridge",
+  "height": 65,
+  "signature": "Two stone towers, elevated walkways, suspension chains and a divided road deck.",
+  "sources": [
+    "Original EveryLandmark architectural study of Tower Bridge.",
+    "https://www.wikidata.org/wiki/Q83125"
+  ],
+  "estimates": [
+    "Approximate proportions and facade details. The reference identifies the subject.",
+    "The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 9740,
+      "bytes": 563152,
+      "sha256": "6ae961357a2cf462f7385aad39012022206e21eb0bb25c2fbe6c4214efa3816e",
+      "min": [
+        -135,
+        0,
+        -18.5
+      ],
+      "max": [
+        135,
+        65,
+        18.5
+      ]
+    },
+    "far": {
+      "triangles": 2492,
+      "bytes": 165684,
+      "sha256": "86a4cf656b355df9a6d3af6fbc40a7eac8d4a3627755f744ab75c10168f02f47",
+      "min": [
+        -135,
+        0,
+        -18.5
+      ],
+      "max": [
+        135,
+        65,
+        18.5
+      ]
+    }
+  }
+}

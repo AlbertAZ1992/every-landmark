@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Liuhe Pagoda",
+  "height": 59.89,
+  "signature": "Stacked timber eaves around a tapering octagonal pagoda.",
+  "sources": [
+    "Original EveryLandmark architectural study of Liuhe Pagoda.",
+    "https://www.wikidata.org/wiki/Q1195294"
+  ],
+  "estimates": [
+    "Approximate proportions and facade details. The reference identifies the subject.",
+    "The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 26092,
+      "bytes": 1694480,
+      "sha256": "b8f9d64f2a410befa4e431738e425d57edcbc08353a59c1899daa84a50bafd3f",
+      "min": [
+        -17.600000381469727,
+        0,
+        -17.600000381469727
+      ],
+      "max": [
+        17.600000381469727,
+        59.88999938964844,
+        17.600000381469727
+      ]
+    },
+    "far": {
+      "triangles": 7276,
+      "bytes": 477068,
+      "sha256": "d0b213c74888c27000d6e67c3f8273498bb4776e0e4fd0603684d814e867a91a",
+      "min": [
+        -17.600000381469727,
+        0,
+        -17.600000381469727
+      ],
+      "max": [
+        17.600000381469727,
+        59.88999938964844,
+        17.600000381469727
+      ]
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "xian-bell-tower",
+  "kind": "study",
+  "revision": 1,
+  "city": "Xi’an",
+  "country": "China",
+  "view": [
+    0.57,
+    0.27
+  ],
+  "license": "MIT",
+  "authors": [
+    "EveryLandmark contributors"
+  ],
+  "keys": [
+    "wikidata:Q1151087"
+  ]
+}

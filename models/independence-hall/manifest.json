@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Independence Hall",
+  "height": 51.4,
+  "signature": "Brick wings flank a square clock tower and white octagonal steeple.",
+  "sources": [
+    "https://www.nps.gov/places/steeple-of-independence-hall.htm",
+    "https://www.wikidata.org/wiki/Q390028"
+  ],
+  "estimates": [
+    "Independent visual study in metres. Do not use for measurements or navigation.",
+    "Proportions, finishes and ornamental details are simplified. The study has no surveyed placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 3992,
+      "bytes": 294184,
+      "sha256": "5d1913321ee36f83b89283c6749bc7b5725492fc6ace5484990cb25efcd92009",
+      "min": [
+        -40.775001525878906,
+        0,
+        -8.5
+      ],
+      "max": [
+        40.775001525878906,
+        51.400001525878906,
+        13
+      ]
+    },
+    "far": {
+      "triangles": 1856,
+      "bytes": 138540,
+      "sha256": "3fe8381e5509389e2ec362d423554df86a41c0225dc622127d909d10fab83f78",
+      "min": [
+        -40.775001525878906,
+        0,
+        -8.5
+      ],
+      "max": [
+        40.775001525878906,
+        51.400001525878906,
+        13
+      ]
+    }
+  }
+}

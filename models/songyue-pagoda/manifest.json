@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Songyue Pagoda",
+  "height": 37.045,
+  "signature": "A twelve-sided drum supports fifteen dense layers of tapering eaves.",
+  "sources": [
+    "https://wwj.zhengzhou.gov.cn/country/3174965.jhtml",
+    "https://www.wikidata.org/wiki/Q2046262"
+  ],
+  "estimates": [
+    "Independent visual study in metres. Do not use for measurements or navigation.",
+    "Proportions, finishes and ornamental details are simplified. The study has no surveyed placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 3840,
+      "bytes": 279080,
+      "sha256": "bf6d37893a9fa50a19a59b40ddd5daf3624def172f4a15a65ae68ed4dc440e09",
+      "min": [
+        -8.050000190734863,
+        0,
+        -8.050000190734863
+      ],
+      "max": [
+        8.050000190734863,
+        37.04499816894531,
+        8.050000190734863
+      ]
+    },
+    "far": {
+      "triangles": 2380,
+      "bytes": 173936,
+      "sha256": "26a4ab820bec644289e0cc425b8e8df2d3639bd6c10dd6ed276ff04c984c0c5a",
+      "min": [
+        -8,
+        0,
+        -8
+      ],
+      "max": [
+        8,
+        37.04499816894531,
+        8
+      ]
+    }
+  }
+}

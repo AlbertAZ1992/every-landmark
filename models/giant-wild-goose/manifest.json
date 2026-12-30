@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Giant Wild Goose Pagoda",
+  "height": 64.5,
+  "signature": "Seven decreasing square brick stories with recessed central openings.",
+  "sources": [
+    "https://xadfz.xa.gov.cn/xadq/rwxa/1802954373708996609.html",
+    "https://www.wikidata.org/wiki/Q1047061"
+  ],
+  "estimates": [
+    "Independent visual study in metres. Do not use for measurements or navigation.",
+    "Proportions, finishes and ornamental details are simplified. The study has no surveyed placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 3416,
+      "bytes": 248472,
+      "sha256": "0a7294d192d521eb4b6925d5cebdf3e5eb8875a63febeb7c67f4f5f07b24ef97",
+      "min": [
+        -18,
+        0,
+        -18
+      ],
+      "max": [
+        18,
+        64.5,
+        18
+      ]
+    },
+    "far": {
+      "triangles": 1024,
+      "bytes": 76240,
+      "sha256": "9afd79bf6c5b5adcfafe499dcbe8c38ae56cba8ed46e5f529d0719408890ca28",
+      "min": [
+        -18,
+        0,
+        -18
+      ],
+      "max": [
+        18,
+        64.5,
+        18
+      ]
+    }
+  }
+}

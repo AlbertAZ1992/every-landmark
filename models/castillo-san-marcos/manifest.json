@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Castillo de San Marcos",
+  "height": 12,
+  "signature": "Four angled bastions surround a low square fort and a sunken courtyard.",
+  "sources": [
+    "https://www.nps.gov/casa/learn/historyculture/construction.htm",
+    "https://www.wikidata.org/wiki/Q101094405"
+  ],
+  "estimates": [
+    "Independent visual study in metres. Do not use for measurements or navigation.",
+    "Proportions, finishes and ornamental details are simplified. The study has no surveyed placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 3044,
+      "bytes": 222876,
+      "sha256": "6c020ef8b70ac10ba045fb8be07037d73e1340d44c78a7b8a6982c0f48018ee3",
+      "min": [
+        -53.798988342285156,
+        0,
+        -53.798988342285156
+      ],
+      "max": [
+        53.798988342285156,
+        12,
+        53.798988342285156
+      ]
+    },
+    "far": {
+      "triangles": 884,
+      "bytes": 67296,
+      "sha256": "ffc3ceae88e8270e39302c4b6f58fafa22a38fc9c6bd715e3f13a3dd49cef49e",
+      "min": [
+        -53.798988342285156,
+        0,
+        -53.798988342285156
+      ],
+      "max": [
+        53.798988342285156,
+        12,
+        53.798988342285156
+      ]
+    }
+  }
+}

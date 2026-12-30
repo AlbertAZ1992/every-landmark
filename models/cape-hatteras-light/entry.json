@@ -1,0 +1,19 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "cape-hatteras-light",
+  "kind": "study",
+  "revision": 1,
+  "city": "Buxton",
+  "country": "United States",
+  "view": [
+    0.55,
+    0.19
+  ],
+  "license": "MIT",
+  "authors": [
+    "EveryLandmark contributors"
+  ],
+  "keys": [
+    "wikidata:Q2508238"
+  ]
+}

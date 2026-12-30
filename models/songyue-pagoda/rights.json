@@ -1,0 +1,10 @@
+{
+  "origin": "Original AI-assisted construction with geometric primitives in the included recipe.",
+  "reuse": "Only historical facts and approximate dimensions informed the model. No borrowed meshes, textures, photographs, survey data or measured plans are included.",
+  "subject": "Northern Wei brickwork, summarized as geometric bands and niches. Sculpted figures are omitted.",
+  "sources": [
+    "https://wwj.zhengzhou.gov.cn/country/3174965.jhtml",
+    "https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html"
+  ],
+  "requested": "download"
+}

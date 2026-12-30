@@ -1,0 +1,19 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "cologne-cathedral",
+  "kind": "study",
+  "revision": 1,
+  "city": "Cologne",
+  "country": "Germany",
+  "view": [
+    -0.6,
+    0.26
+  ],
+  "license": "MIT",
+  "authors": [
+    "EveryLandmark contributors"
+  ],
+  "keys": [
+    "wikidata:Q4176"
+  ]
+}

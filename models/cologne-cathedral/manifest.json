@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Cologne Cathedral",
+  "height": 157.4,
+  "signature": "Twin openwork spires front a cross-shaped nave ringed by pointed buttresses.",
+  "sources": [
+    "https://whc.unesco.org/en/list/292/",
+    "https://www.wikidata.org/wiki/Q4176"
+  ],
+  "estimates": [
+    "Independent visual study in metres. Do not use for measurements or navigation.",
+    "Proportions, finishes and ornamental details are simplified. The study has no surveyed placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 4304,
+      "bytes": 313936,
+      "sha256": "85ab60a3508bec25ccc9f3fa61a2bcf3cc7a513281713776be4f07ae0f443bbc",
+      "min": [
+        -45,
+        0,
+        -75
+      ],
+      "max": [
+        45,
+        157.39999389648438,
+        75
+      ]
+    },
+    "far": {
+      "triangles": 2216,
+      "bytes": 162988,
+      "sha256": "632dff0fdc5c6e7ed77c64557b258864128dbb06cf3e3299dfe72606243662ad",
+      "min": [
+        -45,
+        0,
+        -75
+      ],
+      "max": [
+        45,
+        157.39999389648438,
+        75
+      ]
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "belem-tower",
+  "revision": 1,
+  "kind": "study",
+  "city": "Lisbon",
+  "country": "Portugal",
+  "view": [
+    0.64,
+    0.27
+  ],
+  "authors": [
+    "EveryLandmark contributors"
+  ],
+  "license": "MIT",
+  "keys": [
+    "wikidata:Q215003"
+  ]
+}

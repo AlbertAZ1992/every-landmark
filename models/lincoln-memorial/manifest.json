@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Lincoln Memorial",
+  "height": 30,
+  "signature": "A long marble colonnade runs around a recessed chamber above a stepped terrace.",
+  "sources": [
+    "https://www.nps.gov/linc/learn/historyculture/lincoln-memorial-building-statistics.htm",
+    "https://www.wikidata.org/wiki/Q213559"
+  ],
+  "estimates": [
+    "Independent visual study in metres. Do not use for measurements or navigation.",
+    "Proportions, finishes and ornamental details are simplified. The study has no surveyed placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 6072,
+      "bytes": 441356,
+      "sha256": "14c919baa0d75761bc3a703dcf2cb6a50fb94305b0a8826a2e10bf4e68970763",
+      "min": [
+        -40,
+        0,
+        -25.5
+      ],
+      "max": [
+        40,
+        30,
+        37.5
+      ]
+    },
+    "far": {
+      "triangles": 3672,
+      "bytes": 267356,
+      "sha256": "26ce11ea970550a9f8fd275fcf40413c17165f13eeebcd68854cb30dca8016d7",
+      "min": [
+        -40,
+        0,
+        -25.5
+      ],
+      "max": [
+        40,
+        30,
+        37.5
+      ]
+    }
+  }
+}

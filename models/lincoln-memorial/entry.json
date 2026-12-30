@@ -1,0 +1,19 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "lincoln-memorial",
+  "kind": "study",
+  "revision": 1,
+  "city": "Washington, DC",
+  "country": "United States",
+  "view": [
+    0.56,
+    0.35
+  ],
+  "license": "MIT",
+  "authors": [
+    "EveryLandmark contributors"
+  ],
+  "keys": [
+    "wikidata:Q213559"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Blue Mosque",
+  "height": 64,
+  "signature": "A cascading cluster of domes surrounded by six slender minarets.",
+  "sources": [
+    "Original EveryLandmark architectural study of Blue Mosque.",
+    "https://www.wikidata.org/wiki/Q80541"
+  ],
+  "estimates": [
+    "Approximate proportions and facade details. The reference identifies the subject.",
+    "The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 44944,
+      "bytes": 2989272,
+      "sha256": "ec495abfccae6e20ca3e6851d856d8389d8feb48935c7cbffa21fced6e3d86cf",
+      "min": [
+        -65.19532775878906,
+        0,
+        -63.776309967041016
+      ],
+      "max": [
+        65.55838012695312,
+        64,
+        64.03020477294922
+      ]
+    },
+    "far": {
+      "triangles": 4440,
+      "bytes": 307820,
+      "sha256": "49d63cb072611d4624f03fb032d6c84dd0ab8a3d71252e49ec3362cd17e2589c",
+      "min": [
+        -65.16535186767578,
+        0,
+        -63.746334075927734
+      ],
+      "max": [
+        65.52840423583984,
+        64,
+        64.00022888183594
+      ]
+    }
+  }
+}

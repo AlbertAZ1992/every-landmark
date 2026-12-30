@@ -1,0 +1,10 @@
+{
+  "origin": "Original AI-assisted construction with geometric primitives in the included recipe.",
+  "reuse": "Only historical facts and approximate dimensions informed the model. No borrowed meshes, textures, photographs, survey data or measured plans are included.",
+  "subject": "An independent model of the 1883 crossing. Only the central span and abbreviated approaches are shown. No engineering sheets or logos.",
+  "sources": [
+    "https://www.nyc.gov/html/dot/html/infrastructure/brooklyn-bridge.shtml",
+    "https://copyright.gov/help/faq/faq-protect.html"
+  ],
+  "requested": "download"
+}
