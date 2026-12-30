@@ -7,6 +7,10 @@ on:
         type: boolean
         required: true
         default: false
+      review_code:
+        description: 'Code from the independent release checklist (pnpm rights:inspect)'
+        type: string
+        required: true
       version:
         description: 'New release tag, for example v1.0.0'
         type: string
@@ -55,13 +59,15 @@ jobs:
           refs=$(gh api "repos/$GITHUB_REPOSITORY/git/matching-refs/tags/$RELEASE_TAG")
           test "$(jq --arg ref "refs/tags/$RELEASE_TAG" 'map(select(.ref==$ref))|length' <<<"$refs")" = 0
       - name: Build and verify versioned downloads and Pages
+        env:
+          REVIEW_CODE: ${{ inputs.review_code }}
         run: |
           set -euo pipefail
           corepack enable
           pnpm install --frozen-lockfile --ignore-scripts
           pnpm audit --registry=https://registry.npmjs.org/
           pnpm review
-          pnpm rights --release
+          node tools/rights-report.mjs --verify "$REVIEW_CODE"
           pnpm build
           pnpm test
           pnpm lint

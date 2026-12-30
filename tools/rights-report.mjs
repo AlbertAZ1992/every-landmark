@@ -7,19 +7,20 @@ import { lookup } from "#lookup";
 import { imageFor } from "#cleared";
 import { assemble } from "#artifacts";
 import { writeQueue, checkDraft } from "#rights-queue";
+import { checklist, material, verifyReview } from "#release-review";
 
 const root = process.cwd();
 const mode = process.argv[2];
-const modes = ["--refresh", "--check", "--release", "--ledger", "--queue", "--draft"];
+const commands = ["--queue", "--draft", "--inspect", "--verify", "--ledger"];
+const modes = ["--refresh", "--check", "--release", ...commands];
 assert(!mode || modes.includes(mode), "Unknown mode");
-if (mode === "--draft" || mode === "--queue") {
-  assert(process.argv.length === 4, "Supply a draft JSON file or a fresh queue directory");
+if (commands.includes(mode)) {
+  assert(process.argv.length === 4 && process.argv[3], "Supply one review path or code");
 }
 const models = readModels(root);
 assert(models.length, "No models to review");
 audit(models);
 const proposal = mode === "--ledger";
-if (proposal) assert(process.argv[3], "Provide a candidate directory");
 const source = proposal ? resolve(process.argv[3]) : root;
 const rows = screening(models, source);
 const work = ".work/rights";
@@ -91,7 +92,8 @@ for (const row of rows) {
 }
 const { decisions, evidence } = ledger(source);
 const due = dueReviews(decisions);
-if (mode === "--release" || mode === "--check") {
+const release = ["--release", "--inspect", "--verify"].includes(mode);
+if (release || mode === "--check") {
   const ids = new Set(rows.map((r) => r.id));
   for (const id of Object.keys({ ...evidence, ...decisions })) {
     assert(ids.has(id), "Unknown model in ledger: " + id);
@@ -141,7 +143,7 @@ if (mode === "--check") {
   const missing = rows.filter((r) => !r.evidence && !r.declaration);
   assert(!missing.length, "Missing rights evidence: " + missing.map((r) => r.id).join(", "));
 }
-if (mode === "--release") {
+if (release) {
   const blocked = rows.filter(
     (r) => r.access !== "download" || r.approval.posterHash !== r.posterHash,
   );
@@ -149,4 +151,14 @@ if (mode === "--release") {
     !blocked.length,
     "Full site contains restricted files: " + blocked.map((r) => r.id).join(", "),
   );
+}
+if (mode === "--inspect") {
+  const directory = resolve(process.argv[3]);
+  const html = await checklist(root, rows, material(root));
+  await assemble(directory, (dest) => writeFileSync(join(dest, "index.html"), html));
+  console.log("Private release checklist:", join(directory, "index.html"));
+}
+if (mode === "--verify") {
+  verifyReview(rows, material(root), process.argv[3]);
+  console.log("Review code matches this edition. Confirm reviewer identity separately.");
 }

@@ -6,7 +6,7 @@ import { poster } from "#poster";
 import { imageFor } from "#cleared";
 import { record } from "#review";
 
-const escape = (value) =>
+export const escape = (value) =>
   String(value)
     .replaceAll("&", "&amp;")
     .replaceAll("<", "&lt;")
@@ -46,7 +46,7 @@ function fields(row) {
     </fieldset>`;
 }
 
-async function views(dir, row) {
+export async function views(dir, row) {
   const read = (name) => readFileSync(join(dir, name));
   const { view = [] } = JSON.parse(read("entry.json"));
   const [yaw = 0.5, pitch = 0.27] = view;

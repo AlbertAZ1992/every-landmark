@@ -131,6 +131,34 @@ Merge only verified entries into the existing decision map on a separate branch.
 Preserve other entries and run the full ledger check described below. Obtain
 independent approval before merging. A name typed in the form proves no identity.
 
+## Inspect the release
+
+For a final, independent pass over the **current downloads**, use a trusted
+checkout. This differs from the queue for pending submissions.
+
+```sh
+pnpm rights:inspect .work/edition-review
+```
+
+Open the private `index.html` in that directory. Compare each front, reverse
+and far view with the files. Follow the references and check the design,
+editable source, file license, exact credit and expiry. Review the project
+artwork and license scope at the end. Nothing is preselected or uploaded.
+
+**Hold for changes** keeps the code hidden. Correct the files or withdraw
+the affected entry before proceeding. This local checklist never edits the
+ledger or removes published files. **Show code** appears after every item
+is confirmed. Check the code against a fresh checkout before release.
+
+```sh
+pnpm rights:verify <review-code>
+```
+
+The code identifies the models, evidence, decisions, reviewed posters,
+project illustrations and licenses. It cannot authenticate a reviewer or
+grant rights. Keep the independent review on record. If the files change,
+regenerate the checklist in a fresh directory. Never publish the checklist.
+
 ## Reproduce the checks
 
 | Proposed change | What the trusted reviewer checks | Your decision |
@@ -296,7 +324,8 @@ It cannot publish a release or deploy the site.
    model change, inspect the report and confirm the reviewed merge is present.
 2. Open **Actions → Publish the library → Run workflow** on the default branch.
    Choose a fresh version such as `v1.0.0`. Never reuse a version.
-   Confirm the review checkbox only after checking the actual release materials.
+   Paste the [review code](#inspect-the-release) for that edition and confirm
+   the checkbox only after verifying the independent review.
 3. The workflow tests the build, prepares the files and verifies checksums.
    It publishes the GitHub Release first. Pages deploys only after that succeeds.
 4. Check the Community links, 3D views, single and bulk downloads and the
