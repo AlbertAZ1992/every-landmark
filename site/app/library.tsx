@@ -1,4 +1,5 @@
 "use client";
+import { ModelActions } from "@/model-actions";
 import Shield from "kubai-icons-react/duotone/icons/shield";
 import { archive } from "@/downloads.mjs";
 import { useEffect, useState } from "react";
@@ -57,26 +58,7 @@ function Cards({ items, density, range }: CardsProps) {
             <strong>{item.name}</strong>
             <small>{item.city}</small>
           </a>
-          {item.rights.access === "download" ? (
-            <a
-              className="getModel available"
-              download
-              href={item.download}
-              aria-label={"Download " + item.name + " ZIP"}
-            >
-              <Download trigger="parent" size={16} aria-hidden="true" />
-              <span>Download ZIP</span>
-            </a>
-          ) : (
-            <a
-              className="getModel restricted"
-              href={"./rights/#" + item.id}
-              aria-label={"No download. View rights for " + item.name}
-            >
-              <Shield size={16} trigger="parent" />
-              <span>{item.rights.access === "display" ? "Image only" : "No download"}</span>
-            </a>
-          )}
+          <ModelActions item={item} root="./" />
         </div>
       ))}
     </div>
@@ -253,10 +235,11 @@ function Intro({ items }: { items: Landmark[] }) {
             className="btn dark"
             download
             href={archive("models")}
-            title="All downloadable models, including their licenses and credits"
+            title="All models, licenses and credits (.zip)"
+            aria-label={"Download all " + count + " models as ZIP"}
           >
-            <Download trigger="parent" size={17} /> Download {count}{" "}
-            {count === 1 ? "model" : "models"}
+            <Download trigger="parent" size={17} aria-hidden="true" />
+            All {count} · ZIP
           </a>
         ) : (
           <a className="btn dark" href="./rights/">

@@ -433,27 +433,6 @@
   padding: 9px 16px;
   white-space: nowrap;
 }
-.tile:has(.getModel) .caption {
-  padding-bottom: 12px;
-}
-.getModel {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  align-self: center;
-  margin: auto 0 16px;
-  padding: 6px 13px;
-  gap: 6px;
-  font-size: clamp(11px, 5cqw, 13px);
-  font-weight: 640;
-  border: 1px solid var(--edge);
-  background: var(--porcelain);
-  border-radius: 40px;
-  box-shadow: var(--lift);
-}
-.getModel:hover {
-  border-color: #bbbbb9;
-}
 .explore {
   display: block;
   flex: 1;
@@ -497,7 +476,7 @@
 }
 .caption {
   line-height: 1.35;
-  padding: 2px 8px min(7cqw, 20px);
+  padding: 3px 8px 5px;
 }
 .caption:hover strong {
   text-decoration: underline;
@@ -521,24 +500,14 @@
   font-size: clamp(11px, 5.3cqw, 14px);
   color: var(--secondary);
 }
-.getModel.available {
-  color: white;
-  background: var(--ink);
-  border-color: var(--ink);
+.tile .modelActions {
+  align-self: center;
+  margin: auto 0 clamp(4px, 4cqw, 10px);
+  max-width: 100%;
 }
-.getModel.available svg {
-  color: white;
-}
-.getModel.restricted {
-  color: var(--secondary);
-  box-shadow: none;
-  border-color: transparent;
-  background: transparent;
-  padding-inline: 0;
-}
-.getModel.restricted:hover {
-  text-decoration: underline;
-  text-underline-offset: 3px;
+.tile .modelActions a {
+  width: clamp(28px, 25cqw, 38px);
+  height: clamp(32px, 25cqw, 38px);
 }
 @container (min-width:116px) {
   .caption strong {
@@ -547,18 +516,7 @@
     overflow-wrap: anywhere;
   }
 }
-@container (max-width:160px) {
-  .getModel {
-    margin-bottom: 12px;
-    padding: 6px 8px;
-    gap: 3px;
-  }
-}
 @container (max-width:115px) {
-  .getModel svg {
-    display: none;
-  }
-
   .caption small {
     display: none;
   }
@@ -569,14 +527,6 @@
   }
   .plate {
     height: 82cqw;
-  }
-}
-@container (max-width: 99px) {
-  .getModel span {
-    display: none;
-  }
-  .getModel svg {
-    display: block;
   }
 }
 @media (max-width: 1040px) {

@@ -20,7 +20,7 @@ The website links will be live after the first GitHub Pages release.
 Until then, **[browse all 22 on GitHub](docs/gallery.md)**, [run the gallery locally](docs/development.md#preview-the-site)
 or [build a lighthouse offline](#try-it-offline).
 
-On the local homepage, **Download Skill** gets the tool. **Demo GLBs** gets
+On the local homepage, **Get the Skill** gets the tool. **Demo GLBs** gets
 the ready-to-open fictional lighthouse and its recipe. In the gallery,
 **Downloadable** counts real landmarks with a current download decision.
 Select the cube to rotate a model or the down arrow to get its ZIP.

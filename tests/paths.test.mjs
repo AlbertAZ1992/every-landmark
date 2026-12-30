@@ -9,7 +9,7 @@ const catalog = JSON.parse(readFileSync(root + "/catalog.json", "utf8"));
 test("the Skill action and model availability describe two different downloads", () => {
   const visible = html.replace(/<script[^>]*>[\s\S]*?<\/script>/g, "").replace(/<[^>]*>/g, "");
   const count = catalog.filter((item) => item.rights.access === "download").length;
-  expect(visible).toContain("Download Skill");
+  expect(visible).toContain("Get the Skill");
   expect(visible).toContain("Demo GLBs");
   expect(html).toContain('href="' + archive("tideglass-light", "./", tag) + '"');
   expect(visible).toContain(
@@ -17,7 +17,15 @@ test("the Skill action and model availability describe two different downloads",
   );
   expect(visible).toContain("Downloadable " + count);
   expect(html).toContain('aria-label="Find a city or country"');
-  if (count === 0) expect(visible).not.toContain("Download ZIP");
+  expect(visible).not.toContain("Download ZIP");
+  const cards = html.replace(/<script[^>]*>[\s\S]*?<\/script>/g, "");
+  expect(cards.match(/class="modelActions"/g) ?? []).toHaveLength(catalog.length);
+  expect(cards.match(/data-access="download"/g) ?? []).toHaveLength(count);
+  for (const model of catalog) {
+    if (model.rights.access !== "download") continue;
+    expect(cards).toContain('aria-label="Download ' + model.name + ' ZIP"');
+    expect(cards).toContain('aria-label="View ' + model.name + ' in 3D"');
+  }
 });
 
 test("the review queue keeps pending work out of the download tab", () => {

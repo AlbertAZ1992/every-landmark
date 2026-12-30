@@ -142,21 +142,6 @@
   color: var(--secondary);
   margin-top: 8px;
 }
-.permission {
-  font-size: 12px;
-  font-weight: 640;
-  border: 1px solid var(--edge);
-  border-radius: 40px;
-  padding: 5px 11px;
-  white-space: nowrap;
-}
-.permission[data-access="download"] {
-  background: var(--ink);
-  color: var(--porcelain);
-}
-.permission[data-access="download"]:hover {
-  text-decoration: underline;
-}
 .learn {
   margin-top: 30px;
 }

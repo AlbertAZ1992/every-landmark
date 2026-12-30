@@ -1,7 +1,7 @@
 # Install EveryLandmark
 
 The Skill lives in `skills/everylandmark/`. Install it once in the project where
-you want to create models. On the home page, **Download Skill** gets the tool.
+you want to create models. On the home page, **Get the Skill** gets the tool.
 **Demo GLBs** gets a ready-to-open fictional lighthouse with two models, images
 and an editable recipe. No installation is needed to view those files.
 

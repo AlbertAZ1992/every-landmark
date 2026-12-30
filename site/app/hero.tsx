@@ -65,7 +65,7 @@ export function Hero({ items }: { items: Landmark[] }) {
       <div className="actions">
         <a className="btn dark" href={archive("everylandmark")} download>
           <Download trigger="parent" size={21} />
-          Download Skill
+          Get the Skill
         </a>
         <a className="btn secondary" href={archive("tideglass-light")} download>
           <Download trigger="parent" size={21} />

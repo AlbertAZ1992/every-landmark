@@ -1,11 +1,11 @@
 import { readFileSync } from "node:fs";
+import { ModelActions } from "@/model-actions";
 import { Header } from "@/header";
 import { SiteFooter } from "@/footer";
 import { byline, link, place } from "@/filter";
 import { modelAsset } from "@/downloads.mjs";
 import { describe, StructuredData, siteUrl } from "@/seo";
 import type { Landmark } from "@/types";
-import Download from "kubai-icons-react/duotone/icons/download";
 import Cube from "kubai-icons-react/duotone/icons/cube";
 import "@/landmarks/landmark.css";
 
@@ -89,7 +89,6 @@ export default async function Page(ctx: Context) {
   const base = root + files;
   const image = "poster.webp";
   const viewer = root + link(item);
-  const zip = item.download?.startsWith("./") ? root + item.download.slice(2) : item.download;
   return (
     <>
       <Header root={root} area="Library" online={online} />
@@ -138,16 +137,7 @@ export default async function Page(ctx: Context) {
             Revision {item.revision}
           </p>
           <Meshes item={item} />
-          {item.rights.access === "download" ? (
-            <a className="btn dark" href={zip} download>
-              <Download size={18} />
-              Download ZIP
-            </a>
-          ) : (
-            <a className="btn dark" href={"../../rights/#" + item.id}>
-              No download · View rights →
-            </a>
-          )}
+          <ModelActions item={item} root={root} />
           <p>
             <strong>
               {item.rights.access === "hold"

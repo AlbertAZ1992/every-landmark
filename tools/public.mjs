@@ -25,16 +25,29 @@ const escape = (value) =>
     .replaceAll(">", "&gt;")
     .replaceAll('"', "&quot;");
 
+function action(name, file, download) {
+  const label = escape((download ? "Download " : "View poster of ") + name);
+  const icon = download
+    ? "M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"
+    : "M3 12Q12-3 21 12Q12 27 3 12ZM15 12a3 3 0 1 1-6 0a3 3 0 1 1 6 0";
+  return [
+    '<a href="library/' + escape(file) + '" title="' + label + '"',
+    ' aria-label="' + label + '"' + (download ? " download" : "") + ">",
+    '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none"',
+    ' stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">',
+    '<path d="' + icon + '"/></svg></a>',
+  ].join("");
+}
+
 function card(item) {
-  const action =
-    item.access === "download"
-      ? '<a download href="library/' + item.file + '">Download ZIP</a> · ' + escape(item.license)
-      : "Image only";
+  const preview = action(item.name, item.image, false);
+  const file = item.access === "download" ? action(item.name, item.file, true) : "";
   return [
     '<article><img alt="" width="220" height="220" src="library/' + item.image + '">',
     "<h3>" + escape(item.name) + "</h3>",
     "<p>" + escape(item.city) + " · r" + item.revision + "</p>",
-    "<p>" + action + "</p>",
+    '<div class="pair">' + preview + file + "</div>",
+    "<small>" + (file ? escape(item.license) : "Image only") + " · </small>",
     "<small>" + escape(item.credit) + " · Review by " + escape(item.expires) + "</small>",
     "</article>",
   ].join("\n");
@@ -68,7 +81,11 @@ nav a{border:1px solid #ccc;border-radius:32px;padding:11px 21px;text-decoration
 nav a:first-child{color:white;background:#191919;border-color:#191919}
 img{max-width:100%;height:auto}small{color:#615f5c}
 section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:24px}
-article{overflow-wrap:anywhere}article p{margin:6px 0}
+article{overflow-wrap:anywhere;text-align:center}
+.pair{display:flex;justify-content:center;color:#555}
+.pair a{display:grid;place-items:center;width:42px;height:42px;border-radius:50%}
+.pair a:hover,.pair a:focus-visible{background:#f1f1ef;color:#191919}
+article p{margin:6px 0}
 </style>
 <header>
 <h1>EveryLandmark</h1>

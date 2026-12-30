@@ -1,4 +1,5 @@
 "use client";
+import { ModelActions } from "@/model-actions";
 import { Pager, usePages } from "@/pagination";
 import { useEffect, useState } from "react";
 import type { Landmark } from "@/types";
@@ -65,21 +66,7 @@ function Row({ item, online, outside }: { item: Landmark; online: boolean; outsi
           {online ? "Send a source" : "Prepare a correction"} →
         </a>
       </div>
-      {r.access === "download" && item.download ? (
-        <a
-          className="permission"
-          data-access="download"
-          href={item.download.replace(/^\.\//, "../")}
-          download
-          aria-label={"Download " + item.name + " ZIP"}
-        >
-          Download ZIP
-        </a>
-      ) : (
-        <span className="permission" data-access={r.access}>
-          {label}
-        </span>
-      )}
+      <ModelActions item={item} root="../" />
     </li>
   );
 }
@@ -126,7 +113,7 @@ export function Register({ items, online }: { items: Landmark[]; online: boolean
       <p>
         {available} for download · {stills} image only · {held} on hold
       </p>
-      {held > 0 && <p>Only entries with a Download ZIP button are available as 3D models.</p>}
+      {held > 0 && <p>The down arrow marks models you can download. A shield opens the review.</p>}
       <input
         className="findReview"
         type="search"

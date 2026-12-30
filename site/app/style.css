@@ -737,3 +737,40 @@ dd {
     transform: none;
   }
 }
+
+.modelActions {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  color: var(--secondary);
+}
+.modelActions a {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border-radius: 50%;
+  transition: background-color 140ms, color 140ms, box-shadow 140ms;
+}
+.modelActions .kubai-icon {
+  color: currentColor;
+}
+.modelActions a:is(:hover, :focus-visible) {
+  color: var(--ink);
+  background-color: #ffffffed;
+  box-shadow: 0 1px 4px #19191818, inset 0 0 0 1px #19191812;
+}
+.modelActions a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+.modelActions a:active {
+  background-color: var(--edge);
+  box-shadow: none;
+}
+@media (pointer: coarse) {
+  .modelActions a, .tile .modelActions a {
+    min-height: 44px;
+  }
+}
