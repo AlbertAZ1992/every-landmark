@@ -1,0 +1,98 @@
+.landmarkPage {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(320px, 1fr);
+  gap: clamp(36px, 6vw, 92px);
+  max-width: 1130px;
+  align-items: center;
+  padding-block: clamp(32px, 5vw, 76px);
+}
+.landmarkPage .portrait {
+  display: grid;
+  justify-items: center;
+  background: linear-gradient(#f8f8f7, #efefed);
+  border-radius: 28px;
+  padding: 10px 10px 28px;
+}
+.landmarkPage .portrait .btn {
+  padding: 11px 20px;
+  border-radius: 32px;
+  text-decoration: none;
+}
+.landmarkPage .portrait:hover .btn {
+  transform: translateY(-2px);
+}
+.landmarkPage img {
+  width: 100%;
+  max-width: 540px;
+  max-height: 58svh;
+  height: auto;
+  object-fit: contain;
+}
+.landmarkPage h1 {
+  font: 620 clamp(36px, 4.6vw, 66px)/1.06 var(--serif);
+  letter-spacing: -0.043em;
+  margin: 22px 0;
+  text-wrap: balance;
+}
+.landmarkPage article {
+  overflow-wrap: anywhere;
+}
+.landmarkPage p,
+.landmarkPage li {
+  color: var(--secondary);
+  margin: 14px 0;
+}
+.landmarkPage article a:not(.btn) {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-color: var(--edge);
+}
+.landmarkPage article a:hover {
+  text-decoration-color: currentColor;
+}
+.landmarkPage dl {
+  display: block;
+  margin-block: 20px 28px;
+  padding: 0;
+  border-bottom: 0;
+  border-top: 1px solid var(--line);
+}
+.landmarkPage dl div {
+  display: flex;
+  gap: 6px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--line);
+  padding: 14px 0;
+  font-size: 14px;
+}
+.landmarkPage dt,
+.landmarkPage summary {
+  font-weight: 650;
+}
+.landmarkPage summary {
+  cursor: pointer;
+}
+.landmarkPage dd {
+  margin: 0;
+  color: var(--secondary);
+  font-variant-numeric: tabular-nums;
+}
+.landmarkPage details {
+  border-block: 1px solid var(--line);
+  padding-block: 16px;
+  margin-block: 24px;
+}
+.landmarkPage .btn {
+  margin: 0;
+}
+@media (max-width: 760px) {
+  .landmarkPage {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .landmarkPage img {
+    max-height: 43svh;
+  }
+}

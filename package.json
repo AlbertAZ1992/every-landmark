@@ -1,0 +1,73 @@
+{
+  "name": "every-landmark",
+  "private": true,
+  "type": "module",
+  "imports": {
+    "#public": "./tools/public.mjs",
+    "#artifacts": "./tools/artifacts.mjs",
+    "#skill": "./tools/skill.mjs",
+    "#cleared": "./tools/cleared.mjs",
+    "#rights-queue": "./tools/rights-queue.mjs",
+    "#rights": "./tools/rights.mjs",
+    "#lookup": "./skills/everylandmark/scripts/rights-lookup.mjs",
+    "#compiler": "./skills/everylandmark/scripts/compiler.mjs",
+    "#downloads": "./site/app/downloads.mjs",
+    "#skill-submission": "./skills/everylandmark/scripts/submission.mjs",
+    "#submission": "./tools/submission.mjs",
+    "#review": "./tools/review.mjs",
+    "#ranking": "./skills/everylandmark/scripts/ranking.mjs",
+    "#check": "./skills/everylandmark/scripts/check.mjs",
+    "#filter": "./site/app/filter.ts",
+    "#documents": "./tools/documents.mjs",
+    "#library": "./tools/library.mjs",
+    "#search": "./tools/search.mjs",
+    "#catalog": "./tools/catalog.mjs",
+    "#poster": "./tools/poster.mjs",
+    "#preview": "./tools/preview.mjs"
+  },
+  "scripts": {
+    "public:prepare": "node tools/public.mjs prepare",
+    "public:verify": "node tools/public.mjs verify",
+    "skill:export": "node tools/skill.mjs",
+    "stage-release": "node tools/stage.mjs",
+    "rights:queue": "node tools/rights-report.mjs --queue",
+    "rights:draft": "node tools/rights-report.mjs --draft",
+    "rights:export": "node tools/cleared.mjs",
+    "rights": "node tools/rights-report.mjs",
+    "submission": "node tools/submission.mjs",
+    "review": "node tools/review.mjs",
+    "inspect-model": "node tools/report.mjs",
+    "build": "node tools/samples.mjs && cd site && next build --webpack",
+    "preview": "node tools/preview.mjs",
+    "test": "vitest run",
+    "lint": "oxlint examples tools tests site/app skills/everylandmark/scripts",
+    "typecheck": "tsc -p site --noEmit"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "6.0.1",
+    "@fontsource-variable/plus-jakarta-sans": "6.0.1",
+    "@fontsource/caveat": "6.0.1",
+    "@icons-pack/react-simple-icons": "13.8.0",
+    "kubai-icons-react": "0.36.0",
+    "next": "16.5.3",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.1",
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "@types/three": "0.180.0",
+    "marked": "18.4.4",
+    "oxfmt": "0.77.0",
+    "oxlint": "1.75.0",
+    "sharp": "0.35.6",
+    "typescript": "6.0.3",
+    "vitest": "4.1.12"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "pnpm@10.26.0"
+}

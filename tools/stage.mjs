@@ -1,0 +1,89 @@
+import { execFileSync } from "node:child_process";
+import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
+import {
+  copyFileSync,
+  mkdirSync,
+  readFileSync,
+  readdirSync,
+  statSync,
+  writeFileSync,
+} from "node:fs";
+import { basename, join } from "node:path";
+import { archive, modelAsset, releaseBase } from "#downloads";
+
+const tag = process.env.RELEASE_TAG;
+const prefix = releaseBase(tag);
+execFileSync(process.execPath, ["tools/rights-report.mjs", "--release"], { stdio: "inherit" });
+const source = "site/out";
+const root = join(".work", "release", tag);
+const downloads = join(root, "downloads");
+const pages = join(root, "pages");
+const catalog = JSON.parse(readFileSync(join(source, "catalog.json")));
+const cleared = JSON.parse(readFileSync(".work/rights/report.json"));
+assert.equal(catalog.length, cleared.length, "Rebuild the catalog");
+for (const row of cleared) {
+  const item = catalog.find((entry) => entry.id === row.id);
+  assert.equal(item?.rights?.fingerprint, row.fingerprint, "Stale model or evidence");
+  assert.equal(item.rights.access, "download", "Stale permissions");
+  const file = join(source, "examples", row.id, "poster.webp");
+  assert.equal(createHash("sha256").update(readFileSync(file)).digest("hex"), row.posterHash);
+}
+const names = new Set();
+const exclude = new Set();
+const checksums = [];
+
+function addFile(path, url, digest) {
+  assert(url.startsWith(prefix), "Mismatched release URL");
+  const name = basename(url);
+  assert(/^[a-z0-9.-]+$/.test(name) && !names.has(name), "Invalid or duplicate asset");
+  const file = join(source, path);
+  assert(statSync(file).size < 2 ** 31, "Split the release into smaller files");
+  const sha = createHash("sha256").update(readFileSync(file)).digest("hex");
+  if (digest) assert.equal(sha, digest, path);
+  copyFileSync(file, join(downloads, name));
+  names.add(name);
+  checksums.push(sha + "  " + name);
+  if (!name.endsWith(".glb")) exclude.add(path);
+}
+
+function addModel(item) {
+  const { id, base, download, sha256 } = item;
+  assert(/^[a-z0-9]+(-[a-z0-9]+)*$/.test(id));
+  assert.equal(base, "./examples/" + id + "/");
+  assert.equal(download, modelAsset(id, "zip", tag));
+  addFile(join(base, id + ".zip"), download, sha256);
+  for (const tier of ["near", "far"]) {
+    const name = tier + ".glb";
+    addFile(join(base, name), modelAsset(id, name, tag), item[tier].sha256);
+  }
+  if (item.hasRecipe) addFile(join(base, "recipe.json"), modelAsset(id, "recipe.json", tag));
+}
+
+function stagePage(entry) {
+  assert(!entry.isSymbolicLink());
+  if (entry.isDirectory()) return;
+  const file = join(entry.parentPath, entry.name);
+  const path = file.slice(source.length + 1);
+  if (exclude.has(path)) return;
+  assert(!path.endsWith(".zip") && entry.name !== "recipe.json", "Unexpected download");
+  assert(!/(^|\/)(local|\.[^/]+)(\/|$)/.test(path) || path === ".nojekyll", path);
+  const dest = join(pages, path);
+  mkdirSync(join(dest, ".."), { recursive: true });
+  copyFileSync(file, dest);
+}
+
+const html = readFileSync(join(source, "index.html"), "utf8");
+const archives = ["models", "everylandmark", "tideglass-light"];
+for (const name of archives) {
+  assert(html.includes('href="' + archive(name, "./", tag) + '"'), "Rebuild with RELEASE_TAG set");
+}
+mkdirSync(join(".work", "release"), { recursive: true });
+mkdirSync(root);
+mkdirSync(downloads);
+for (const name of archives) addFile(name + ".zip", archive(name, "./", tag));
+for (const item of catalog) addModel(item);
+assert(names.size < 1000, "Too many release files. Split this collection before publishing.");
+writeFileSync(join(downloads, "SHA256SUMS"), checksums.sort().join("\n") + "\n");
+for (const file of readdirSync(source, { recursive: true, withFileTypes: true })) stagePage(file);
+console.log(root, catalog.length, "models,", names.size + 1, "release files including SHA256SUMS");

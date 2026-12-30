@@ -1,0 +1,61 @@
+.pager,
+.pager div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.pager {
+  margin: 0 0 14px;
+  font-weight: 540;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  color: var(--secondary);
+}
+.pager .mode {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  color: var(--ink);
+  padding: 8px 0;
+}
+.pager div {
+  margin-left: auto;
+}
+.pager div button {
+  border: 1px solid var(--edge);
+  background: var(--porcelain);
+  box-shadow: var(--lift);
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+  font: 22px/1 system-ui;
+  color: var(--ink);
+}
+.pager button:enabled:hover {
+  text-decoration: underline;
+}
+.pager div button:enabled:hover {
+  border-color: currentColor;
+  text-decoration: none;
+}
+.grid + .pager,
+.register ul + .pager {
+  margin-top: 22px;
+}
+@media (scripting: enabled) {
+  .grid .tile[data-outside],
+  .register ul li[data-outside] {
+    display: none;
+  }
+}
+@media (max-width: 480px) {
+  .pager,
+  .pager div {
+    gap: 8px;
+    font-size: 12px;
+  }
+}
+@media (max-width: 350px) {
+  .pager > span {
+    display: none;
+  }
+}

@@ -1,0 +1,13 @@
+# Keep decisions separate from community model changes.
+/rights/ @AlbertAZ1992
+/tools/rights*.mjs @AlbertAZ1992
+/tools/cleared.mjs @AlbertAZ1992
+/tools/review.mjs @AlbertAZ1992
+/skills/everylandmark/scripts/ @AlbertAZ1992
+/package.json @AlbertAZ1992
+/tools/skill-files.txt @AlbertAZ1992
+/tools/artifacts.mjs @AlbertAZ1992
+/tools/skill.mjs @AlbertAZ1992
+/tools/public.mjs @AlbertAZ1992
+/tools/stage.mjs @AlbertAZ1992
+/.github/ @AlbertAZ1992

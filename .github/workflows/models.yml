@@ -1,0 +1,82 @@
+name: Review landmark packages
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Check out the trusted reviewer
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: reviewer
+          persist-credentials: false
+      - name: Read the proposed merge as data
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 2
+          path: candidate
+          persist-credentials: false
+      - name: Identify model changes in the merge
+        id: scope
+        working-directory: candidate
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^1)" = "$BASE_SHA"
+          changes=$(git diff --name-only --no-renames --no-ext-diff HEAD^1 HEAD -- models)
+          if [[ -n "$changes" ]]; then
+            echo 'models=true' >> "$GITHUB_OUTPUT"
+          fi
+          if ! git diff --quiet --no-ext-diff HEAD^1 HEAD -- rights; then
+            echo 'ledger=true' >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.scope.outputs.models == 'true' || steps.scope.outputs.ledger == 'true'
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: 22
+          package-manager-cache: false
+      - name: Check files, revisions, duplicates and rights declarations
+        if: steps.scope.outputs.models == 'true'
+        working-directory: reviewer
+        run: node tools/review.mjs --candidate "$GITHUB_WORKSPACE/candidate"
+      - name: Check proposed evidence and decisions using the base models
+        if: steps.scope.outputs.ledger == 'true'
+        working-directory: reviewer
+        run: |
+          set -euo pipefail
+          corepack enable
+          pnpm install --frozen-lockfile --ignore-scripts
+          node tools/rights-report.mjs --ledger "$GITHUB_WORKSPACE/candidate"
+      - name: Screen evidence and render both levels with the trusted reviewer
+        if: steps.scope.outputs.models == 'true'
+        working-directory: reviewer
+        env:
+          BASE_REF: ${{ github.event.pull_request.base.sha }}
+          MODEL_REF: ${{ github.event.pull_request.head.sha }}
+          EVERYLANDMARK_CONTACT: ${{ github.event.repository.private == false && github.event.repository.html_url || '' }}
+        run: |
+          set -euo pipefail
+          corepack enable
+          pnpm install --frozen-lockfile --ignore-scripts
+          node tools/report.mjs --candidate "$GITHUB_WORKSPACE/candidate"
+          cp .work/review.html "$RUNNER_TEMP/review.html"
+          {
+            echo '### Model rights review'
+            echo "Base $BASE_REF · Submission $MODEL_REF"
+            echo 'See the report for declared reuse and missing evidence.'
+            echo 'A passing file check never authorizes publication.'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Save the offline review for maintainers
+        if: steps.scope.outputs.models == 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: model-review
+          path: ${{ runner.temp }}/review.html
+          if-no-files-found: error
+          retention-days: 14
