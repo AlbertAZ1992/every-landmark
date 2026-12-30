@@ -170,14 +170,14 @@
     "editable": true
   },
   "giant-wild-goose": {
-    "fingerprint": "73944f92e3d65dad99eb3527155bcfb2cc6b9048fbe188834710cfbe8ef62a4d",
+    "fingerprint": "65f1bb680879597db058dd4c05e104187ed5b502c60ca3b148c830fdf4c551db",
     "posterHash": "7a46be80d54a4dac365af9b3e117d39cd444e5a4fb0147c5939e918b53abd161",
     "use": "download",
     "reviewer": "Codex (AI, local project review at owner request)",
     "reviewed": "2026-12-30",
     "expires": "2027-12-30",
-    "basis": "The municipal record dates the original pagoda to 652. The study uses only the historic seven-tier form, outside the ordinary term, with no modern plaza, statues, inscriptions or survey materials.",
-    "source": "https://xadfz.xa.gov.cn/xadq/rwxa/1802954373708996609.html",
+    "basis": "The heritage account dates the original pagoda to 652. The study depicts the historic seven-tier form and omits modern plaza works, statues, inscriptions and survey material.",
+    "source": "https://wwj.beijing.gov.cn/bjww/362679/483700/743660540/index.html",
     "credit": "Model © 2026 EveryLandmark contributors (MIT)",
     "subject": true,
     "geometry": true,

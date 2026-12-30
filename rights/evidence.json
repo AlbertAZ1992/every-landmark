@@ -345,12 +345,13 @@
     "digest": "0e529c9db8fee6070d1e418dbb323416dfd26f683ebbfb70e580db09b1301bda",
     "checked": "2026-12-30",
     "route": "download",
-    "source": "https://xadfz.xa.gov.cn/xadq/rwxa/1802954373708996609.html",
+    "source": "https://wwj.beijing.gov.cn/bjww/362679/483700/743660540/index.html",
     "additional": [
+      "https://en.xa.gov.cn/CultureTravel/Attractions/1691691504798126082.html",
       "https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html",
       "https://wwj.beijing.gov.cn/bjww/362760/362767/556574/556607/wwzpdbsyjbhxf/556998/index.html"
     ],
-    "note": "Xi’an dates the pagoda to 652 and describes seven tiers. The imported lead says 648. Use the municipal description for the tower and check later rebuilding separately. The model omits the modern plaza and statues.",
+    "note": "The Beijing Municipal Cultural Heritage Bureau dates the original structure to 652 and distinguishes the later seven-tier profile from the first five tiers. The 648 lead does not match the cited construction date. The original municipal link in the recipe is intermittent.",
     "qid": "Q1047061",
     "facts": {
       "name": "Giant Wild Goose Pagoda",
