@@ -23,7 +23,11 @@ test("each illustrated landmark links to its own package and both levels of deta
         .toString(),
     ).toBe("WEBP");
   }
-  expect([...ids].sort()).toEqual(readdirSync("models").sort());
+  const photos = readdirSync("docs/collection").map((p) => p.replace(/\.webp$/, ""));
+  expect([...ids].sort()).toEqual(photos.sort());
+  expect(ids.size).toBeGreaterThan(0);
+  const catalog = JSON.parse(read("site/out/catalog.json"));
+  expect(catalog.map((m) => m.id).sort()).toEqual(readdirSync("models").sort());
 });
 
 test("repository links resolve without the website", () => {
@@ -78,7 +82,7 @@ test("project installs use the bundled Skill name and the right agent flag", () 
   for (const path of ["README.md", "skills/everylandmark/README.md"])
     expect(read(path)).toContain(base + " --skill " + name);
   for (const agent of ["codex", "claude-code", "cursor"])
-    expect(read("docs/install.md")).toContain(base + " -s " + name + " -a " + agent + "\n");
+    expect(read("docs/install.md")).toContain(base + " -s " + name + " -a " + agent + " --project\n");
   expect(read("site/out/docs/install/index.html")).toContain(base);
 });
 

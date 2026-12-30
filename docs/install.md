@@ -17,19 +17,19 @@ the installation destination when prompted. Choose **Project** for this folder.
 **Codex**
 
 ```sh
-npx skills add AlbertAZ1992/every-landmark -s everylandmark -a codex
+npx skills add AlbertAZ1992/every-landmark -s everylandmark -a codex --project
 ```
 
 **Claude Code**
 
 ```sh
-npx skills add AlbertAZ1992/every-landmark -s everylandmark -a claude-code
+npx skills add AlbertAZ1992/every-landmark -s everylandmark -a claude-code --project
 ```
 
 **Cursor**
 
 ```sh
-npx skills add AlbertAZ1992/every-landmark -s everylandmark -a cursor
+npx skills add AlbertAZ1992/every-landmark -s everylandmark -a cursor --project
 ```
 
 For another agent, omit `-a` and choose it from the list. The CLI runs through
@@ -42,8 +42,13 @@ If Git can’t read the repository, use a copy you have permission to access.
 With an existing checkout, replace the source in the command with its path.
 
 ```sh
-npx skills add /path/to/every-landmark --skill everylandmark
+npx skills add /path/to/every-landmark --skill everylandmark --project
 ```
+
+We tested project installs with the skills CLI 1.13.1. In that version, the
+Codex and Cursor project copies live under `.agents/skills/everylandmark/`.
+Claude Code uses `.claude/skills/everylandmark/`. For a self-contained copy,
+add `--copy`. Check the destination printed by your CLI.
 
 For manual installation, copy the whole `skills/everylandmark` folder into
 your agent’s skills directory. A release ZIP contains the same folder.
@@ -73,7 +78,7 @@ uses your agent's research tools or [your own references](../skills/everylandmar
 
 Keep edited recipes and exported models in your project. For CLI-managed installs,
 run `npx skills check everylandmark` first, review any changes, then use
-`npx skills update everylandmark`. For manual installs, replace the Skill folder
+`npx skills update everylandmark --project`. For manual installs, replace the Skill folder
 with a reviewed copy. Existing models keep their geometry until you rebuild them.
 
 [Try the examples](../examples/README.md) · [Build the website](development.md#preview-the-site)

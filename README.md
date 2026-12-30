@@ -12,12 +12,12 @@ An AI skill for building editable 3D landmarks. See who made each model, where t
 
 [![Twelve landmarks turning in 3D, from the Eiffel Tower to the Hall of Prayer](docs/landmarks.webp)](https://albertaz1992.github.io/every-landmark/#library)
 
-**22 models** · **16 cities** · **2 levels of detail** · [Rights & review](#check-what-you-can-share)
+**22 featured models** · **16 cities** · **2 levels of detail** · [Rights & review](#check-what-you-can-share)
 
 </div>
 
 The website links will be live after the first GitHub Pages release.
-Until then, **[browse all 22 on GitHub](docs/gallery.md)**, [run the gallery locally](docs/development.md#preview-the-site)
+Until then, **[browse the 22 featured models on GitHub](docs/gallery.md)**, [run the gallery locally](docs/development.md#preview-the-site)
 or [build a lighthouse offline](#try-it-offline).
 
 On the local homepage, **Get the Skill** gets the tool. **Demo GLBs** gets
@@ -112,7 +112,7 @@ credit and next review date. Check current availability before reuse.
 | [Hall of Prayer](models/hall-of-prayer/) | Beijing | [17,632 triangles](models/hall-of-prayer/near.glb) | [4,180](models/hall-of-prayer/far.glb) |
 | [Tower Bridge](models/tower-bridge/) | London | [9,740 triangles](models/tower-bridge/near.glb) | [2,492](models/tower-bridge/far.glb) |
 
-**[Browse all 22 landmarks →](docs/gallery.md)**
+**[Browse the 22 featured landmarks →](docs/gallery.md)**
 
 Both meshes use metres, share an origin and point up along Y. The first collection
 consists of unplaced architectural studies. Check position and orientation before

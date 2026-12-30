@@ -1,4 +1,4 @@
-# The landmark collection
+# Selected landmarks
 
 From the timber eaves of Liuhe Pagoda to the towers of London. Each thumbnail
 comes from the detailed GLB, framed independently so you can see the shape.
