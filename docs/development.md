@@ -94,6 +94,15 @@ archive is absent if no downloads qualify. Each folder includes `LICENSE`
 and `REUSE.txt`. A model may omit its recipe. Check
 `hasRecipe` and read the package license before use. A study has no map anchor.
 
+## Refresh a featured image
+
+The GitHub gallery uses the exact approved poster for each featured model.
+If a reviewed update changes a poster, build the site and copy
+`site/out/examples/<id>/poster.webp` to `docs/collection/<id>.webp` in the same
+maintainer change as the new review decision. Keep additions to the featured
+set separate from model submissions. A test checks each image against the
+recorded review.
+
 ## Test a change
 
 Build first. The tests inspect the exported pages, example packages and archives.

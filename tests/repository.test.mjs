@@ -1,4 +1,5 @@
 import sharp from "sharp";
+import { createHash } from "node:crypto";
 import { renderDoc } from "#documents";
 import { test, expect } from "vitest";
 import { readFileSync, readdirSync, existsSync } from "node:fs";
@@ -9,9 +10,12 @@ const read = (path) => readFileSync(path, "utf8");
 test("each illustrated landmark links to its own package and both levels of detail", () => {
   const gallery = read("docs/gallery.md");
   const ids = new Set();
+  const decisions = JSON.parse(read("rights/decisions.json"));
   for (const [, title, id] of gallery.matchAll(/!\[([^\]]+)\]\(collection\/([\w-]+)\.webp\)/g)) {
     expect(ids.has(id)).toBe(false);
     ids.add(id);
+    const image = readFileSync("docs/collection/" + id + ".webp");
+    expect(createHash("sha256").update(image).digest("hex")).toBe(decisions[id].posterHash);
     const folder = "models/" + id + "/";
     expect(JSON.parse(read(folder + "manifest.json")).name).toBe(title);
     expect(gallery).toContain("](../" + folder + ")");

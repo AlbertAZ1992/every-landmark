@@ -20,11 +20,10 @@ The website links will be live after the first GitHub Pages release.
 Until then, **[browse the 22 featured models on GitHub](docs/gallery.md)**, [run the gallery locally](docs/development.md#preview-the-site)
 or [build a lighthouse offline](#try-it-offline).
 
-On the local homepage, **Get the Skill** gets the tool. **Demo GLBs** gets
-the ready-to-open fictional lighthouse and its recipe. In the gallery,
-**Downloadable** counts real landmarks with a current download decision.
-Select the cube to rotate a model or the down arrow to get its ZIP.
-The library toolbar also offers a single archive of every eligible model.
+Choose **Get the Skill** to build your own models or **Demo GLBs** to try the
+lighthouse. In the gallery, filter by **Downloadable**. Select the cube to
+rotate a model or the down arrow to get its ZIP. The toolbar offers the whole
+collection in one archive.
 
 Ask your agent *“Which landmarks in London can I download?”* with a current
 publisher index. The Skill can [list available ZIPs and verify your copy](skills/everylandmark/README.md#which-landmarks-can-i-download)
@@ -118,9 +117,10 @@ Both meshes use metres, share an origin and point up along Y. The first collecti
 consists of unplaced architectural studies. Check position and orientation before
 putting one on a map.
 
-The [local gallery](docs/development.md#preview-the-site) includes private review
-files. Use [the approved export](MAINTAINERS.md#prepare-only-the-cleared-subset)
-for distribution. Check logos and promotional use separately.
+During development the [local gallery](docs/development.md#preview-the-site)
+may include submissions awaiting review. Distribute only
+[the approved export](MAINTAINERS.md#prepare-only-the-cleared-subset).
+Check logos and promotional use separately.
 
 ## Try it offline
 

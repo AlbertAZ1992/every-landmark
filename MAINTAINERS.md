@@ -211,8 +211,8 @@ a fresh review. No held entry appears. An empty list is valid. The output
 directory appears only after every selected item passes validation. Rebuild
 after revocation and remove old copies from locations under your control.
 
-The full site is a trusted local workspace. It contains GLBs, recipes, internal ZIPs
-and review imagery, including held works. Do not upload `site/out` or enable public
+Local builds can include review images, meshes and recipes awaiting approval.
+Only eligible models receive a ZIP. Do not upload `site/out` or enable public
 repository visibility as a shortcut. Review Git history, Skill examples, logo,
 cover art, archives, previous releases and video frames separately. Full release
 staging stops until every included model qualifies for download. This control

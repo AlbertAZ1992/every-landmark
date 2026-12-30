@@ -1,7 +1,8 @@
 # Selected landmarks
 
-From the timber eaves of Liuhe Pagoda to the towers of London. Each thumbnail
-comes from the detailed GLB, framed independently so you can see the shape.
+Explore the timber eaves of Liuhe Pagoda and the towers of London.
+Each image matches the reviewed poster for its model. Open the model's folder
+for the license, creator credits and sources.
 
 **Select a building** for its source files, license and credits. Select **Near** or
 **Far** to open a mesh on GitHub, then choose **Download raw file**.
