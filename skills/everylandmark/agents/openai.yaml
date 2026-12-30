@@ -1,0 +1,4 @@
+interface:
+  display_name: "EveryLandmark"
+  short_description: "Design city landmarks and export matched 3D models"
+  default_prompt: "Use $everylandmark to model a city landmark and check both levels of detail."

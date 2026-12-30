@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EveryLandmark entry.json",
+  "type": "object",
+  "required": [
+    "schema",
+    "id",
+    "revision",
+    "kind",
+    "authors",
+    "license"
+  ],
+  "properties": {
+    "schema": {
+      "const": "everylandmark-package/0.1"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "kind": {
+      "enum": [
+        "study",
+        "placed",
+        "fictional"
+      ]
+    },
+    "authors": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "minItems": 1
+    },
+    "license": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9.+-]*$"
+    },
+    "keys": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^(wikidata:Q[1-9][0-9]*|osm:(node|way|relation)/[1-9][0-9]*)$"
+      }
+    },
+    "city": {
+      "type": "string",
+      "pattern": "\\S",
+      "maxLength": 100
+    },
+    "country": {
+      "type": "string",
+      "pattern": "\\S",
+      "maxLength": 100
+    },
+    "view": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "prefixItems": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "number",
+          "minimum": -1.57,
+          "maximum": 1.57
+        }
+      ]
+    }
+  }
+}

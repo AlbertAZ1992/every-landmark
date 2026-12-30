@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+.private/
+.work/
+.pnpm-store/
+site/public/
+site/next-env.d.ts
+*.tsbuildinfo
+*.log
+.DS_Store
+.env*

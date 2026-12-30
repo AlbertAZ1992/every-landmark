@@ -1,0 +1,148 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EveryLandmark manifest.json",
+  "type": "object",
+  "required": [
+    "schema",
+    "name",
+    "signature",
+    "units",
+    "axes",
+    "height",
+    "sources",
+    "estimates",
+    "site",
+    "models"
+  ],
+  "properties": {
+    "schema": {
+      "const": "everylandmark/1"
+    },
+    "name": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "signature": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "units": {
+      "const": "m"
+    },
+    "axes": {
+      "const": [
+        "east",
+        "up",
+        "south"
+      ]
+    },
+    "height": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "minItems": 1
+    },
+    "estimates": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      }
+    },
+    "site": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "required": [
+            "lat",
+            "lon",
+            "heading"
+          ],
+          "properties": {
+            "lat": {
+              "type": "number",
+              "minimum": -90,
+              "maximum": 90
+            },
+            "lon": {
+              "type": "number",
+              "minimum": -180,
+              "maximum": 180
+            },
+            "heading": {
+              "type": "number",
+              "minimum": 0,
+              "exclusiveMaximum": 360
+            }
+          }
+        }
+      ]
+    },
+    "models": {
+      "type": "object",
+      "required": [
+        "near",
+        "far"
+      ],
+      "properties": {
+        "near": {
+          "$ref": "#/$defs/level"
+        },
+        "far": {
+          "$ref": "#/$defs/level"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "level": {
+      "type": "object",
+      "required": [
+        "bytes",
+        "sha256",
+        "triangles",
+        "min",
+        "max"
+      ],
+      "properties": {
+        "bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "triangles": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "min": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "number"
+          }
+        },
+        "max": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "number"
+          }
+        }
+      }
+    }
+  }
+}

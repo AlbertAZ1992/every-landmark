@@ -1,0 +1,11 @@
+# Local builds and survey results
+*.glb
+*.png
+!assets/*.png
+recipe.json
+manifest.json
+city.json
+review.json
+/aqueduct.json
+.env*
+.DS_Store

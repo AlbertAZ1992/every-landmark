@@ -1,0 +1,15 @@
+{
+  "private": true,
+  "type": "module",
+  "imports": {
+    "#check": "./check.mjs",
+    "#compiler": "./compiler.mjs",
+    "#types": "./types.mjs",
+    "#discovery": "./discovery.mjs",
+    "#geometry": "./geometry.mjs",
+    "#binary": "./binary.mjs",
+    "#preview": "./preview.mjs",
+    "#ranking": "./ranking.mjs",
+    "#wikimedia": "./wikimedia.mjs"
+  }
+}
