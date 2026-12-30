@@ -64,8 +64,10 @@ Local decisions do not merge a change, publish the repository or replace
 the independent review required for the default branch.
 
 Run `pnpm rights` in a trusted checkout to create `.work/rights/report.json` and
-`.work/rights/review.md`. The report includes each package digest, poster hash
-and review fingerprint. It records a research priority separately from access.
+`.work/rights/review.md`. The table shows current access, reviewer, expiry and
+the reason for each decision. A changed poster puts a model on hold until it
+is reviewed again. The JSON report also includes package digests, poster hashes,
+review fingerprints and research priorities.
 Start with [the rights guide](skills/everylandmark/references/rights.md).
 Use `pnpm rights --refresh` with `EVERYLANDMARK_CONTACT` set to your public HTTPS
 contact page for fresh Wikidata leads in `.work/rights/research.json`.

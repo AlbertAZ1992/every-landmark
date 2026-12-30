@@ -45,6 +45,11 @@ async function posters() {
     const dir = join("models", row.id);
     row.replay = verifyRecipe(dir);
     row.posterHash = digest(await imageFor(dir));
+    if (row.approval && row.approval.posterHash !== row.posterHash) {
+      row.access = "hold";
+      row.reason = "The poster changed. Inspect the new image and renew the decision.";
+      delete row.approval;
+    }
   }
 }
 
@@ -92,15 +97,28 @@ if (mode === "--release" || mode === "--check") {
     assert(ids.has(id), "Unknown model in ledger: " + id);
   }
 }
-const lines = rows.map((r) =>
-  [r.name, r.access, r.route, r.approval?.basis ?? r.note, r.sources[0] ?? ""].join(" | "),
+function cell(value) {
+  return String(value).replaceAll("|", "&#124;").replace(/[\r\n]+/g, " ");
+}
+
+const lines = rows.map((row) =>
+  [
+    row.name,
+    row.access,
+    row.approval?.reviewer ?? "—",
+    row.approval?.expires ?? "—",
+    row.reason,
+    row.approval?.source ?? row.sources[0] ?? "—",
+  ].map(cell).join(" | "),
 );
 writeFileSync(
   join(work, "review.md"),
   [
     "# Model rights review",
     "",
-    "Only the Access column controls publication.",
+    "Access applies to this revision. A hold blocks both the poster and the model.",
+    "Display covers the poster only. Download includes the model and its source if supplied.",
+    "Check permissions independently before publishing. Local AI reviews are identified below.",
     "",
     "## Reviews due within 30 days",
     "",
@@ -110,13 +128,13 @@ writeFileSync(
     "",
     "## Models",
     "",
-    "Model | Access | Review next | Reason | Reference",
-    "---|---|---|---|---",
+    "Model | Access | Reviewer | Expires (UTC) | Reason | Reference",
+    "---|---|---|---|---|---",
     ...lines,
     "",
   ].join("\n"),
 );
-console.log(rows.length, "models. Review priorities only:", groups);
+console.log(rows.length, "models. Local decisions and pending reviews:", groups);
 console.log("Awaiting permission:", rows.filter((r) => r.access === "hold").length);
 console.log("See .work/rights/review.md and .work/rights/report.json");
 if (mode === "--check") {
