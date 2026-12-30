@@ -11,6 +11,8 @@ import {
 } from "node:fs";
 import { basename, join } from "node:path";
 import { archive, modelAsset, releaseBase } from "#downloads";
+import { verifyPublishedReview } from "#rights";
+import { reuseNotice } from "#cleared";
 
 const tag = process.env.RELEASE_TAG;
 const prefix = releaseBase(tag);
@@ -24,11 +26,25 @@ const cleared = JSON.parse(readFileSync(".work/rights/report.json"));
 assert.equal(catalog.length, cleared.length, "Rebuild the catalog");
 for (const row of cleared) {
   const item = catalog.find((entry) => entry.id === row.id);
-  assert.equal(item?.rights?.fingerprint, row.fingerprint, "Stale model or evidence");
-  assert.equal(item.rights.access, "download", "Stale permissions");
+  assert(item, "Missing listing: " + row.id);
+  verifyPublishedReview(item, row);
   const file = join(source, "examples", row.id, "poster.webp");
   assert.equal(createHash("sha256").update(readFileSync(file)).digest("hex"), row.posterHash);
 }
+function credits(row) {
+  const { id } = row;
+  const file = (name) => join(source, "examples", id, name);
+  const text = reuseNotice(row);
+  const single = execFileSync("unzip", ["-p", file(id + ".zip"), "REUSE.txt"]);
+  const all = execFileSync("unzip", ["-p", join(source, "models.zip"), id + "/REUSE.txt"]);
+  assert.equal(single.toString(), text, "Stale notice in " + id);
+  assert.equal(all.toString(), text, "Stale collection notice for " + id);
+  const license = readFileSync(join("models", id, "LICENSE"));
+  assert(readFileSync(file("LICENSE")).equals(license), "Stale license: " + id);
+  return "model-" + id + ".*\n" + text + "\n" + license.toString();
+}
+
+const notices = cleared.map(credits).join("\n\n");
 const names = new Set();
 const exclude = new Set();
 const checksums = [];
@@ -83,6 +99,9 @@ mkdirSync(root);
 mkdirSync(downloads);
 for (const name of archives) addFile(name + ".zip", archive(name, "./", tag));
 for (const item of catalog) addModel(item);
+writeFileSync(join(downloads, "CREDITS.txt"), notices);
+checksums.push(createHash("sha256").update(notices).digest("hex") + "  CREDITS.txt");
+names.add("CREDITS.txt");
 assert(names.size < 1000, "Too many release files. Split this collection before publishing.");
 writeFileSync(join(downloads, "SHA256SUMS"), checksums.sort().join("\n") + "\n");
 for (const file of readdirSync(source, { recursive: true, withFileTypes: true })) stagePage(file);

@@ -1,13 +1,9 @@
-# Keep decisions separate from community model changes.
+# Separate model and policy review from ordinary contributions.
+/models/ @AlbertAZ1992
 /rights/ @AlbertAZ1992
-/tools/rights*.mjs @AlbertAZ1992
-/tools/cleared.mjs @AlbertAZ1992
-/tools/review.mjs @AlbertAZ1992
-/skills/everylandmark/scripts/ @AlbertAZ1992
+/tools/ @AlbertAZ1992
+/skills/everylandmark/ @AlbertAZ1992
 /package.json @AlbertAZ1992
-/tools/skill-files.txt @AlbertAZ1992
-/tools/artifacts.mjs @AlbertAZ1992
-/tools/skill.mjs @AlbertAZ1992
-/tools/public.mjs @AlbertAZ1992
-/tools/stage.mjs @AlbertAZ1992
+/pnpm-lock.yaml @AlbertAZ1992
 /.github/ @AlbertAZ1992
+/LICENSE.md @AlbertAZ1992

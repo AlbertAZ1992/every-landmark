@@ -148,6 +148,15 @@ run `node tools/rights-report.mjs --ledger /path/to/candidate` to test a propose
 decision against the base models. A contributor cannot approve a model through
 `rights.json`. Check reviewer identity in the pull request, not just a name in JSON.
 
+## Check for upcoming reviews
+
+Run `pnpm rights --check`. The first section of `.work/rights/review.md` lists
+overdue reviews and those due in the next 30 days. The weekly check runs only
+on the public upstream. It reports the affected IDs in the job summary and fails
+when a decision needs attention. Investigate the evidence before renewing. A
+static site needs a new deployment to remove old files. Withdraw disputed
+artifacts from earlier releases separately.
+
 ## Handle a disputed credit
 
 Acknowledge the report privately if it contains sensitive details. Remove the affected
@@ -285,6 +294,7 @@ It cannot publish a release or deploy the site.
    model change, inspect the report and confirm the reviewed merge is present.
 2. Open **Actions → Publish the library → Run workflow** on the default branch.
    Choose a fresh version such as `v1.0.0`. Never reuse a version.
+   Confirm the review checkbox only after checking the actual release materials.
 3. The workflow tests the build, prepares the files and verifies checksums.
    It publishes the GitHub Release first. Pages deploys only after that succeeds.
 4. Check the Community links, 3D views, single and bulk downloads and the
@@ -293,7 +303,9 @@ It cannot publish a release or deploy the site.
    while the Pages artifact is available. Keep the published files unchanged.
 
 Each release includes the Skill, the collection, a ZIP per landmark, both GLBs,
-any recipes and a checksum list. The static site keeps the GLBs for the viewer,
+any recipes and a checksum list. For individual GLB or recipe downloads, keep
+the matching entry in `CREDITS.txt`. It includes the review notice and the
+original model license. Rebuild after a credit or decision change. The static site keeps the GLBs for the viewer,
 plus credits, the catalog, documentation and the public example review. A real
 submission report stays with its own workflow run.
 

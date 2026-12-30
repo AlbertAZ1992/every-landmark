@@ -16,6 +16,27 @@ const validDate = (date) =>
   Number.isFinite(Date.parse(date)) &&
   new Date(date).toISOString().startsWith(date);
 
+export function dueReviews(decisions, today = day()) {
+  const end = Date.parse(today) + 30 * 86400000;
+  return Object.entries(decisions)
+    .filter(([, grant]) => Date.parse(grant.expires) <= end)
+    .map(([id, grant]) => ({ id, expires: grant.expires, expired: grant.expires <= today }))
+    .sort((a, b) => a.expires.localeCompare(b.expires));
+}
+
+export function verifyPublishedReview(item, row) {
+  const grant = row.approval;
+  const message = "Rebuild the catalog after a review change: " + row.id;
+  assert(row.access === "download" && grant, message);
+  assert.equal(item.rights.access, row.access, message);
+  assert.equal(item.rights.fingerprint, row.fingerprint, message);
+  assert.equal(item.rights.decisionHash, digest(JSON.stringify(grant)), message);
+  assert.equal(item.rights.credit, grant.credit, message);
+  assert.equal(item.rights.reason, grant.basis, message);
+  assert.equal(item.rights.expires, grant.expires, message);
+  assert.equal(item.rights.sources[0], grant.source, message);
+}
+
 export function ledger(root) {
   const file = (name) => join(root, "rights", name + ".json");
   const directory = join(root, "rights");

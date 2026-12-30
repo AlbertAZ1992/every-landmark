@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { readModels, audit, verifyRecipe } from "#review";
-import { screening, digest, signals, ledger } from "#rights";
+import { screening, digest, dueReviews, signals, ledger } from "#rights";
 import { lookup } from "#lookup";
 import { imageFor } from "#cleared";
 import { assemble } from "#artifacts";
@@ -84,13 +84,31 @@ for (const row of rows) {
   const group = row.access === "hold" ? row.route : row.access + "-approved";
   groups[group] = (groups[group] ?? 0) + 1;
 }
-const lines = rows.map((r) => [r.name, r.access, r.route, r.note, r.sources[0] ?? ""].join(" | "));
+const { decisions, evidence } = ledger(source);
+const due = dueReviews(decisions);
+if (mode === "--release" || mode === "--check") {
+  const ids = new Set(rows.map((r) => r.id));
+  for (const id of Object.keys({ ...evidence, ...decisions })) {
+    assert(ids.has(id), "Unknown model in ledger: " + id);
+  }
+}
+const lines = rows.map((r) =>
+  [r.name, r.access, r.route, r.approval?.basis ?? r.note, r.sources[0] ?? ""].join(" | "),
+);
 writeFileSync(
   join(work, "review.md"),
   [
     "# Model rights review",
     "",
     "Only the Access column controls publication.",
+    "",
+    "## Reviews due within 30 days",
+    "",
+    ...(due.length
+      ? due.map((d) => "- " + d.id + " · " + d.expires + (d.expired ? " · expired" : ""))
+      : ["No upcoming reviews."]),
+    "",
+    "## Models",
     "",
     "Model | Access | Review next | Reason | Reference",
     "---|---|---|---|---",

@@ -1,5 +1,5 @@
 import { bundleDownloads, reuseNotice } from "#cleared";
-import { screening } from "#rights";
+import { screening, digest as hashBytes } from "#rights";
 import { modelAsset } from "#downloads";
 import assert from "node:assert/strict";
 import { bundle, stableFile } from "#artifacts";
@@ -94,6 +94,7 @@ export async function exportLibrary(options) {
       reason,
       sources: approval ? [...new Set([approval.source, ...sources])] : sources,
       credit: approval?.credit,
+      decisionHash: approval && hashBytes(JSON.stringify(approval)),
     };
     entries.push({ ...item, rights });
   }
