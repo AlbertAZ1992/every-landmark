@@ -1,0 +1,54 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Sacré-Cœur",
+  "height": 84.0,
+  "signature": "A tall egg-shaped white dome among four smaller ones, with a square bell tower behind.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sacr%C3%A9-C%C5%93ur,_Paris"
+  ],
+  "estimates": [
+    "The heights of 83 m for the dome and 84 m for the bell tower follow published figures.",
+    "Statues, arcades and the great bell are simplified. The stairs and the hill are omitted.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24000,
+      "bytes": 1315944,
+      "sha256": "9fda7918bf6e2b02bbc250b525223accc74ff6fc40474782bc27d1499d11b6db",
+      "min": [
+        -25.5434627532959,
+        0.0,
+        -48.060001373291016
+      ],
+      "max": [
+        25.5434627532959,
+        84.0,
+        48.17599868774414
+      ]
+    },
+    "far": {
+      "triangles": 5500,
+      "bytes": 309768,
+      "sha256": "972f0cc94d2ae680d8cefa3cd7e405dd8e5a032e316232768d3fda83b7946477",
+      "min": [
+        -25.0,
+        0.0,
+        -48.060001373291016
+      ],
+      "max": [
+        25.0,
+        84.0,
+        47.724998474121094
+      ]
+    }
+  }
+}
