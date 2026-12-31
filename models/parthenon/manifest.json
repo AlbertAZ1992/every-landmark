@@ -1,14 +1,15 @@
 {
   "schema": "everylandmark/1",
   "name": "Parthenon",
-  "height": 18.24,
-  "signature": "A roofless Doric temple of 8 by 17 columns on a stepped base, with broken pediments and a gap in one long side.",
+  "height": 19.184,
+  "signature": "A roofless Doric temple of 8 by 17 columns on a stepped base, with weathered triangular pediments and a gap in one long side.",
   "sources": [
     "https://en.wikipedia.org/wiki/Parthenon",
     "https://whc.unesco.org/en/list/404/"
   ],
   "estimates": [
-    "The plan was fitted to the published 69.5 by 30.9 m. The height of 18.2 m above the lowest step is estimated.",
+    "The plan was fitted to the published 69.5 by 30.9 m. The height of 19.2 m from the lowest step to the gable tips is estimated.",
+    "Both pediments are completed to the tip with light damage so the outline reads clearly. Today much of them is missing, above all at the east end.",
     "The state of individual columns, broken blocks and the inner walls is approximate.",
     "Windows, joints and ornament are flat facets with simplified shapes and colors.",
     "The front faces +Z. The study has no verified geographic placement."
@@ -22,9 +23,9 @@
   "units": "m",
   "models": {
     "near": {
-      "triangles": 24000,
-      "bytes": 1520420,
-      "sha256": "29c8d5704f7b038479e748cd972c16dbcd20fab7a73a3aafd67eafb78e63b542",
+      "triangles": 23998,
+      "bytes": 1518008,
+      "sha256": "114f950d5ff537284762725aaef3695b4626bd2ec4d09e7a49b3770149ff5f98",
       "min": [
         -16.678977966308594,
         0.0,
@@ -32,14 +33,14 @@
       ],
       "max": [
         16.678977966308594,
-        18.239999771118164,
+        19.183940887451172,
         36.00959777832031
       ]
     },
     "far": {
-      "triangles": 5500,
-      "bytes": 334540,
-      "sha256": "f771d157a59e553fc549700b54c7adf0476ccc11957c4c015ccb25194c141d66",
+      "triangles": 5492,
+      "bytes": 328684,
+      "sha256": "fbef61012c6867bac0ec636e2b2b2d4cef5ffac7b124949327ad999e6ee1d4e9",
       "min": [
         -16.678977966308594,
         0.0,
@@ -47,7 +48,7 @@
       ],
       "max": [
         16.678977966308594,
-        18.239999771118164,
+        19.183940887451172,
         36.00959777832031
       ]
     }
