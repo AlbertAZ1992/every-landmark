@@ -1,0 +1,54 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Buckingham Palace",
+  "height": 25.0,
+  "signature": "A long, symmetrical pale stone front with a central balcony and giant pilasters, closing off an inner quadrangle.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Buckingham_Palace"
+  ],
+  "estimates": [
+    "The front of 108 m and the height of 24 m guided the main block. Low side wings make the whole model wider.",
+    "Rear wings, roofs and the garden front are simplified.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24000,
+      "bytes": 1247488,
+      "sha256": "5d42fbf525b3939766cb7fd20251368558c65e7d41becf271cf09ff9dc67207c",
+      "min": [
+        -108.44999694824219,
+        0.0,
+        -71.9000015258789
+      ],
+      "max": [
+        108.44999694824219,
+        25.0,
+        71.9000015258789
+      ]
+    },
+    "far": {
+      "triangles": 5501,
+      "bytes": 280788,
+      "sha256": "2b47a2563938b53011b971885c557a3dd9f5a8de23da2093672ba9cdd86ccbbd",
+      "min": [
+        -108.44999694824219,
+        0.0,
+        -71.9000015258789
+      ],
+      "max": [
+        108.44999694824219,
+        25.0,
+        71.9000015258789
+      ]
+    }
+  }
+}

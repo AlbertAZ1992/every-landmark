@@ -1,0 +1,9 @@
+{
+  "origin": "An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library.",
+  "reuse": "No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+  "subject": "The palace with Edward Blore’s east wing of 1847 to 1849 and Aston Webb’s facade of 1913. Webb died in 1930. Railings, forecourt, guards and royal emblems are omitted.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Buckingham_Palace"
+  ],
+  "requested": "download"
+}
