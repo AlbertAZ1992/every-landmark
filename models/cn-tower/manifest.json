@@ -13,7 +13,8 @@
   "estimates": [
     "Total height and observation levels at 342, 346, 351 and 447 metres follow CN Tower visitor information and its Architect Design Brief.",
     "Fin profiles, shaft widths, deck diameters, window spacing, mast stages and finishes are stylized estimates. Surrounding structures and signage are omitted.",
-    "The IEEE history places the radome at 338 m. Its rounded cross-section, underside supports and antenna markings are visual estimates from the CN Tower Architect Design Brief, page 1. The hexagonal core follows the Engineering Institute of Canada description."
+    "The IEEE history places the radome at 338 m. Its rounded cross-section, underside supports and antenna markings are visual estimates from the CN Tower Architect Design Brief, page 1. The hexagonal core follows the Engineering Institute of Canada description.",
+    "Cool aluminium, blue-grey glazing and warmer concrete are colour studies, not measured finishes. Panel joints, roof equipment and window reflections are simplified for the solid-colour format."
   ],
   "site": null,
   "axes": [
@@ -24,9 +25,9 @@
   "units": "m",
   "models": {
     "near": {
-      "triangles": 6632,
-      "bytes": 415340,
-      "sha256": "8871ea9d78882e4303e82e1648ccbd24970134770fb13310cac8443f2224db67",
+      "triangles": 9264,
+      "bytes": 570488,
+      "sha256": "f64a92c28286bbfad8607cb9723dbe704c5a9c26c65e9d880b713a626979d52b",
       "min": [
         -25.69967269897461,
         0,
@@ -39,9 +40,9 @@
       ]
     },
     "far": {
-      "triangles": 1408,
-      "bytes": 88300,
-      "sha256": "97d036062ef25489509a2eb771c5696e883f135f3ee8e93431f2c2c9051642e1",
+      "triangles": 1448,
+      "bytes": 91560,
+      "sha256": "8edce9c31312ba4682e270e2b749596ecd3d87429c65d55811de0eaac00c648c",
       "min": [
         -25.69967269897461,
         0,
