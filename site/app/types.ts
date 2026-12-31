@@ -10,13 +10,14 @@ type Subject = {
   base: string;
   keys?: string[];
   download?: string;
+  offerDownload?: boolean;
   sample: boolean;
 };
 export type Rights = {
   checked?: string;
   expires?: string;
-  access: "hold" | "display" | "download";
-  route: "download" | "display" | "replace" | "research";
+  access: "hold" | "preview" | "display" | "download";
+  route: "download" | "preview" | "display" | "replace" | "research";
   note: string;
   reason: string;
   sources: string[];

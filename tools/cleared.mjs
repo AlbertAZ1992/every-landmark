@@ -11,7 +11,7 @@ import {
 import { dirname, join, resolve } from "node:path";
 import { assemble, bundle, stableFile } from "#artifacts";
 import { readModels, audit, record, verifyRecipe } from "#review";
-import { digest, screening } from "#rights";
+import { digest, hasPublicMesh, screening } from "#rights";
 import { poster } from "#poster";
 
 export async function imageFor(dir) {
@@ -58,7 +58,7 @@ function snapshot(row, root, work) {
 async function entry(row, root, out, work, keys) {
   const { id, name, revision, access, approval, license, authors } = row;
   const { dir, files } = snapshot(row, root, work);
-  if (access === "download") verifyRecipe(dir);
+  if (hasPublicMesh(row)) verifyRecipe(dir);
   const bytes = await imageFor(dir);
   assert.equal(digest(bytes), approval.posterHash, "Poster changed: " + id);
   const image = id + ".webp";
@@ -80,6 +80,7 @@ async function entry(row, root, out, work, keys) {
     source,
   };
   if (access === "display") return item;
+  if (access === "preview") return { ...item, authors, license, offerDownload: false };
   writeFileSync(join(dir, "REUSE.txt"), reuseNotice(row), { flag: "wx" });
   files.push("REUSE.txt");
   for (const path of files) stableFile(join(dir, path));

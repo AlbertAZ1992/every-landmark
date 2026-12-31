@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import {
   copyFileSync,
+  existsSync,
   mkdirSync,
   readFileSync,
   readdirSync,
@@ -44,7 +45,19 @@ function credits(row) {
   return "model-" + id + ".*\n" + text + "\n" + license.toString();
 }
 
-const notices = cleared.map(credits).join("\n\n");
+const offered = cleared.filter((row) => row.access === "download");
+const notices = offered.map(credits).join("\n\n");
+const bulk = join(source, "models.zip");
+assert.equal(existsSync(bulk), offered.length > 0, "Rebuild the collection ZIP");
+if (offered.length) {
+  const paths = execFileSync("unzip", ["-Z1", bulk], { encoding: "utf8" }).trim().split("\n");
+  const members = new Set(paths.map((path) => path.split("/")[0]));
+  assert.deepEqual(
+    members,
+    new Set(offered.map((row) => row.id)),
+    "Unexpected collection contents",
+  );
+}
 const names = new Set();
 const exclude = new Set();
 const checksums = [];
@@ -67,6 +80,22 @@ function addModel(item) {
   const { id, base, download, sha256 } = item;
   assert(/^[a-z0-9]+(-[a-z0-9]+)*$/.test(id));
   assert.equal(base, "./examples/" + id + "/");
+  if (item.rights.access === "preview") {
+    for (const file of [id + ".zip", "recipe.json"])
+      assert(!existsSync(join(source, base, file)), "Stale preview asset: " + id);
+    for (const tier of ["near", "far"]) {
+      const file = tier + ".glb";
+      const bytes = readFileSync(join(source, base, file));
+      assert(bytes.equals(readFileSync(join("models", id, file))), "Rebuild preview: " + id);
+    }
+    assert(
+      readFileSync(join(source, base, "license.txt")).equals(
+        readFileSync(join("models", id, "LICENSE")),
+      ),
+      "Stale license: " + id,
+    );
+    return;
+  }
   assert.equal(download, modelAsset(id, "zip", tag));
   addFile(join(base, id + ".zip"), download, sha256);
   for (const tier of ["near", "far"]) {
@@ -90,7 +119,8 @@ function stagePage(entry) {
 }
 
 const html = readFileSync(join(source, "index.html"), "utf8");
-const archives = ["models", "everylandmark", "tideglass-light"];
+const archives = ["everylandmark", "tideglass-light"];
+if (offered.length) archives.unshift("models");
 for (const name of archives) {
   assert(html.includes('href="' + archive(name, "./", tag) + '"'), "Rebuild with RELEASE_TAG set");
 }

@@ -36,6 +36,13 @@ export default function Rights() {
             <p>Check the package license and credits before you reuse or edit the files.</p>
           </div>
           <div>
+            <strong>3D preview only</strong>
+            <p>
+              Explore both meshes in the viewer. The source stays public on GitHub, outside the
+              website download collection.
+            </p>
+          </div>
+          <div>
             <strong>Image only</strong>
             <p>
               We can show the reviewed still. Ask before reposting it. The 3D files stay private.

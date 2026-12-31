@@ -8,6 +8,7 @@ import { repository } from "@/downloads.mjs";
 
 const labels = {
   approved: "Downloadable",
+  preview: "3D preview only",
   still: "Image only",
   download: "Pending model review",
   display: "Pending image review",
@@ -17,6 +18,7 @@ const labels = {
 type Group = keyof typeof labels;
 function group(item: Landmark): Group {
   if (item.rights.access === "download") return "approved";
+  if (item.rights.access === "preview") return "preview";
   if (item.rights.access === "display") return "still";
   return item.rights.route;
 }
@@ -77,7 +79,8 @@ export function Register({ items, online }: { items: Landmark[]; online: boolean
   const groups = Object.keys(labels) as Group[];
   const available = items.filter((item) => item.rights.access === "download").length;
   const stills = items.filter((item) => item.rights.access === "display").length;
-  const held = items.length - available - stills;
+  const previews = items.filter((item) => item.rights.access === "preview").length;
+  const held = items.length - available - stills - previews;
   const matches = filter(items, query, "");
   const list = matches.filter((item) => tab === "all" || tab === group(item));
   const pages = usePages(list.length, "reviews");
@@ -111,7 +114,8 @@ export function Register({ items, online }: { items: Landmark[]; online: boolean
     <section id="reviews">
       <h2>Model reviews</h2>
       <p>
-        {available} for download · {stills} image only · {held} on hold
+        {available} for download{previews > 0 && ` · ${previews} preview only`} · {stills} image
+        only · {held} on hold
       </p>
       {held > 0 && <p>The down arrow marks models you can download. A shield opens the review.</p>}
       <input

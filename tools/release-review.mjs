@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
-import { digest } from "#rights";
+import { hasPublicMesh, digest } from "#rights";
 import { escape, views } from "#rights-queue";
 
 const media = [
@@ -25,7 +25,17 @@ export function material(root) {
 function packageIdentity(row) {
   const grant = row.approval;
   const message = "Resolve the review for " + row.id;
-  assert(row.access === "download" && grant?.use === "download", message);
+  assert(hasPublicMesh(row) && grant, message);
+  if (row.access === "preview") {
+    assert(grant.offerDownload === false, message);
+    assert(
+      grant.use === "download" ||
+        (grant.use === "preview" && grant.publicSource && grant.interactive),
+      message,
+    );
+  } else {
+    assert(grant.use === "download" && grant.offerDownload !== false, message);
+  }
   assert(row.fingerprint === grant.fingerprint && row.posterHash === grant.posterHash, message);
   return [row.id, row.digest, row.fingerprint, row.posterHash, grant];
 }
@@ -81,7 +91,7 @@ async function item(root, row, number) {
     <small>${number} · ${escape(row.city)} · ${escape(row.country)} · v${row.revision}</small>
     <h2>${escape(row.name)}</h2>
     <div class="views">${await views(dir, row)}</div>
-    <p>${escape(grant.basis)}</p>
+    <p><b>${row.access === "preview" ? "3D preview only" : "Downloadable"}</b> · ${escape(grant.basis)}</p>
     <p class="sources">${sources.join(" ")}</p>
     <p><b>Credit</b> · ${escape(grant.credit)}</p>
     <p><b>Initial review</b> · ${escape(grant.reviewer)} · Expires ${escape(grant.expires)}</p>
@@ -164,7 +174,7 @@ export async function checklist(root, rows, art) {
  style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
 <style>${styles}</style>
 <h1>Release review</h1>
-<p>Review ${rows.length} downloadable models and the project artwork. Check each design,
+<p>Review ${rows.length} models and the project artwork. Check each design,
 source, license, credit and editable file. Confirm only the uses you have verified.
 If anything is unclear, hold the release and fix that item first.</p>
 <p>This private page saves nothing. Closing or refreshing clears your choices.

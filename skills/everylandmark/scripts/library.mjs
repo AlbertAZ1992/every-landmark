@@ -68,7 +68,7 @@ for (const row of rows) {
   const listed = listedUse(row);
   const item = listed === "download" && entry(row);
   const access = listed === "download" && !item ? "unknown" : listed;
-  counts[access]++;
+  counts[access] = (counts[access] ?? 0) + 1;
   if (item) downloads.push(item);
   else unavailable.push({ id: row.id, name: row.name, city: row.city, access });
 }

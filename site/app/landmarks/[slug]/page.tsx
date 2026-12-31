@@ -148,13 +148,20 @@ export default async function Page(ctx: Context) {
           <ModelActions item={item} root={root} />
           <p>
             <strong>
-              {item.rights.access === "hold"
-                ? "On hold"
-                : item.rights.access === "display"
-                  ? "Image only"
-                  : "Download approved"}
+              {item.rights.access === "preview"
+                ? "Preview only on this site"
+                : item.rights.access === "hold"
+                  ? "On hold"
+                  : item.rights.access === "display"
+                    ? "Image only"
+                    : "Download approved"}
             </strong>{" "}
-            · {item.rights.access === "hold" ? item.rights.note : item.rights.reason}{" "}
+            ·{" "}
+            {item.rights.access === "preview"
+              ? "The source is public on GitHub."
+              : item.rights.access === "hold"
+                ? item.rights.note
+                : item.rights.reason}{" "}
             <a href={"../../rights/#" + item.id}>Rights review →</a>
           </p>
           <p>

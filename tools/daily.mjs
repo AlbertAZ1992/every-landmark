@@ -2,7 +2,7 @@ import { execFileSync } from "node:child_process";
 import { appendFileSync, existsSync, readFileSync, realpathSync, writeFileSync } from "node:fs";
 import assert from "node:assert/strict";
 import { isDeepStrictEqual } from "node:util";
-import { digest, dueReviews, ledger } from "#rights";
+import { hasPublicMesh, digest, dueReviews, ledger } from "#rights";
 import { regular } from "#skill-submission";
 
 const root = "https://github.com/AlbertAZ1992/every-landmark";
@@ -44,7 +44,7 @@ export function compare(rows, previous, current, today) {
   for (const row of rows) {
     assert(row.id && regular.test(row.id), "Invalid model ID");
     const change = delta(row, previous, current, known);
-    if (row.access !== "download" || !row.posterHash || row.posterHash !== row.approval?.posterHash)
+    if (!hasPublicMesh(row) || !row.posterHash || row.posterHash !== row.approval?.posterHash)
       blocked.push({ ...row, change });
     else if (change) approved.push({ ...row, change });
   }
@@ -201,7 +201,7 @@ function run() {
   const result = compare(rows, baseline(tag), current);
   const posters = new Set(
     rows
-      .filter((r) => r.access === "download")
+      .filter(hasPublicMesh)
       .filter((r) => {
         const img = "docs/collection/" + r.id + ".webp";
         return existsSync(img) && digest(readFileSync(img)) === r.posterHash;

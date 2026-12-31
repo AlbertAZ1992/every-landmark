@@ -58,7 +58,10 @@ function Cards({ items, density, range }: CardsProps) {
           </a>
           <a className="caption" href={"./landmarks/" + item.id + "/"}>
             <strong>{item.name}</strong>
-            <small>{item.city}</small>
+            <small>
+              {item.city}
+              {item.rights.access === "preview" && " · Preview only"}
+            </small>
           </a>
           <ModelActions item={item} root="./" />
         </div>
@@ -146,6 +149,7 @@ function SearchBar({
 const permissions = [
   ["all", "All models"],
   ["download", "Downloadable"],
+  ["preview", "Preview only"],
   ["display", "Image only"],
   ["hold", "On hold"],
 ] as const;
@@ -162,7 +166,7 @@ function useFilters(items: Landmark[]) {
     <div className="accessTabs" role="group" aria-label="Filter models by rights">
       {permissions.map(([key, label]) => {
         const count = byAccess(matched, key).length;
-        if ((key === "display" || key === "hold") && !count && key !== access) return null;
+        if (key !== "all" && key !== "download" && !count && key !== access) return null;
         return (
           <button
             key={key}
@@ -238,11 +242,12 @@ function Intro({ items }: { items: Landmark[] }) {
             className="btn dark"
             download
             href={archive("models")}
-            title="All models, licenses and credits (.zip)"
+            title="Downloadable models, licenses and credits (.zip)"
             aria-label={"Download all " + count + " models as ZIP"}
           >
             <Download trigger="parent" size={17} aria-hidden="true" />
-            All {count} · ZIP
+            {count === items.length ? "All " : ""}
+            {count} · ZIP
           </a>
         ) : (
           <a className="btn dark" href="./rights/">
@@ -271,7 +276,7 @@ function Curation({ count }: { count: number }) {
           <h3>Every model clears review</h3>
           <p>
             Each of the {count.toLocaleString("en-US")} downloadable landmarks ships with near and
-            far GLBs, editable recipe JSON, source citations, a per-model license and{" "}
+            far GLBs, a recipe when available, source citations, a per-model license and{" "}
             <code>REUSE.txt</code>.
           </p>
           <a className="textLink" href="./rights/">

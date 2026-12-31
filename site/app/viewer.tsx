@@ -90,7 +90,9 @@ function Details({ item, lod, set }: { item: Landmark; lod: Detail; set: (v: Det
         </strong>
         <span>{byline(item)}</span>
       </div>
-      {item.rights.access === "download" ? (
+      {item.rights.access === "preview" ? (
+        <small>Preview only on this site. The source is public on GitHub.</small>
+      ) : item.rights.access === "download" ? (
         <a className="btn dark" download href={item.download}>
           <Download trigger="parent" size={17} />
           Download model
@@ -100,7 +102,9 @@ function Details({ item, lod, set }: { item: Landmark; lod: Detail; set: (v: Det
           No download · View rights →
         </a>
       )}
-      {item.rights.access !== "download" && <small>{item.rights.note}</small>}
+      {(item.rights.access === "hold" || item.rights.access === "display") && (
+        <small>{item.rights.note}</small>
+      )}
       <small>
         Model files · <a href={item.base + "license.txt"}>{item.license} license</a>.{" "}
         <a href={"#format/" + item.id}>Model schema →</a>

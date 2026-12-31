@@ -27,7 +27,7 @@
 }
 .rules {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(min(215px, 100%), 1fr));
   gap: 28px;
   margin: 38px 0 20px;
   padding-top: 26px;

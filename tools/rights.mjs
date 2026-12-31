@@ -8,8 +8,8 @@ export const digest = (data) => createHash("sha256").update(data).digest("hex");
 export { declaration } from "#skill-submission";
 const read = (path) => JSON.parse(readFileSync(path, "utf8"));
 const text = (value) => typeof value === "string" && value.trim().length >= 3;
-const routes = ["download", "display", "replace", "research"];
-const uses = ["display", "download"];
+const routes = ["download", "preview", "display", "replace", "research"];
+const uses = ["display", "preview", "download"];
 const day = () => new Date().toISOString().slice(0, 10);
 const validDate = (date) =>
   /^\d{4}-\d\d-\d\d$/.test(date) &&
@@ -24,10 +24,18 @@ export function dueReviews(decisions, today = day()) {
     .sort((a, b) => a.expires.localeCompare(b.expires));
 }
 
+// Screening is the only place that can promote a decision to a public mesh.
+export function hasPublicMesh(row) {
+  return row.access === "download" || row.access === "preview";
+}
+
 export function verifyPublishedReview(item, row) {
   const grant = row.approval;
   const message = "Rebuild the catalog after a review change: " + row.id;
-  assert(row.access === "download" && grant, message);
+  assert(hasPublicMesh(row) && grant, message);
+  if (row.access === "preview") {
+    assert(item.offerDownload === false && !item.download && !item.sha256, message);
+  }
   assert.equal(item.rights.access, row.access, message);
   assert.equal(item.rights.fingerprint, row.fingerprint, message);
   assert.equal(item.rights.decisionHash, digest(JSON.stringify(grant)), message);
@@ -69,6 +77,9 @@ const decisionKeys = new Set([
   "posterHash",
   "redistribution",
   "editable",
+  "offerDownload",
+  "publicSource",
+  "interactive",
 ]);
 
 function validateDecision(grant) {
@@ -89,6 +100,16 @@ function validateDecision(grant) {
     assert(grant[key] === true, "Missing clearance for " + key);
   }
   assert(/^[a-f0-9]{64}$/.test(grant.posterHash), "Pin the reviewed poster");
+  if (Object.hasOwn(grant, "offerDownload")) {
+    assert(typeof grant.offerDownload === "boolean", "Invalid download setting");
+    assert(!grant.offerDownload || grant.use === "download", "Download requires package approval");
+  }
+  if (grant.use === "preview") {
+    assert(
+      grant.publicSource === true && grant.interactive === true && grant.offerDownload === false,
+      "Confirm public source, interactive preview and disabled downloads",
+    );
+  }
   if (grant.use === "download") {
     assert(
       grant.redistribution === true && grant.editable === true,
@@ -107,11 +128,15 @@ export function publication(report, grant, today = day()) {
   if (report.route === "replace") return hold("Resolve the flagged use before approval.");
   if (!report.evidence) return hold("Missing a verified evidence record.");
   if (report.route === "research") return hold("Resolve missing evidence first.");
+  if (grant.use === "preview" && report.route !== "preview")
+    return hold("A separate public source and interactive preview review is required.");
   if (grant.use === "download" && report.route !== "download")
     return hold("Resolve the image-only review before approving a download.");
   if (grant.use === "download" && report.requested !== "download")
     return hold("Display request only.");
-  return { access: grant.use, reason: grant.basis, approval: grant };
+  // Website packaging can narrow a reviewed scope, never broaden it.
+  const access = grant.use === "download" && grant.offerDownload === false ? "preview" : grant.use;
+  return { access, reason: grant.basis, approval: grant };
 }
 
 export function signals(facts) {
