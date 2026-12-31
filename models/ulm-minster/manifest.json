@@ -1,0 +1,54 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Ulm Minster",
+  "height": 161.5,
+  "signature": "A single giant openwork spire over the west front of a long church with two slim choir towers.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ulm_Minster"
+  ],
+  "estimates": [
+    "The height of 161.5 m and the length of about 124 m follow published figures.",
+    "The width is slightly larger than published. Tracery, pinnacles and buttresses are simplified.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24000,
+      "bytes": 1370776,
+      "sha256": "ba1ec0a75c6a40ec18d2e89846857e8a81af8b8ee96ef577d9333a46ad5a831c",
+      "min": [
+        -26.400949478149414,
+        0.0,
+        -61.95778274536133
+      ],
+      "max": [
+        26.400949478149414,
+        161.5,
+        61.95778274536133
+      ]
+    },
+    "far": {
+      "triangles": 5500,
+      "bytes": 290108,
+      "sha256": "383e1dfd9da910c3027b78a97d89a3a05a89624a3104b3f2eeb7694eaa5614b8",
+      "min": [
+        -26.188961029052734,
+        0.0,
+        -61.95778274536133
+      ],
+      "max": [
+        26.188961029052734,
+        161.5,
+        61.95778274536133
+      ]
+    }
+  }
+}
