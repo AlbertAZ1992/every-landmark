@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Geunjeongjeon Hall",
+  "height": 25,
+  "signature": "Two pale balustraded terraces, red columns, green bracket bands and a double-eaved throne hall roof.",
+  "sources": [
+    "https://royal.khs.go.kr/ENG/contents/E101010000.do",
+    "https://en.wikipedia.org/wiki/Gyeongbokgung"
+  ],
+  "estimates": [
+    "Estimated height includes the two terraces. Stairs, brackets, rail spacing and hip curves are compressed.",
+    "Original low-poly study. Colors and small details are approximate."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 9288,
+      "bytes": 674472,
+      "sha256": "9db5bb715de8e5a53d08a79a8ab1b00695daa32c66287bb402a47891f9f75760",
+      "min": [
+        -21.81369972229004,
+        0,
+        -18.41139030456543
+      ],
+      "max": [
+        21.81369972229004,
+        25,
+        18.41139030456543
+      ]
+    },
+    "far": {
+      "triangles": 2704,
+      "bytes": 199180,
+      "sha256": "e459747b54d566025a6e035ed1e2f1e25b22edc0eba3397cb2bdbcc4feb01b22",
+      "min": [
+        -21.81369972229004,
+        0,
+        -18.41139030456543
+      ],
+      "max": [
+        21.81369972229004,
+        25,
+        18.41139030456543
+      ]
+    }
+  }
+}

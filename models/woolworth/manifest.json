@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Woolworth Building",
+  "height": 241.4,
+  "signature": "A pale terracotta shaft, stepped shoulders, pointed Gothic crown, green pyramidal roof and pinnacles.",
+  "sources": [
+    "https://s-media.nyc.gov/agencies/lpc/lp/1273.pdf#page=1",
+    "https://en.wikipedia.org/wiki/Woolworth_Building"
+  ],
+  "estimates": [
+    "The historic roof sets the approximate height. Rib spacing, setbacks and window counts are stylized.",
+    "Original low-poly study. Colors and small details are approximate."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 12548,
+      "bytes": 907764,
+      "sha256": "bf75a4280184ed68cb899162d1bbc0f8300ba3cf3d1eea77501c0e0a36073f91",
+      "min": [
+        -30.684999465942383,
+        0,
+        -23.684999465942383
+      ],
+      "max": [
+        30.684999465942383,
+        241.39999389648438,
+        23.684999465942383
+      ]
+    },
+    "far": {
+      "triangles": 6716,
+      "bytes": 487268,
+      "sha256": "4f46473e926ebbd1491eff761f59245b96c64b89a354e752c8de52143083598c",
+      "min": [
+        -30.610000610351562,
+        0,
+        -23.610000610351562
+      ],
+      "max": [
+        30.610000610351562,
+        241.39999389648438,
+        23.610000610351562
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Old State House",
+  "height": 20,
+  "signature": "Red brick Georgian chamber, gable clock, projecting balcony, pitched roof and a central white cupola.",
+  "sources": [
+    "https://www.nps.gov/places/old-state-house.htm",
+    "https://en.wikipedia.org/wiki/Old_State_House_(Boston)"
+  ],
+  "estimates": [
+    "Approximate historic height. Balcony width, dormer pitch and cupola tiers are interpreted.",
+    "Original low-poly study. Colors and small details are approximate."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 5184,
+      "bytes": 381320,
+      "sha256": "406d06805ac45631b438ac451d8b07095084a6f16af09f6048eb8303f4246dbe",
+      "min": [
+        -6.150000095367432,
+        0,
+        -18.139999389648438
+      ],
+      "max": [
+        6.150000095367432,
+        20,
+        19.59000015258789
+      ]
+    },
+    "far": {
+      "triangles": 2536,
+      "bytes": 190652,
+      "sha256": "d2776d1779694ee1d0d68d6a3e0ae42a3640ba66cdb696cfbc061f6d5b8a72c7",
+      "min": [
+        -6.085000038146973,
+        0,
+        -18.1299991607666
+      ],
+      "max": [
+        6.085000038146973,
+        20,
+        19.59000015258789
+      ]
+    }
+  }
+}

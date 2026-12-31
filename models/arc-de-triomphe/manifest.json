@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Arc de Triomphe",
+  "height": 49.54,
+  "signature": "A tall barrel vault, smaller transverse passages, four heavy piers and a deep stepped attic.",
+  "sources": [
+    "https://www.paris-arc-de-triomphe.fr/en/discover/histoire-de-l-arc-de-triomphe",
+    "https://en.wikipedia.org/wiki/Arc_de_Triomphe"
+  ],
+  "estimates": [
+    "Overall dimensions and major openings follow historical measurements. Cornices and pier offsets are simplified.",
+    "Original low-poly study. Colors and small details are approximate."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 5652,
+      "bytes": 408996,
+      "sha256": "3d8decbc34dd67c7ca27f425b1289f843bc852aebd4d6323fb6cc7944761d90f",
+      "min": [
+        -23.165000915527344,
+        0,
+        -12.09000015258789
+      ],
+      "max": [
+        23.165000915527344,
+        49.540000915527344,
+        12.09000015258789
+      ]
+    },
+    "far": {
+      "triangles": 1908,
+      "bytes": 139420,
+      "sha256": "4537a895cf0642030731824b6794544d457957ec05e9f5f5d27f8f3bd98a3978",
+      "min": [
+        -23.165000915527344,
+        0,
+        -12.09000015258789
+      ],
+      "max": [
+        23.165000915527344,
+        49.540000915527344,
+        12.09000015258789
+      ]
+    }
+  }
+}

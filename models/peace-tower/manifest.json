@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Peace Tower",
+  "height": 92.2,
+  "signature": "Pale square masonry, a pointed central opening, clock faces, flanking pinnacles and a steep green roof.",
+  "sources": [
+    "https://www.canada.ca/en/public-services-procurement/services/infrastructure-buildings/parliamentary-precinct/discover/peace-tower.html",
+    "https://en.wikipedia.org/wiki/Peace_Tower"
+  ],
+  "estimates": [
+    "Height follows the parliamentary precinct record. Clock size, corner piers and the roof taper are interpreted.",
+    "Original low-poly study. Colors and small details are approximate."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 5464,
+      "bytes": 399052,
+      "sha256": "c6c7b9d4cf3da79bfabf95df4f1086a22dc1aee3cede1cf8178577b275d9276b",
+      "min": [
+        -10.513999938964844,
+        0,
+        -10.354000091552734
+      ],
+      "max": [
+        10.513999938964844,
+        92.19999694824219,
+        10.354000091552734
+      ]
+    },
+    "far": {
+      "triangles": 2136,
+      "bytes": 159424,
+      "sha256": "f3799def08882e187dff029141f98d762a0f7f9db9e35b17b3448dbb47ac43e6",
+      "min": [
+        -10.449199676513672,
+        0,
+        -10.289199829101562
+      ],
+      "max": [
+        10.449199676513672,
+        92.19999694824219,
+        10.289199829101562
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Sultan Abdul Samad Building",
+  "height": 40,
+  "signature": "Striped brick arcades, a square clock tower, paired round stairs and three copper onion domes.",
+  "sources": [
+    "https://www.abhubback.com/government-office-kuala-lumpur",
+    "https://en.wikipedia.org/wiki/Sultan_Abdul_Samad_Building"
+  ],
+  "estimates": [
+    "The clock tower sets the height. Arcades and end wings use reduced bay counts.",
+    "Original low-poly study. Colors and small details are approximate."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 16876,
+      "bytes": 1221728,
+      "sha256": "56bc69d95ff988f478526888b986f5f264216f770927b75f26b33f96797cc898",
+      "min": [
+        -68,
+        0,
+        -10.548259735107422
+      ],
+      "max": [
+        68,
+        40,
+        10.548259735107422
+      ]
+    },
+    "far": {
+      "triangles": 5020,
+      "bytes": 367448,
+      "sha256": "9c54c048941aedb58e955104ba2214a1647094a2f1deab5261cd05ede11f4718",
+      "min": [
+        -68,
+        0,
+        -10.381699562072754
+      ],
+      "max": [
+        68,
+        40,
+        10.381699562072754
+      ]
+    }
+  }
+}

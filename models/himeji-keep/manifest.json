@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Himeji Castle Main Keep",
+  "height": 46.4,
+  "signature": "An inward-sloping stone platform, white plaster walls, alternating gables and five stacked tile roofs.",
+  "sources": [
+    "https://www.japan.travel/en/world-heritage/himeji-jo-castle/",
+    "https://en.wikipedia.org/wiki/Himeji_Castle"
+  ],
+  "estimates": [
+    "The 46.4 m height includes the stone foundation. Eave offsets, gable profiles and slit spacing are stylized.",
+    "Original low-poly study. Colors and small details are approximate."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 14812,
+      "bytes": 1070988,
+      "sha256": "b3bf9cbda08f022753723251596d63a7c6bdb15d0de1863224f96121f09c1721",
+      "min": [
+        -16.752880096435547,
+        0,
+        -14.781954765319824
+      ],
+      "max": [
+        16.752880096435547,
+        46.400001525878906,
+        14.781954765319824
+      ]
+    },
+    "far": {
+      "triangles": 3428,
+      "bytes": 250712,
+      "sha256": "2877cea07f116b62085507569807f81041348a72c10130658186a29c126b0b79",
+      "min": [
+        -16.752880096435547,
+        0,
+        -14.781954765319824
+      ],
+      "max": [
+        16.752880096435547,
+        46.400001525878906,
+        14.781954765319824
+      ]
+    }
+  }
+}

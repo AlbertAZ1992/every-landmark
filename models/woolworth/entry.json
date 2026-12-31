@@ -1,0 +1,19 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "woolworth",
+  "revision": 1,
+  "kind": "study",
+  "city": "New York",
+  "country": "United States",
+  "view": [
+    0.54,
+    0.22
+  ],
+  "authors": [
+    "EveryLandmark contributors"
+  ],
+  "license": "MIT",
+  "keys": [
+    "wikidata:Q217652"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Notre-Dame de Paris",
+  "height": 96,
+  "signature": "Twin square bell towers, a rose window, buttressed nave, rounded choir and a narrow crossing spire.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris",
+    "https://en.wikipedia.org/wiki/Eug%C3%A8ne_Viollet-le-Duc"
+  ],
+  "estimates": [
+    "Spire height and the long plan anchor this study. Buttress spans, rose spokes and chapel counts are simplified.",
+    "Original low-poly study. Colors and small details are approximate."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 14580,
+      "bytes": 1055880,
+      "sha256": "67259b33ea0c23add5b0194f7e8faa3762a82731790f4908536fe53972c5505a",
+      "min": [
+        -25.533649444580078,
+        0,
+        -60.63999938964844
+      ],
+      "max": [
+        25.533649444580078,
+        96,
+        63.58000183105469
+      ]
+    },
+    "far": {
+      "triangles": 6612,
+      "bytes": 481556,
+      "sha256": "5508a91cb13f5ff923f4b6f358053231725bb0ebae2691e734a139b0ed92ffd5",
+      "min": [
+        -25.25,
+        0,
+        -60.63999938964844
+      ],
+      "max": [
+        25.25,
+        96,
+        63.220001220703125
+      ]
+    }
+  }
+}

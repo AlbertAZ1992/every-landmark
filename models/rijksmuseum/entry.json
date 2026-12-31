@@ -1,0 +1,16 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "rijksmuseum",
+  "revision": 1,
+  "kind": "study",
+  "city": "Amsterdam",
+  "country": "Netherlands",
+  "view": [
+    0.49,
+    0.3
+  ],
+  "authors": [
+    "EveryLandmark contributors"
+  ],
+  "license": "MIT"
+}

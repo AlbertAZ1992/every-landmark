@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Itsukushima Great Torii",
+  "height": 16.6,
+  "signature": "Two vermilion trunks, four stabilizing posts and a long shallow copper saddle roof above the lintels.",
+  "sources": [
+    "https://www.itsukushimajinja.jp/jp/construction.html",
+    "https://en.wikipedia.org/wiki/Itsukushima_Shrine"
+  ],
+  "estimates": [
+    "The height is approximate. Post rake, timber diameters, saddle and foot spacing are estimates.",
+    "Original low-poly study. Colors and small details are approximate."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 3624,
+      "bytes": 266096,
+      "sha256": "2f46347f305c471c0f070e7b5268046d4adecbafb44ed9d1755e40e74ff1d9c4",
+      "min": [
+        -11.871665000915527,
+        0,
+        -4.01661491394043
+      ],
+      "max": [
+        11.871665000915527,
+        16.600000202655792,
+        4.01661491394043
+      ]
+    },
+    "far": {
+      "triangles": 1164,
+      "bytes": 88936,
+      "sha256": "534b6e93ff56f842505fd38e362808c0101c9bc5d4ffb0ab55c597ae409afcb5",
+      "min": [
+        -11.778050422668457,
+        0,
+        -4.01661491394043
+      ],
+      "max": [
+        11.778050422668457,
+        16.600000202655792,
+        4.01661491394043
+      ]
+    }
+  }
+}

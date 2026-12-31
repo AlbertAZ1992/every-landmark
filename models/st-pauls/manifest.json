@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "St Paul’s Cathedral",
+  "height": 111,
+  "signature": "A ribbed dome on a colonnaded drum, a small cross and lantern, and paired western towers above the portico.",
+  "sources": [
+    "https://www.stpauls.co.uk/wren-office-drawings",
+    "https://en.wikipedia.org/wiki/St_Paul%27s_Cathedral"
+  ],
+  "estimates": [
+    "Height includes the cross. The nave, hidden inner dome and front orders use simplified proportions.",
+    "Original low-poly study. Colors and small details are approximate."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 27528,
+      "bytes": 1988124,
+      "sha256": "9526df72b09510498a0bc93465887d40d9f66ba6d8ebe4ad88c02145499951c8",
+      "min": [
+        -47.599998474121094,
+        0,
+        -70.5
+      ],
+      "max": [
+        47.599998474121094,
+        111,
+        78.5
+      ]
+    },
+    "far": {
+      "triangles": 10720,
+      "bytes": 777292,
+      "sha256": "931bc926f92794d2b4dbbf1a11c33644946c1ebf53e0bd9b6c0d70a7c691177e",
+      "min": [
+        -47.599998474121094,
+        0,
+        -70.5
+      ],
+      "max": [
+        47.599998474121094,
+        111,
+        78.5
+      ]
+    }
+  }
+}

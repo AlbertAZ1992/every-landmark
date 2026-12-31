@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Rundetaarn",
+  "height": 41.8,
+  "signature": "A tall round brick shaft with vertical wall strips, arched windows, a railed terrace and a small domed cap.",
+  "sources": [
+    "https://www.rundetaarn.dk/en/good-to-know/",
+    "https://en.wikipedia.org/wiki/Rundetaarn"
+  ],
+  "estimates": [
+    "The observation platform is 34.8 m high. The generic 7 m cap and a plain railing replace observatory details.",
+    "Original low-poly study. Colors and small details are approximate."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 14360,
+      "bytes": 1039576,
+      "sha256": "8452b2bf77e033f56476f60094c3cb8fde78667ac63444389bf4c1c21134eca8",
+      "min": [
+        -8.300000190734863,
+        0,
+        -8.300000190734863
+      ],
+      "max": [
+        8.300000190734863,
+        41.79999923706055,
+        8.359999656677246
+      ]
+    },
+    "far": {
+      "triangles": 3680,
+      "bytes": 270544,
+      "sha256": "258ca02b0d7b6212e54c8445e6a7dd390adfc89f4a9c89effd5643403b03c13c",
+      "min": [
+        -8.300000190734863,
+        0,
+        -8.300000190734863
+      ],
+      "max": [
+        8.300000190734863,
+        41.79999923706055,
+        8.359999656677246
+      ]
+    }
+  }
+}

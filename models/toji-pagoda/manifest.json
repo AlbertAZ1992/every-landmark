@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Tō-ji Five-Story Pagoda",
+  "height": 54.8,
+  "signature": "Five deep square roofs, exposed timber frames and a long ringed sōrin above the top hip.",
+  "sources": [
+    "https://toji.or.jp/smp/guide/gojunoto/",
+    "https://en.wikipedia.org/wiki/T%C5%8D-ji"
+  ],
+  "estimates": [
+    "Approximate height includes the sōrin. Timber bays, roof curvature and ring spacing are interpreted.",
+    "Original low-poly study. Colors and small details are approximate."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 17812,
+      "bytes": 1288204,
+      "sha256": "ab2399df9620d434a3d1522fd4107561ac6fe7471f5a705bb26371d36618c5a5",
+      "min": [
+        -8.905203819274902,
+        0,
+        -8.914584159851074
+      ],
+      "max": [
+        8.905203819274902,
+        54.79999923706055,
+        8.914584159851074
+      ]
+    },
+    "far": {
+      "triangles": 4576,
+      "bytes": 333980,
+      "sha256": "8abb863ca2407490890e847eb7717ddd4e6fdca37e00386670e2ad6324175d95",
+      "min": [
+        -8.725110054016113,
+        0,
+        -8.725110054016113
+      ],
+      "max": [
+        8.725110054016113,
+        54.79999923706055,
+        8.725110054016113
+      ]
+    }
+  }
+}
