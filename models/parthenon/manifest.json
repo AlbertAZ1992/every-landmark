@@ -1,0 +1,55 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Parthenon",
+  "height": 18.24,
+  "signature": "A roofless Doric temple of 8 by 17 columns on a stepped base, with broken pediments and a gap in one long side.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Parthenon",
+    "https://whc.unesco.org/en/list/404/"
+  ],
+  "estimates": [
+    "The plan was fitted to the published 69.5 by 30.9 m. The height of 18.2 m above the lowest step is estimated.",
+    "The state of individual columns, broken blocks and the inner walls is approximate.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24000,
+      "bytes": 1520420,
+      "sha256": "29c8d5704f7b038479e748cd972c16dbcd20fab7a73a3aafd67eafb78e63b542",
+      "min": [
+        -16.678977966308594,
+        0.0,
+        -36.00959777832031
+      ],
+      "max": [
+        16.678977966308594,
+        18.239999771118164,
+        36.00959777832031
+      ]
+    },
+    "far": {
+      "triangles": 5500,
+      "bytes": 334540,
+      "sha256": "f771d157a59e553fc549700b54c7adf0476ccc11957c4c015ccb25194c141d66",
+      "min": [
+        -16.678977966308594,
+        0.0,
+        -36.00959777832031
+      ],
+      "max": [
+        16.678977966308594,
+        18.239999771118164,
+        36.00959777832031
+      ]
+    }
+  }
+}

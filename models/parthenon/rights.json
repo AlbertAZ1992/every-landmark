@@ -1,0 +1,11 @@
+{
+  "origin": "An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library.",
+  "reuse": "No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+  "subject": "The temple of 447 to 432 BC as a ruin. Pediment sculpture, metopes and frieze figures are omitted, as are cranes and scaffolding. The design is ancient, but Greek law 4858/2021 regulates commercial depictions of monuments separately from copyright. A legal commentary is linked for review.",
+  "sources": [
+    "https://whc.unesco.org/en/list/404/",
+    "https://en.wikipedia.org/wiki/Parthenon",
+    "https://www.ilnipinsider.com/2025/02/greek-monuments-in-advertising/"
+  ],
+  "requested": "download"
+}
