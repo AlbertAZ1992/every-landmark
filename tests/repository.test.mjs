@@ -90,6 +90,17 @@ test("project installs use the bundled Skill name and the right agent flag", () 
   expect(read("site/out/docs/install/index.html")).toContain(base);
 });
 
+test("the launch guide links to versioned downloads without a prelaunch notice", () => {
+  const source = read("README.md");
+  expect(source).not.toContain("will be live");
+  for (const file of ["everylandmark", "models"]) {
+    expect(source).toContain("/releases/latest/download/" + file + ".zip");
+  }
+  const home = read("site/out/index.html");
+  expect(home).toContain("npx skills add AlbertAZ1992/every-landmark --skill everylandmark");
+  expect(home).toContain('aria-label="Copy install command"');
+});
+
 test("the GitHub header opens the gallery and interactive demo directly", () => {
   const source = read("README.md");
   const site = "https://albertaz1992.github.io/every-landmark/";

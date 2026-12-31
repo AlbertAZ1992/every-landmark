@@ -1,3 +1,4 @@
+import { InstallCommand } from "@/code-bar";
 import Shield from "kubai-icons-react/duotone/icons/shield";
 import { archive } from "@/downloads.mjs";
 import Download from "kubai-icons-react/duotone/icons/download";
@@ -59,8 +60,7 @@ export function Hero({ items }: { items: Landmark[] }) {
         Name a city. <strong>Build its landmarks in 3D.</strong>
       </p>
       <p className="pitch">
-        AI finds and ranks landmarks, builds editable models and gathers the evidence behind each
-        one.
+        An open-source AI skill that finds and ranks landmarks, then builds editable GLB models.
       </p>
       <div className="actions">
         <a className="btn dark" href={archive("everylandmark")} download>
@@ -72,6 +72,7 @@ export function Hero({ items }: { items: Landmark[] }) {
           Demo GLBs
         </a>
       </div>
+      <InstallCommand />
       <a className="reviewLink" href="./rights/">
         <Shield trigger="parent" size={18} />
         <span>

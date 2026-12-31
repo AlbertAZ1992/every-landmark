@@ -6,38 +6,23 @@
 
 **Name a city. Find its landmarks. Build them in 3D.**
 
-An AI skill for building editable 3D landmarks. See who made each model, where the references came from and what you can share.
+[Website](https://albertaz1992.github.io/every-landmark/) · [Gallery](https://albertaz1992.github.io/every-landmark/#library) · [3D demo](https://albertaz1992.github.io/every-landmark/#view/sample/tower-bridge) · [Install](#install-the-skill) · [Community](https://albertaz1992.github.io/every-landmark/community/) · [Rights](https://albertaz1992.github.io/every-landmark/rights/)
 
-[Website](https://albertaz1992.github.io/every-landmark/) · [Gallery](https://albertaz1992.github.io/every-landmark/#library) · [Rights](https://albertaz1992.github.io/every-landmark/rights/) · [3D demo](https://albertaz1992.github.io/every-landmark/#view/sample/tower-bridge) · [Install](#install-the-skill) · [Contribute](#contribute)
+[![Explore twelve rotating landmark models from Paris to Beijing](docs/landmarks.webp)](https://albertaz1992.github.io/every-landmark/#library)
 
-[![Twelve landmarks turning in 3D, from the Eiffel Tower to the Hall of Prayer](docs/landmarks.webp)](https://albertaz1992.github.io/every-landmark/#library)
+**[22 models](docs/gallery.md)**　·　**16 cities**　·　**44 GLBs**　·　**[MIT Skill](skills/everylandmark/LICENSE)**
 
-**22 featured models** · **16 cities** · **2 levels of detail** · [Rights & review](#check-what-you-can-share)
+[Get the Skill ↓](https://github.com/AlbertAZ1992/every-landmark/releases/latest/download/everylandmark.zip)　·　[Download the collection ↓](https://github.com/AlbertAZ1992/every-landmark/releases/latest/download/models.zip)
 
 </div>
 
-The website links will be live after the first GitHub Pages release.
-Until then, **[browse the 22 featured models on GitHub](docs/gallery.md)**, [run the gallery locally](docs/development.md#preview-the-site)
-or [build a lighthouse offline](#try-it-offline).
+Give your AI agent a city and it will shortlist landmarks, check what already exists
+and build editable models for the ones you choose. Each model comes with a detailed
+GLB, a lighter one for distant views and a record of its sources and license.
 
-Choose **Get the Skill** to build your own models or **Demo GLBs** to try the
-lighthouse. In the gallery, filter by **Downloadable**. Select the cube to
-rotate a model or the down arrow to get its ZIP. The toolbar offers the whole
-collection in one archive.
-
-Ask your agent *“Which landmarks in London can I download?”* with a current
-publisher index. The Skill can [list available ZIPs and verify your copy](skills/everylandmark/README.md#which-landmarks-can-i-download)
-offline.
-
-## Where to start
-
-| I want to… | Start here |
-| --- | --- |
-| Try it without a network request | [Build the first example](#try-it-offline) |
-| Find landmarks in my city | [Give your agent a city](#build-from-a-city) |
-| Use a model in a project | [Understand its review](#check-what-you-can-share) |
-| Help without modeling | [Suggest a place or correct a credit](CONTRIBUTING.md) |
-| Submit work I can distribute | [Prepare one folder](docs/submitting-a-model.md) |
+**See it in 3D**　[Rotate Tower Bridge](https://albertaz1992.github.io/every-landmark/#view/sample/tower-bridge)
+and switch between **Near** and **Far**. The lighter mesh keeps both towers and the
+high walkways with 2,492 triangles, down from 9,740.
 
 ## Install the Skill
 
@@ -47,9 +32,9 @@ Run this in your project with Git and Node.js 22.20 or later.
 npx skills add AlbertAZ1992/every-landmark --skill everylandmark
 ```
 
-Select your agent, choose **Project**, then open a new session in that folder.
-The [skills CLI](https://github.com/vercel-labs/skills) reads the Skill from GitHub.
-You need access to this repository. [Install for Codex, Claude Code or Cursor →](docs/install.md)
+Choose your agent and **Project**, then open a fresh session in that folder.
+
+[Codex, Claude Code and Cursor setup](docs/install.md) · [Offline example](#try-it-offline) · [Local gallery](docs/development.md#preview-the-site)
 
 ## Build from a city
 
@@ -100,7 +85,7 @@ that still need a person. A reviewed study can remain on hold.
 
 ## Use a model
 
-Choose **Downloadable** in the local library and open the ZIP. Compare the
+Open a ZIP from the [gallery](https://albertaz1992.github.io/every-landmark/#library). Compare the
 close mesh with the lighter version for distant views. Keep `LICENSE` and
 `REUSE.txt` with each model. The latter records the source, review basis,
 credit and next review date. Check current availability before reuse.

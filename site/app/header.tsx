@@ -2,7 +2,7 @@ import { archive, repository } from "@/downloads.mjs";
 import BookOpen from "kubai-icons-react/duotone/icons/book-open";
 import Coffee from "kubai-icons-react/duotone/icons/coffee";
 import Download from "kubai-icons-react/duotone/icons/download";
-import GitBranch from "kubai-icons-react/duotone/icons/git-branch";
+import { SiGithub } from "@icons-pack/react-simple-icons";
 import Layers from "kubai-icons-react/duotone/icons/layers";
 import Network from "kubai-icons-react/duotone/icons/network";
 import Users from "kubai-icons-react/duotone/icons/users";
@@ -42,7 +42,7 @@ export function Header({ area, root, online }: Props) {
       <div className="extras">
         {online && (
           <a href={repository} aria-label="GitHub" title="GitHub">
-            <GitBranch trigger="parent" size={21} />
+            <SiGithub size={21} />
           </a>
         )}
         {area !== "Library" && (

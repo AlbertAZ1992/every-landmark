@@ -14,11 +14,9 @@ const tools = {
   text: ["Files", Files],
 } as const;
 
-export function CodeBar({ language, text }: { language: string; text: string }) {
-  const [title, Icon] = tools[language as keyof typeof tools] ?? tools.text;
+function useCopy(text: string) {
   const [message, set] = useState("");
   const timer = useRef<number>(undefined);
-  const label = language === "md" ? "Copy template" : "Copy";
   useEffect(() => () => window.clearTimeout(timer.current), []);
   async function copy() {
     try {
@@ -31,6 +29,33 @@ export function CodeBar({ language, text }: { language: string; text: string }) 
     timer.current = window.setTimeout(() => set(""), 2200);
   }
 
+  return { copy, message };
+}
+
+export function InstallCommand() {
+  const command = "npx skills add AlbertAZ1992/every-landmark --skill everylandmark";
+  const { copy, message } = useCopy(command);
+  return (
+    <div className="installCommand">
+      <Terminal size={16} />
+      <code>{command}</code>
+      <button
+        type="button"
+        onClick={copy}
+        aria-label="Copy install command"
+        title="Copy install command"
+      >
+        {message === "Copied" ? <CircleCheck size={17} /> : <Copy trigger="parent" size={17} />}
+      </button>
+      <span role="status">{message}</span>
+    </div>
+  );
+}
+
+export function CodeBar({ language, text }: { language: string; text: string }) {
+  const [title, Icon] = tools[language as keyof typeof tools] ?? tools.text;
+  const label = language === "md" ? "Copy template" : "Copy";
+  const { copy, message } = useCopy(text);
   return (
     <div className="codeBar">
       <Icon size={16} />

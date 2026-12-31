@@ -772,6 +772,63 @@
   }
 }
 
+.installCommand {
+  display: flex;
+  position: relative;
+  align-items: center;
+  gap: 10px;
+  max-width: 100%;
+  width: fit-content;
+  margin: 16px auto 0;
+  padding-left: 14px;
+  background: #f6f6f480;
+  border: 1px solid var(--edge);
+  border-radius: 14px;
+  color: #555550;
+}
+.installCommand code {
+  font:
+    12.5px/1.5 ui-monospace,
+    "SFMono-Regular",
+    Consolas,
+    monospace;
+  text-align: left;
+  user-select: all;
+  overflow-wrap: anywhere;
+}
+.installCommand > svg {
+  flex-shrink: 0;
+}
+.installCommand button {
+  color: var(--ink);
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  min-width: 40px;
+  height: 40px;
+}
+.installCommand button:hover {
+  background: #00000008;
+}
+.installCommand [role="status"]:not(:empty) {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 5px);
+  color: white;
+  background: var(--ink);
+  font-size: 12px;
+  padding: 5px 10px;
+  border-radius: 8px;
+}
+@media (max-width: 580px) {
+  .installCommand {
+    gap: 8px;
+    padding-block: 4px;
+  }
+  .installCommand code {
+    font-size: 11px;
+  }
+}
 .reviewLink {
   display: inline-flex;
   align-items: center;
