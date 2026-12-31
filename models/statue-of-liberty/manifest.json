@@ -1,0 +1,57 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Statue of Liberty",
+  "height": 93.0,
+  "signature": "A robed copper figure with raised torch, rayed crown and tablet on a tall stone pedestal above a star-shaped base.",
+  "sources": [
+    "https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm",
+    "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+    "https://whc.unesco.org/en/list/307/"
+  ],
+  "estimates": [
+    "Total height of 93 m follows the National Park Service figure.",
+    "Face, hands and folds of the robe are simplified.",
+    "The star-shaped fort is a regular eleven-pointed star, not a survey of Fort Wood.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24198,
+      "bytes": 1517316,
+      "sha256": "d1a69bac7757ec01ef19944b3033b973d5cd3ea9221bd0650d01fa7487c30edb",
+      "min": [
+        -47.51142883300781,
+        0.0,
+        -46.0556640625
+      ],
+      "max": [
+        47.51142883300781,
+        93.0,
+        48.0
+      ]
+    },
+    "far": {
+      "triangles": 5698,
+      "bytes": 328788,
+      "sha256": "ded62cc3382956f14cf47b000b7ff14150193fd28c68c18edb7084aec3c2d44c",
+      "min": [
+        -47.51142883300781,
+        0.0,
+        -46.0556640625
+      ],
+      "max": [
+        47.51142883300781,
+        93.0,
+        48.0
+      ]
+    }
+  }
+}
