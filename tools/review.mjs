@@ -106,9 +106,12 @@ export function ownerBatch({ repository, pull_request: pr }) {
   );
 }
 
-function isBatch() {
+function isBatch(candidate) {
   const { GITHUB_EVENT_NAME, GITHUB_EVENT_PATH } = process.env;
   if (!process.env.GITHUB_ACTIONS && process.env.REVIEW_LOCAL_BATCH === "1") return true;
+  const { GITHUB_JOB, GITHUB_WORKSPACE } = process.env;
+  if (GITHUB_JOB !== "package" || !GITHUB_WORKSPACE) return false;
+  if (resolve(candidate) !== resolve(GITHUB_WORKSPACE, "candidate")) return false;
   if (GITHUB_EVENT_NAME !== "pull_request" || !GITHUB_EVENT_PATH) return false;
   return ownerBatch(JSON.parse(readFileSync(GITHUB_EVENT_PATH, "utf8")));
 }
@@ -147,7 +150,7 @@ function checkDiff(root, batch) {
 }
 
 export function review(root, candidate) {
-  const batch = candidate && isBatch();
+  const batch = candidate && isBatch(candidate);
   const ids = candidate ? checkDiff(candidate, batch) : [];
   const rows = readModels(candidate ?? root);
   if (batch) checkAdditions(readModels(root), rows, ids);
