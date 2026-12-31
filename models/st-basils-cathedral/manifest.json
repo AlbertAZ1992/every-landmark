@@ -1,0 +1,57 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Saint Basil’s Cathedral",
+  "height": 65.0,
+  "signature": "A red brick cluster of chapels with differently patterned onion domes around a tall central tent roof.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Saint_Basil%27s_Cathedral",
+    "https://whc.unesco.org/en/list/545/",
+    "https://azbyka.ru/palomnik/Собор_Василия_Блаженного"
+  ],
+  "estimates": [
+    "The height of 65 m follows a published figure for the whole building. Other sources give 47.5 m.",
+    "Dome patterns are simplified, and the colors of two smaller domes are uncertain.",
+    "Gables, stairs and galleries are approximate.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24000,
+      "bytes": 1499148,
+      "sha256": "fc196520a5282724e2aa469a673733d1bb08e54ebc2d7db990f4cd2fbc835339",
+      "min": [
+        -23.253992080688477,
+        0.0,
+        -26.62716293334961
+      ],
+      "max": [
+        23.67716407775879,
+        65.0,
+        26.327163696289062
+      ]
+    },
+    "far": {
+      "triangles": 5500,
+      "bytes": 318624,
+      "sha256": "8aa6b4a82b9cff0548bf984d9010cccd4d349937a18a9cd22f3bcfbce0380df9",
+      "min": [
+        -23.253992080688477,
+        0.0,
+        -26.62716293334961
+      ],
+      "max": [
+        23.67716407775879,
+        65.0,
+        26.327163696289062
+      ]
+    }
+  }
+}
