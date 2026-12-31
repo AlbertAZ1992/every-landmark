@@ -75,10 +75,10 @@ function Meshes({ item }: { item: Landmark }) {
             <dt>
               {item.rights.access === "download" ? (
                 <a href={href} download>
-                  {tier === "near" ? "Near" : "Far"} GLB ↓
+                  {tier === "near" ? "Close-up (near.glb)" : "Distant (far.glb)"} ↓
                 </a>
               ) : (
-                <span>{tier === "near" ? "Near" : "Far"} GLB</span>
+                <span>{tier === "near" ? "Close-up (near.glb)" : "Distant (far.glb)"}</span>
               )}
             </dt>
             <dd>

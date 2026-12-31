@@ -67,12 +67,12 @@ function Details({ item, lod, set }: { item: Landmark; lod: Detail; set: (v: Det
         </a>
       </h2>
       <p>{place(item)}</p>
-      <div className="switch">
+      <div className="switch" role="group" aria-label="Mesh level of detail">
         <button aria-pressed={lod === "near"} onClick={() => set("near")}>
-          Near
+          Close-up
         </button>
         <button aria-pressed={lod === "far"} onClick={() => set("far")}>
-          Far
+          Distant
         </button>
       </div>
       <dl>
@@ -80,7 +80,7 @@ function Details({ item, lod, set }: { item: Landmark; lod: Detail; set: (v: Det
         <dd>{item.height} m</dd>
         <dt>Triangles</dt>
         <dd>{data.triangles.toLocaleString("en-US")}</dd>
-        <dt>GLB size</dt>
+        <dt>GLB ({lod}.glb)</dt>
         <dd>{(data.bytes / 1000).toLocaleString("en-US", { maximumFractionDigits: 1 })} kB</dd>
       </dl>
 
