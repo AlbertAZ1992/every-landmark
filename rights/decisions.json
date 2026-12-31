@@ -577,6 +577,23 @@
     "redistribution": true,
     "editable": true
   },
+  "longhua-pagoda": {
+    "fingerprint": "33e802a5dba00a842e9ded5d2daebbfca7cf560cbb28575de4c640ade0073e85",
+    "posterHash": "d7c58c2d12d065c7730fac4c358c3b66a8f8810858030ab8ff823982741afb52",
+    "use": "download",
+    "reviewer": "Codex (AI, local project review at owner request)",
+    "reviewed": "2026-12-31",
+    "expires": "2027-12-31",
+    "basis": "Scope limited to the historic seven-tier octagonal form and original simplified geometry. Article 23 is relied on for the ancient core only. The gallery bands and eaves represent an interpretation of the older pavilion type. No claim is made to the 1954–55 restoration design, its drawings or joinery, the 1984 finial design, later lighting or landscaping. See Xuhui District Archives and Feng Li for the phases.",
+    "source": "https://www.xuhui.gov.cn/xhda/xhda/xhbl/xhqz/2017/03/24/d_105517.html",
+    "credit": "Model © 2026 EveryLandmark contributors (MIT)",
+    "subject": true,
+    "geometry": true,
+    "references": true,
+    "poster": true,
+    "redistribution": true,
+    "editable": true
+  },
   "old-point-loma": {
     "fingerprint": "91ea3893400a8379e1b64b33cdf5a8961c8f5e3c1dab8f8d16557e0c90e7b446",
     "posterHash": "c79474ad01ca7b95ab202746780bc7045b4304593f8dbbb4c949c25229b1a668",
