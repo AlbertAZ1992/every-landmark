@@ -1,0 +1,54 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Bran Castle",
+  "height": 48.0,
+  "signature": "A tight cluster of pale walls and red roofs with a pointed tower, growing out of a rock.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bran_Castle"
+  ],
+  "estimates": [
+    "No published dimensions were used. The size of about 50 by 31 m and 48 m in height, with the rock, is estimated.",
+    "Roof shapes, windows and the rock are approximate.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24001,
+      "bytes": 1422304,
+      "sha256": "39ecea4ea7b1d1a48ad1a30489a3b7f4f4d0340b4a41d70ed51dae74393c4cc5",
+      "min": [
+        -24.850000381469727,
+        0.0,
+        -15.399999618530273
+      ],
+      "max": [
+        24.850000381469727,
+        48.0,
+        15.399999618530273
+      ]
+    },
+    "far": {
+      "triangles": 5500,
+      "bytes": 341016,
+      "sha256": "739f50c19bb581d99eafb6d79597c627a8e84f06440ed7cbed89a8ce5bdc826c",
+      "min": [
+        -24.850000381469727,
+        0.0,
+        -15.399999618530273
+      ],
+      "max": [
+        24.850000381469727,
+        48.0,
+        15.399999618530273
+      ]
+    }
+  }
+}

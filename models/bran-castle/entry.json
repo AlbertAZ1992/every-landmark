@@ -1,0 +1,16 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "bran-castle",
+  "revision": 1,
+  "kind": "study",
+  "city": "Bran",
+  "country": "Romania",
+  "view": [
+    0.6,
+    0.24
+  ],
+  "authors": [
+    "hpppxl"
+  ],
+  "license": "MIT"
+}
