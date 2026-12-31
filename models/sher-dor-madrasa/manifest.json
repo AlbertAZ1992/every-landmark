@@ -1,0 +1,55 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Sher-Dor Madrasa",
+  "height": 35.0,
+  "signature": "A high portal with two orange tigers and suns, between ribbed turquoise domes and corner minarets.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Registan",
+    "https://whc.unesco.org/en/list/603/"
+  ],
+  "estimates": [
+    "No published dimensions were used. The size of about 67 by 80 m and 35 m in height is estimated.",
+    "The tiger mosaic is only hinted at with a few flat shapes. The backs of the portals are plain.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24000,
+      "bytes": 1252964,
+      "sha256": "dd905b06f318a3c72f7f596e2041f67196d8135af1a995b9f08e97e538cfebc3",
+      "min": [
+        -33.70000076293945,
+        0.0,
+        -39.79999923706055
+      ],
+      "max": [
+        33.70000076293945,
+        35.0,
+        39.79999923706055
+      ]
+    },
+    "far": {
+      "triangles": 5500,
+      "bytes": 298812,
+      "sha256": "427a9480071f54d92829643a75ee1549c89dafa1d088e9562eebc890ea3ca2db",
+      "min": [
+        -33.70000076293945,
+        0.0,
+        -39.79999923706055
+      ],
+      "max": [
+        33.70000076293945,
+        35.0,
+        39.79999923706055
+      ]
+    }
+  }
+}
