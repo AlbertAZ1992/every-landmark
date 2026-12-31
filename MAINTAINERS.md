@@ -69,6 +69,27 @@ If the evidence is incomplete, request clarification before merging. For an
 existing model, check the source tree, examples, generated previews and earlier
 releases before sharing a build. Removing a gallery card leaves those copies intact.
 
+## Review an owner batch
+
+Contributors still submit one model at a time. For a coordinated addition the repository
+owner can submit up to 20 new packages together from a same-repository branch named
+`models/batch-*`. The trusted reviewer verifies the PR author and repository in the GitHub
+event. Batches cannot change existing models, code, decisions or gallery art.
+
+Open the index in **model-review**. Check every entry's views, sources and rights.
+The checks cover all models, including duplicates within the batch. Remove any
+questionable package from the proposed batch before merging and check the new run.
+Keep decisions in a separate PR against the accepted models. Get independent approval.
+For a stack, review the tooling first and target `community` again after each parent lands.
+
+To reproduce this check locally, point a trusted checkout at the batch commit whose
+first parent is the base. The local switch has no effect in GitHub Actions.
+
+```sh
+REVIEW_LOCAL_BATCH=1 node tools/review.mjs --candidate /path/to/batch
+REVIEW_LOCAL_BATCH=1 node tools/report.mjs --candidate /path/to/batch
+```
+
 ## Record a rights decision
 
 A project reviewer decides which revision to list. Contact a rights holder
