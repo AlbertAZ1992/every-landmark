@@ -1,0 +1,55 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Château Frontenac",
+  "height": 80.0,
+  "signature": "A steep green-roofed central tower above brick wings with round corner turrets and many dormers.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Frontenac",
+    "https://whc.unesco.org/en/list/300/"
+  ],
+  "estimates": [
+    "The height of 80 m follows the published figure.",
+    "Wing lengths, dormers and courtyards are approximate.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24000,
+      "bytes": 1367420,
+      "sha256": "968c1de3aca52b1f93f02ee44104995da8c01e2baa9df03781c3d0af655a0725",
+      "min": [
+        -79.69999694824219,
+        0.0,
+        -41.599998474121094
+      ],
+      "max": [
+        79.69999694824219,
+        80.0,
+        41.599998474121094
+      ]
+    },
+    "far": {
+      "triangles": 5500,
+      "bytes": 309808,
+      "sha256": "611597e9a4dfdd01a0ad5f8bb05150227abb2c3b1d6c3f08dcedbd8bc94c0bd6",
+      "min": [
+        -79.69999694824219,
+        0.0,
+        -41.599998474121094
+      ],
+      "max": [
+        79.69999694824219,
+        80.0,
+        41.599998474121094
+      ]
+    }
+  }
+}
