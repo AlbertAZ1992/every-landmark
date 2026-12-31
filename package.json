@@ -9,6 +9,7 @@
     "#cleared": "./tools/cleared.mjs",
     "#release-review": "./tools/release-review.mjs",
     "#rights-queue": "./tools/rights-queue.mjs",
+    "#daily": "./tools/daily.mjs",
     "#rights": "./tools/rights.mjs",
     "#lookup": "./skills/everylandmark/scripts/rights-lookup.mjs",
     "#compiler": "./skills/everylandmark/scripts/compiler.mjs",

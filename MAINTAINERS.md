@@ -4,6 +4,24 @@ Every accepted landmark lives in one folder under `models/`. The same files
 drive the gallery, package downloads and catalog. The editor of an existing
 landmark keeps its ID, authors, license and earlier subject identifiers.
 
+## Check the daily summary
+
+Open [Daily review](https://github.com/AlbertAZ1992/every-landmark/actions/workflows/daily.yml)
+and select the latest successful run. Check the commit and date before acting.
+It runs at 23:17 UTC daily (07:17 in Beijing) and on package, poster or ledger pushes to
+`community`. Use **Run workflow** on that branch for a fresh look between checks.
+
+- **Merged** counts folders on the checked commit. **Eligible** counts current download
+  decisions with matching package, evidence and poster. Check blocked items first.
+- **Open pull requests** shows CI and review status, including stacked changes targeting
+  another branch. Only merged files count. Follow each PR link for the latest details.
+- **Eligible since** compares new models, revisions and review changes to the latest
+  GitHub release. Check removals and permissions due within 30 days separately.
+
+The read-only job never merges or publishes. A green run means the report was generated.
+Check the hold count and complete the [release review](#inspect-the-release) before publishing.
+The daily artifact includes longer lists. Up to 200 open PRs are sampled per run.
+
 ## Review a contribution
 
 Open the pull request and its **Review landmark packages** run. The reviewer comes
