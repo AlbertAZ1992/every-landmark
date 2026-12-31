@@ -256,6 +256,36 @@
       "websites": []
     }
   },
+  "cn-tower": {
+    "digest": "535645ab2417fe830a2407fbf1c40f100a5bc8df39607bfe01714c82ae1a76e1",
+    "checked": "2026-12-31",
+    "facts": {
+      "name": "CN Tower",
+      "inception": [
+        1973
+      ],
+      "opened": [
+        1976
+      ],
+      "countries": [
+        "Q16"
+      ],
+      "architects": []
+    },
+    "route": "preview",
+    "note": "Original procedural study submitted for display review. The two GLBs reproduce from the recipe. References inform dimensions and appearance only. No imported images, logos, textures or external meshes. The contributor did not request a download listing.",
+    "source": "https://github.com/AlbertAZ1992/every-landmark/blob/10c89185f556633726427fa6bd51c1ddcfba6851/models/cn-tower/LICENSE",
+    "additional": [
+      "https://github.com/AlbertAZ1992/every-landmark/pull/52",
+      "https://www.cntower.ca/plan-your-visit/at-the-tower/common-questions",
+      "https://www.cntower.ca/explore-the-tower",
+      "https://www.cntower.ca/media/2226/download",
+      "https://www.cntower.ca/policies/image-use-policy",
+      "https://www.cntower.ca/media-and-commercial-use/commercial-use",
+      "https://ewh.ieee.org/reg/7/millennium/cntower/cntower_overview.html",
+      "https://eic-ici.ca/honours_award/cit12/CN.pdf"
+    ]
+  },
   "cologne-cathedral": {
     "digest": "0f3897d57a3845cd8fb59b5caae094b2073f1b35d4d6a59d178dc50fa9d7295e",
     "checked": "2026-12-30",

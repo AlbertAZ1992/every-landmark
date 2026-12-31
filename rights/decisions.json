@@ -135,6 +135,24 @@
     "redistribution": true,
     "editable": true
   },
+  "cn-tower": {
+    "fingerprint": "6046dd4d35cf8f6f56ad834b86b1d9b78f4740abd56e03b1549d3c66f8c4945b",
+    "posterHash": "d8fde7173ea46feccaf4a745b46618efe691c141731633fe3fc8120cb5b0d764",
+    "use": "preview",
+    "reviewer": "Codex (AI, local project review at owner request)",
+    "reviewed": "2026-12-31",
+    "expires": "2027-12-31",
+    "basis": "Community study by div8k for free technical review. MIT covers the contributed geometry and recipe in the public repository. This listing is limited to the credited 3D preview. No website download, bundle, promotional use, endorsement or commercial clearance of the tower design or marks. Check Canada Lands’ terms for other uses.",
+    "source": "https://github.com/AlbertAZ1992/every-landmark/blob/10c89185f556633726427fa6bd51c1ddcfba6851/models/cn-tower/LICENSE",
+    "credit": "Model © 2026 div8k (MIT) · Contributed by div8k in #52",
+    "subject": true,
+    "geometry": true,
+    "references": true,
+    "poster": true,
+    "offerDownload": false,
+    "publicSource": true,
+    "interactive": true
+  },
   "cologne-cathedral": {
     "fingerprint": "7558c2bb695338d4f0023495ba3fcbb74fef3fd580169c3dd8490606236af800",
     "posterHash": "44350a5cc43badef8d26cd3fb99f0cbc7248ab500fdaaf44cd6d8fd32f6e7c6f",

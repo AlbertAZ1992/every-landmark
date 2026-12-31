@@ -8,13 +8,13 @@
 
 *Name a city. Find its landmarks. Build editable 3D models with documented sources and rights review.*
 
-[Website](https://everylandmark.7mlstudio.com/) · [Gallery](https://everylandmark.7mlstudio.com/#library) · [3D demo](https://everylandmark.7mlstudio.com/#view/sample/tower-bridge) · [Install](#install-the-skill) · [49 landmarks](#included-landmarks) · [Community](https://everylandmark.7mlstudio.com/community/) · [Rights](https://everylandmark.7mlstudio.com/rights/)
+[Website](https://everylandmark.7mlstudio.com/) · [Gallery](https://everylandmark.7mlstudio.com/#library) · [3D demo](https://everylandmark.7mlstudio.com/#view/sample/tower-bridge) · [Install](#install-the-skill) · [50 landmarks](#included-landmarks) · [Community](https://everylandmark.7mlstudio.com/community/) · [Rights](https://everylandmark.7mlstudio.com/rights/)
 
 [![Explore low-poly landmark models from Paris to Beijing](docs/landmarks.webp)](https://everylandmark.7mlstudio.com/#library)
 
-**[49 models](docs/gallery.md)** · **36 cities** · **98 GLBs** · **Zero-dependency Node 22 compiler** · **[MIT Skill](skills/everylandmark/LICENSE)**
+**[50 models](docs/gallery.md)** · **37 cities** · **100 GLBs** · **Zero-dependency Node 22 compiler** · **[MIT Skill](skills/everylandmark/LICENSE)**
 
-[Get the Skill ↓](https://github.com/AlbertAZ1992/every-landmark/releases/latest/download/everylandmark.zip) · [Download all 49 models ↓](https://github.com/AlbertAZ1992/every-landmark/releases/latest/download/models.zip)
+[Get the Skill ↓](https://github.com/AlbertAZ1992/every-landmark/releases/latest/download/everylandmark.zip) · [Download 49 models ↓](https://github.com/AlbertAZ1992/every-landmark/releases/latest/download/models.zip)
 
 </div>
 
@@ -85,13 +85,13 @@ Compare the close mesh with the lightweight distant mesh—both use metres, shar
 | [Hall of Prayer](models/hall-of-prayer/) | Beijing | [17,632 triangles](models/hall-of-prayer/near.glb) | [4,180](models/hall-of-prayer/far.glb) |
 | [Tower Bridge](models/tower-bridge/) | London | [9,740 triangles](models/tower-bridge/near.glb) | [2,492](models/tower-bridge/far.glb) |
 
-### All 49 models across 36 cities
+### All 50 models across 37 cities
 
 | Region | Landmarks |
 | --- | --- |
 | **Europe & Türkiye (18)** | **Amesbury:** [Stonehenge](models/stonehenge/) · **Amsterdam:** [Rijksmuseum Main Building](models/rijksmuseum/) · **Berlin:** [Brandenburg Gate](models/brandenburg-gate/) · **Cologne:** [Cologne Cathedral](models/cologne-cathedral/) · **Copenhagen:** [Rundetaarn](models/round-tower/) · **Istanbul:** [Blue Mosque](models/blue-mosque/), [Hagia Sophia](models/hagia-sophia/) · **Lisbon:** [Belém Tower](models/belem-tower/) · **London:** [Elizabeth Tower](models/elizabeth-tower/), [St Paul’s Cathedral](models/st-pauls/), [Tower Bridge](models/tower-bridge/), [White Tower](models/white-tower/) · **Lübeck:** [Holstentor](models/holstentor/) · **Moscow:** [Saint Basil’s Cathedral](models/st-basils-cathedral/) · **Paris:** [Arc de Triomphe](models/arc-de-triomphe/), [Eiffel Tower](models/eiffel-tower/), [Notre-Dame de Paris](models/notre-dame/) · **Prague:** [Old Town Bridge Tower](models/old-town-bridge-tower/) |
 | **Asia, Middle East & Oceania (17)** | **Agra:** [Taj Mahal](models/taj-mahal/) · **Beijing:** [Forbidden City Corner Tower](models/corner-tower/), [Hall of Prayer for Good Harvests](models/hall-of-prayer/) · **Dengfeng:** [Songyue Pagoda](models/songyue-pagoda/) · **Hangzhou:** [Liuhe Pagoda](models/liuhe-pagoda/) · **Hatsukaichi:** [Itsukushima Great Torii](models/itsukushima-gate/) · **Himeji:** [Himeji Castle Main Keep](models/himeji-keep/) · **Kuala Lumpur:** [Sultan Abdul Samad Building](models/sultan-abdul-samad/) · **Kyoto:** [Tō-ji Five-Story Pagoda](models/toji-pagoda/) · **Seoul:** [Geunjeongjeon Hall](models/geunjeongjeon/) · **Shanghai:** [Longhua Pagoda](models/longhua-pagoda/) · **Siem Reap:** [Angkor Wat](models/angkor-wat/) · **Sydney:** [Queen Victoria Building](models/queen-victoria-building/) · **Tokyo:** [Tokyo Station Marunouchi Building](models/tokyo-station/) · **Wadi Musa:** [The Treasury at Petra](models/petra-treasury/) · **Xi’an:** [Bell Tower of Xi’an](models/xian-bell-tower/), [Giant Wild Goose Pagoda](models/giant-wild-goose/) |
-| **North America (14)** | **Boston:** [Old State House](models/old-state-house/) · **Buxton:** [Cape Hatteras Lighthouse](models/cape-hatteras-light/) · **New York:** [Brooklyn Bridge](models/brooklyn-bridge/), [Flatiron Building](models/flatiron/), [Statue of Liberty](models/statue-of-liberty/), [Woolworth Building](models/woolworth/) · **Ottawa:** [Peace Tower](models/peace-tower/) · **Philadelphia:** [Independence Hall](models/independence-hall/) · **San Diego:** [Old Point Loma Lighthouse](models/old-point-loma/) · **San Francisco:** [Golden Gate Bridge](models/golden-gate/) · **St. Augustine:** [Castillo de San Marcos](models/castillo-san-marcos/) · **Washington, DC:** [Lincoln Memorial](models/lincoln-memorial/), [United States Capitol](models/us-capitol/), [Washington Monument](models/washington-monument/) |
+| **North America (15)** | **Boston:** [Old State House](models/old-state-house/) · **Buxton:** [Cape Hatteras Lighthouse](models/cape-hatteras-light/) · **New York:** [Brooklyn Bridge](models/brooklyn-bridge/), [Flatiron Building](models/flatiron/), [Statue of Liberty](models/statue-of-liberty/), [Woolworth Building](models/woolworth/) · **Ottawa:** [Peace Tower](models/peace-tower/) · **Philadelphia:** [Independence Hall](models/independence-hall/) · **San Diego:** [Old Point Loma Lighthouse](models/old-point-loma/) · **San Francisco:** [Golden Gate Bridge](models/golden-gate/) · **St. Augustine:** [Castillo de San Marcos](models/castillo-san-marcos/) · **Toronto:** [CN Tower](models/cn-tower/) · **Washington, DC:** [Lincoln Memorial](models/lincoln-memorial/), [United States Capitol](models/us-capitol/), [Washington Monument](models/washington-monument/) |
 
 **[Visual gallery with posters & raw GLBs →](docs/gallery.md)** · **[Interactive 3D browser →](https://everylandmark.7mlstudio.com/#library)**
 
