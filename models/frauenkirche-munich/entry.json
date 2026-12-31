@@ -1,0 +1,16 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "frauenkirche-munich",
+  "revision": 1,
+  "kind": "study",
+  "city": "Munich",
+  "country": "Germany",
+  "view": [
+    0.55,
+    0.2
+  ],
+  "authors": [
+    "hpppxl"
+  ],
+  "license": "MIT"
+}

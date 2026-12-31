@@ -1,0 +1,54 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Frauenkirche",
+  "height": 99.0,
+  "signature": "Two plain brick towers with green onion caps in front of a very tall, simple tiled roof.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Munich_Frauenkirche"
+  ],
+  "estimates": [
+    "The towers of about 99 m and the length of 109 m follow published figures.",
+    "Buttresses, windows and portals are simplified.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24001,
+      "bytes": 1246648,
+      "sha256": "d33159e7ffad1f15b190cd3f62c737b85c16ce6940bde3b388c64bd9b0a43fd5",
+      "min": [
+        -23.049999237060547,
+        0.0,
+        -55.45000076293945
+      ],
+      "max": [
+        23.049999237060547,
+        99.0,
+        55.45000076293945
+      ]
+    },
+    "far": {
+      "triangles": 5500,
+      "bytes": 289228,
+      "sha256": "2caa938f6284cebe0d28c438324ff2c67d267203d71fcc21fe6cb6696678a645",
+      "min": [
+        -23.049999237060547,
+        0.0,
+        -55.45000076293945
+      ],
+      "max": [
+        23.049999237060547,
+        99.0,
+        55.45000076293945
+      ]
+    }
+  }
+}
