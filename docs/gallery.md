@@ -113,6 +113,14 @@ for the license, creator credits and sources.
 | New York | Moscow | Amesbury |
 | [Near](../models/statue-of-liberty/near.glb) · [Far](../models/statue-of-liberty/far.glb) | [Near](../models/st-basils-cathedral/near.glb) · [Far](../models/st-basils-cathedral/far.glb) | [Near](../models/stonehenge/near.glb) · [Far](../models/stonehenge/far.glb) |
 
+## More in North America
+
+| [CN Tower](../models/cn-tower/) |
+| :---: |
+| [![CN Tower](collection/cn-tower.webp)](../models/cn-tower/) |
+| Toronto |
+| [Near](../models/cn-tower/near.glb) · [Far](../models/cn-tower/far.glb) |
+
 ## Working with a model
 
 Use metres and keep the Y axis pointing up. Both meshes share an origin, so you can
