@@ -57,6 +57,46 @@ for the license, creator credits and sources.
 | Buxton | San Diego |
 | [Near](../models/cape-hatteras-light/near.glb) · [Far](../models/cape-hatteras-light/far.glb) | [Near](../models/old-point-loma/near.glb) · [Far](../models/old-point-loma/far.glb) |
 
+## Timber and tile
+
+| [Longhua Pagoda](../models/longhua-pagoda/) | [Tō-ji Five-Story Pagoda](../models/toji-pagoda/) | [Geunjeongjeon Hall](../models/geunjeongjeon/) | [Forbidden City Corner Tower](../models/corner-tower/) |
+| :---: | :---: | :---: | :---: |
+| [![Longhua Pagoda](collection/longhua-pagoda.webp)](../models/longhua-pagoda/) | [![Tō-ji Five-Story Pagoda](collection/toji-pagoda.webp)](../models/toji-pagoda/) | [![Geunjeongjeon Hall](collection/geunjeongjeon.webp)](../models/geunjeongjeon/) | [![Forbidden City Corner Tower](collection/corner-tower.webp)](../models/corner-tower/) |
+| Shanghai | Kyoto | Seoul | Beijing |
+| [Near](../models/longhua-pagoda/near.glb) · [Far](../models/longhua-pagoda/far.glb) | [Near](../models/toji-pagoda/near.glb) · [Far](../models/toji-pagoda/far.glb) | [Near](../models/geunjeongjeon/near.glb) · [Far](../models/geunjeongjeon/far.glb) | [Near](../models/corner-tower/near.glb) · [Far](../models/corner-tower/far.glb) |
+
+## Gateways and arches
+
+| [Arc de Triomphe](../models/arc-de-triomphe/) | [Old Town Bridge Tower](../models/old-town-bridge-tower/) | [Holstentor](../models/holstentor/) | [Itsukushima Great Torii](../models/itsukushima-gate/) |
+| :---: | :---: | :---: | :---: |
+| [![Arc de Triomphe](collection/arc-de-triomphe.webp)](../models/arc-de-triomphe/) | [![Old Town Bridge Tower](collection/old-town-bridge-tower.webp)](../models/old-town-bridge-tower/) | [![Holstentor](collection/holstentor.webp)](../models/holstentor/) | [![Itsukushima Great Torii](collection/itsukushima-gate.webp)](../models/itsukushima-gate/) |
+| Paris | Prague | Lübeck | Hatsukaichi |
+| [Near](../models/arc-de-triomphe/near.glb) · [Far](../models/arc-de-triomphe/far.glb) | [Near](../models/old-town-bridge-tower/near.glb) · [Far](../models/old-town-bridge-tower/far.glb) | [Near](../models/holstentor/near.glb) · [Far](../models/holstentor/far.glb) | [Near](../models/itsukushima-gate/near.glb) · [Far](../models/itsukushima-gate/far.glb) |
+
+## Domes and spires
+
+| [Notre-Dame de Paris](../models/notre-dame/) | [St Paul’s Cathedral](../models/st-pauls/) | [Himeji Castle Main Keep](../models/himeji-keep/) | [Rundetaarn](../models/round-tower/) |
+| :---: | :---: | :---: | :---: |
+| [![Notre-Dame de Paris](collection/notre-dame.webp)](../models/notre-dame/) | [![St Paul’s Cathedral](collection/st-pauls.webp)](../models/st-pauls/) | [![Himeji Castle Main Keep](collection/himeji-keep.webp)](../models/himeji-keep/) | [![Rundetaarn](collection/round-tower.webp)](../models/round-tower/) |
+| Paris | London | Himeji | Copenhagen |
+| [Near](../models/notre-dame/near.glb) · [Far](../models/notre-dame/far.glb) | [Near](../models/st-pauls/near.glb) · [Far](../models/st-pauls/far.glb) | [Near](../models/himeji-keep/near.glb) · [Far](../models/himeji-keep/far.glb) | [Near](../models/round-tower/near.glb) · [Far](../models/round-tower/far.glb) |
+
+## City landmarks
+
+| [Rijksmuseum Main Building](../models/rijksmuseum/) | [Tokyo Station Marunouchi Building](../models/tokyo-station/) | [Sultan Abdul Samad Building](../models/sultan-abdul-samad/) | [Queen Victoria Building](../models/queen-victoria-building/) |
+| :---: | :---: | :---: | :---: |
+| [![Rijksmuseum Main Building](collection/rijksmuseum.webp)](../models/rijksmuseum/) | [![Tokyo Station Marunouchi Building](collection/tokyo-station.webp)](../models/tokyo-station/) | [![Sultan Abdul Samad Building](collection/sultan-abdul-samad.webp)](../models/sultan-abdul-samad/) | [![Queen Victoria Building](collection/queen-victoria-building.webp)](../models/queen-victoria-building/) |
+| Amsterdam | Tokyo | Kuala Lumpur | Sydney |
+| [Near](../models/rijksmuseum/near.glb) · [Far](../models/rijksmuseum/far.glb) | [Near](../models/tokyo-station/near.glb) · [Far](../models/tokyo-station/far.glb) | [Near](../models/sultan-abdul-samad/near.glb) · [Far](../models/sultan-abdul-samad/far.glb) | [Near](../models/queen-victoria-building/near.glb) · [Far](../models/queen-victoria-building/far.glb) |
+
+## Across North America
+
+| [Golden Gate Bridge](../models/golden-gate/) | [Woolworth Building](../models/woolworth/) | [Peace Tower](../models/peace-tower/) | [Old State House](../models/old-state-house/) |
+| :---: | :---: | :---: | :---: |
+| [![Golden Gate Bridge](collection/golden-gate.webp)](../models/golden-gate/) | [![Woolworth Building](collection/woolworth.webp)](../models/woolworth/) | [![Peace Tower](collection/peace-tower.webp)](../models/peace-tower/) | [![Old State House](collection/old-state-house.webp)](../models/old-state-house/) |
+| San Francisco | New York | Ottawa | Boston |
+| [Near](../models/golden-gate/near.glb) · [Far](../models/golden-gate/far.glb) | [Near](../models/woolworth/near.glb) · [Far](../models/woolworth/far.glb) | [Near](../models/peace-tower/near.glb) · [Far](../models/peace-tower/far.glb) | [Near](../models/old-state-house/near.glb) · [Far](../models/old-state-house/far.glb) |
+
 ## Working with a model
 
 Use metres and keep the Y axis pointing up. Both meshes share an origin, so you can
