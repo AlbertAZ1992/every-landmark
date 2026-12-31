@@ -1,0 +1,55 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Brihadisvara Temple",
+  "height": 63.0,
+  "signature": "A steep, many-tiered pyramid tower with a round capstone, inside a long walled court with gateways.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Brihadisvara_Temple,_Thanjavur",
+    "https://whc.unesco.org/en/list/250/"
+  ],
+  "estimates": [
+    "The tower height of 63 m and the court of about 241 by 122 m follow published figures.",
+    "Figures on the tiers are reduced to simple blocks. Smaller shrines are approximate.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24001,
+      "bytes": 1327424,
+      "sha256": "b186cd24c715087e0b701204a86dd69bbba2f88af148ca99fb37a25dc7eb6ba4",
+      "min": [
+        -61.25,
+        0.0,
+        -123.4000015258789
+      ],
+      "max": [
+        61.25,
+        63.0,
+        123.4000015258789
+      ]
+    },
+    "far": {
+      "triangles": 5500,
+      "bytes": 310088,
+      "sha256": "ded132ca236f89c48fefa62e656f6b0326f59ceb226f3a0223bb7df5c5a85fd8",
+      "min": [
+        -61.25,
+        0.0,
+        -123.4000015258789
+      ],
+      "max": [
+        61.25,
+        63.0,
+        123.4000015258789
+      ]
+    }
+  }
+}
