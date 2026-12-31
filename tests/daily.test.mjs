@@ -74,3 +74,7 @@ test("a partial file listing never claims to count the whole batch", () => {
   expect(text).toContain("See all changed files in PR");
   expect(text).not.toContain("5 models");
 });
+
+test.each(["STALE", "STARTUP_FAILURE"])("terminal check %s needs attention", (conclusion) => {
+  expect(nextStep({ statusCheckRollup: [{ conclusion }] })).toBe("Check failed");
+});

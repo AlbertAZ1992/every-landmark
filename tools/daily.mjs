@@ -67,7 +67,15 @@ export function nextStep(pr) {
   if (pr.mergeable === "CONFLICTING") return "Resolve conflicts";
   if (pr.reviewDecision === "CHANGES_REQUESTED") return "Changes requested";
   const states = pr.statusCheckRollup.map(checkState);
-  const failed = ["FAILURE", "ERROR", "CANCELLED", "TIMED_OUT", "ACTION_REQUIRED"];
+  const failed = [
+    "FAILURE",
+    "ERROR",
+    "CANCELLED",
+    "TIMED_OUT",
+    "ACTION_REQUIRED",
+    "STALE",
+    "STARTUP_FAILURE",
+  ];
   if (states.some((s) => failed.includes(s))) return "Check failed";
   if (!states.includes("SUCCESS")) return "Await checks";
   if (states.some((s) => !["SUCCESS", "SKIPPED", "NEUTRAL"].includes(s))) return "Await checks";

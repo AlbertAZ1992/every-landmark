@@ -1,3 +1,4 @@
+import { researchBatch } from "#rights";
 import { expect, test } from "vitest";
 import { checkAdditions, modelScope, ownerBatch } from "#review";
 
@@ -35,4 +36,16 @@ test("a batch can only add first revisions and must match every changed path", (
   expect(() => checkAdditions([arch], [tower], ["tower"])).toThrow();
   expect(() => checkAdditions([arch], [{ ...arch, digest: "new" }, tower], ["tower"])).toThrow();
   expect(() => checkAdditions([arch], [arch, { ...tower, revision: 2 }], ["tower"])).toThrow();
+});
+
+test("an offline lookup falls back to manual review once per batch", async () => {
+  const calls = [];
+  const rows = [{ qid: "Q1" }, { qid: "Q1" }, { qid: "Q2" }, {}];
+  const leads = await researchBatch(rows, async (ids) => {
+    calls.push(ids);
+    throw new Error("offline");
+  });
+  expect(calls).toEqual([["Q1", "Q2"]]);
+  for (const lines of leads.slice(0, 3)) expect(lines[0]).toContain("Lookup unavailable");
+  expect(leads.at(-1)[0]).toContain("No verified");
 });

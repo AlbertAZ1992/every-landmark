@@ -195,6 +195,12 @@ export async function researchSubject(review, query) {
   }
 }
 
+export async function researchBatch(rows, query) {
+  const qids = [...new Set(rows.map((row) => row.qid).filter(Boolean))];
+  const result = qids.length ? Promise.resolve().then(() => query(qids)) : null;
+  return Promise.all(rows.map((row) => researchSubject(row, () => result)));
+}
+
 export function screening(rows, root) {
   const records = ledger(root);
   return rows.map((row) => assess(row, records));

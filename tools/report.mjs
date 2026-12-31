@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { poster } from "#poster";
-import { researchSubject } from "#rights";
+import { researchBatch } from "#rights";
 import { lookup } from "#lookup";
 import { review } from "#review";
 
@@ -78,7 +78,7 @@ function documentFor(id, panels, result, example, batch) {
       ? "Both revisions use the same camera and scale."
       : "Compare both sides of each model at the same scale.";
   const card = `<article id="${id}">
-    ${batch ? '<a href="#list">↑ All models</a>' : link}<h1>EveryLandmark · ${id}</h1>
+    ${batch ? '<a href="#_list">↑ All models</a>' : link}<h1>EveryLandmark · ${id}</h1>
     <p>Verify the silhouette, ground contact, scale, evidence, permission and attribution.
     ${help}</p>
     <p>File and geometry checks passed. Publication is a separate decision.</p>
@@ -87,7 +87,7 @@ function documentFor(id, panels, result, example, batch) {
     <p>${escape(r.lookup ?? "Offline review. No live lookup performed.")}</p>
     <ul>${list(warnings)}</ul>
     ${rightsPanel(r)}
-    <main>${panels.join("")}</main></article>`;
+    <div class="panels">${panels.join("")}</div></article>`;
   return {
     card,
     header: `<!doctype html><html lang="en"><meta charset="utf-8">
@@ -100,10 +100,10 @@ function documentFor(id, panels, result, example, batch) {
       a{color:inherit;text-underline-offset:4px}h2{font-family:Georgia,serif}
       details{padding:12px 0;border-block:1px solid #ddd}
       h1{font:700 2rem Georgia,serif}h3{font-size:14px}code{font-size:11px}
-      main{display:grid;grid-template-columns:repeat(${panels.length},minmax(0,1fr));gap:4%}
+      .panels{display:grid;grid-template-columns:repeat(${panels.length},minmax(0,1fr));gap:4%}
       section{overflow-wrap:anywhere;max-width:700px}pre{white-space:pre-wrap}
       img{width:49%}.views{background:#f7f7f5;border-radius:14px}summary{cursor:pointer}
-      @media(max-width:720px){main{display:block}}
+      @media(max-width:720px){.panels{display:block}}
     </style>
     `,
   };
@@ -115,13 +115,15 @@ const result = review(process.cwd(), candidate);
 const example = arg === "--example";
 const ids = candidate ? result.ids : [example ? path : arg];
 const batch = ids.length > 1;
+if (candidate && process.env.EVERYLANDMARK_CONTACT) {
+  const proposed = result.rights.filter((row) => ids.includes(row.id));
+  const leads = await researchBatch(proposed, lookup);
+  for (const [index, row] of proposed.entries()) row.lookup = leads[index].join(" ");
+}
+
 async function renderModel(id) {
   assert(/^[a-z0-9]+(-[a-z0-9]+)*$/.test(id ?? ""), "Use inspect-model <id> or --candidate <path>");
   const current = openModel(candidate ?? ".", id);
-  if (candidate && process.env.EVERYLANDMARK_CONTACT) {
-    const proposed = result.rights.find((row) => row.id === id);
-    proposed.lookup = (await researchSubject(proposed, lookup)).join(" ");
-  }
   const prior = candidate && existsSync(join("models", id)) ? openModel(".", id) : null;
   const [yaw = 0.5, pitch = 0.27] = current.entry.view ?? [];
   const frame = {
@@ -145,11 +147,11 @@ for (const id of ids) {
 }
 const links = ids.map((id) => `<li><a href="#${id}">${id}</a></li>`).join("");
 const menu = batch
-  ? `<nav id="list"><h1>${ids.length} proposed models</h1><ol>${links}</ol></nav>`
+  ? `<nav id="_list"><h1>${ids.length} proposed models</h1><ol>${links}</ol></nav>`
   : "";
 mkdirSync(".work", { recursive: true });
 const target = example ? "site/public/review.html" : ".work/review.html";
-writeFileSync(target, header + menu + cards.join("<hr>") + "</html>");
+writeFileSync(target, header + "<main>" + menu + cards.join("<hr>") + "</main></html>");
 console.log(
   "Review",
   ids.join(", "),
