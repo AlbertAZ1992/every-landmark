@@ -80,9 +80,7 @@ async function socialCard(items) {
     { id: "himeji-keep", maxW: 170, maxH: 198, cx: 866 },
     { id: "st-pauls", maxW: 186, maxH: 170, cx: 1054 },
   ];
-  const hasHeroSet =
-    existsSync("site/app/tower.webp") &&
-    lineup.every((item) => existsSync("docs/collection/" + item.id + ".webp"));
+  const hasHeroSet = lineup.every((item) => existsSync("docs/collection/" + item.id + ".webp"));
   if (!hasHeroSet) {
     const label = Buffer.from(`<svg width="1200" height="190" xmlns="http://www.w3.org/2000/svg">
       <g text-anchor="middle" fill="#20201e">
@@ -131,9 +129,9 @@ async function socialCard(items) {
     <rect width="1200" height="630" fill="url(#dots)" mask="url(#dotMask)"/>
     <rect width="1200" height="630" fill="url(#floorGlow)"/>
     <rect x="20" y="20" width="1160" height="590" rx="22" fill="none" stroke="#e4e2dc" stroke-width="1.5"/>
-    <text x="322" y="124" text-anchor="start"
+    <text x="600" y="124" text-anchor="middle"
       font-family="Georgia, 'Liberation Serif', 'DejaVu Serif', serif"
-      font-weight="700" font-size="80" letter-spacing="-2.5" fill="#191918">EveryLandmark</text>
+      font-weight="700" font-size="84" letter-spacing="-3" fill="#191918">EveryLandmark</text>
     <text x="600" y="176" text-anchor="middle"
       font-family="-apple-system, BlinkMacSystemFont, 'Liberation Sans', 'DejaVu Sans', sans-serif"
       font-weight="500" font-size="30" letter-spacing="-0.4" fill="#52524f">Name a city. Build its landmarks in 3D.</text>
@@ -151,7 +149,7 @@ async function socialCard(items) {
     <line x1="64" y1="566" x2="1136" y2="566" stroke="#dedbd3" stroke-width="1.5"/>
     <text x="64" y="594" text-anchor="start"
       font-family="Menlo, Consolas, 'Liberation Mono', monospace"
-      font-size="15" fill="#7c7b76">Claude Code · Codex · Cursor · Three.js</text>
+      font-size="15" fill="#7c7b76">Claude Code · Codex · Cursor · glTF 2.0</text>
     <text x="1136" y="594" text-anchor="end"
       font-family="Menlo, Consolas, 'Liberation Mono', monospace"
       font-size="15" fill="#7c7b76">everylandmark.7mlstudio.com</text>
@@ -167,8 +165,7 @@ async function socialCard(items) {
     return { buf, width, height };
   };
 
-  const brand = await fitPoster("site/app/tower.webp", 64, 84);
-  const composites = [{ input: brand.buf, left: 240, top: 48 }];
+  const composites = [];
   const baseline = 550;
   for (const item of lineup) {
     const poster = await fitPoster("docs/collection/" + item.id + ".webp", item.maxW, item.maxH);
