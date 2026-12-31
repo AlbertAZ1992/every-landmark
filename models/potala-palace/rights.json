@@ -1,0 +1,10 @@
+{
+  "origin": "An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library.",
+  "reuse": "No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+  "subject": "The White Palace begun in 1645 and the Red Palace of 1690 to 1694. Religious objects and banners are omitted. The design is out of copyright by age.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Potala_Palace",
+    "https://whc.unesco.org/en/list/707/"
+  ],
+  "requested": "download"
+}
