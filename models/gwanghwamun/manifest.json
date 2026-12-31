@@ -1,0 +1,54 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Gwanghwamun",
+  "height": 19.0,
+  "signature": "A granite gate base with three arches under a two-tiered wooden pavilion, with low palace walls on both sides.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gwanghwamun"
+  ],
+  "estimates": [
+    "No published dimensions were used. The height of 19 m is estimated.",
+    "Bracket sets and painted ornament are reduced to flat colors. The palace walls are cut off shortly after the gate.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 23999,
+      "bytes": 1312532,
+      "sha256": "b05bdff1eb83d095473d0e505336850a7dd6811d3d158b55b3f06cca50a54390",
+      "min": [
+        -34.0,
+        0.0,
+        -7.0
+      ],
+      "max": [
+        34.0,
+        19.0,
+        7.0
+      ]
+    },
+    "far": {
+      "triangles": 5500,
+      "bytes": 278144,
+      "sha256": "fc154798da6071caa7dbbe189df4d196a37c43f5a3f76dd5ebcf6d923953e06a",
+      "min": [
+        -34.0,
+        0.0,
+        -7.0
+      ],
+      "max": [
+        34.0,
+        19.0,
+        7.0
+      ]
+    }
+  }
+}
