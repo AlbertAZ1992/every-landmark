@@ -6,9 +6,9 @@
 
 **Name a city. Find its landmarks. Build them in 3D.**
 
-[Website](https://albertaz1992.github.io/every-landmark/) · [Gallery](https://albertaz1992.github.io/every-landmark/#library) · [3D demo](https://albertaz1992.github.io/every-landmark/#view/sample/tower-bridge) · [Install](#install-the-skill) · [Community](https://albertaz1992.github.io/every-landmark/community/) · [Rights](https://albertaz1992.github.io/every-landmark/rights/)
+[Website](https://everylandmark.7mlstudio.com/) · [Gallery](https://everylandmark.7mlstudio.com/#library) · [3D demo](https://everylandmark.7mlstudio.com/#view/sample/tower-bridge) · [Install](#install-the-skill) · [Community](https://everylandmark.7mlstudio.com/community/) · [Rights](https://everylandmark.7mlstudio.com/rights/)
 
-[![Explore twelve rotating landmark models from Paris to Beijing](docs/landmarks.webp)](https://albertaz1992.github.io/every-landmark/#library)
+[![Explore twelve rotating landmark models from Paris to Beijing](docs/landmarks.webp)](https://everylandmark.7mlstudio.com/#library)
 
 **[22 models](docs/gallery.md)**　·　**16 cities**　·　**44 GLBs**　·　**[MIT Skill](skills/everylandmark/LICENSE)**
 
@@ -20,7 +20,7 @@ Give your AI agent a city and it will shortlist landmarks, check what already ex
 and build editable models for the ones you choose. Each model comes with a detailed
 GLB, a lighter one for distant views and a record of its sources and license.
 
-**See it in 3D**　[Rotate Tower Bridge](https://albertaz1992.github.io/every-landmark/#view/sample/tower-bridge)
+**See it in 3D**　[Rotate Tower Bridge](https://everylandmark.7mlstudio.com/#view/sample/tower-bridge)
 and switch between **Near** and **Far**. The lighter mesh keeps both towers and the
 high walkways with 2,492 triangles, down from 9,740.
 
@@ -79,13 +79,13 @@ run `pnpm inspect-model tower-bridge`. Open `.work/review.html` to see both
 models from two sides, their hashes, the creator’s declaration and the questions
 that still need a person. A reviewed study can remain on hold.
 
-[Review the evidence](https://albertaz1992.github.io/every-landmark/rights/) ·
+[Review the evidence](https://everylandmark.7mlstudio.com/rights/) ·
 [Rights guide](skills/everylandmark/references/rights.md) ·
 [How decisions work](MAINTAINERS.md#record-a-rights-decision)
 
 ## Use a model
 
-Open a ZIP from the [gallery](https://albertaz1992.github.io/every-landmark/#library). Compare the
+Open a ZIP from the [gallery](https://everylandmark.7mlstudio.com/#library). Compare the
 close mesh with the lighter version for distant views. Keep `LICENSE` and
 `REUSE.txt` with each model. The latter records the source, review basis,
 credit and next review date. Check current availability before reuse.
@@ -163,7 +163,7 @@ node examples/recolor.mjs eiffel-tower iron '#3856AD' indigo
    Automated checks catch broken files and duplicates. A maintainer checks both views,
    sources and permissions. Only approved uses appear in an export.
 
-[Contribution guide](CONTRIBUTING.md) · [Choose a PR template](CONTRIBUTING.md#choose-a-pull-request-template) · [Review checklist](MAINTAINERS.md#review-a-contribution) · [Community](https://albertaz1992.github.io/every-landmark/community/)
+[Contribution guide](CONTRIBUTING.md) · [Choose a PR template](CONTRIBUTING.md#choose-a-pull-request-template) · [Review checklist](MAINTAINERS.md#review-a-contribution) · [Community](https://everylandmark.7mlstudio.com/community/)
 
 If you can’t share the files, [send a public reference](.github/ISSUE_TEMPLATE/correction.md)
 instead. Read our [community guidelines](CODE_OF_CONDUCT.md) to report a sensitive concern privately.

@@ -24,8 +24,10 @@ export default function Rights() {
           <a href="../#library">Library</a> / Rights review
           <h1>What can I share?</h1>
           <p>
-            A model has more than one set of rights. A file license covers the creator’s own work.
-            The building design, reference photos and brand may have their own terms.
+            A model has more than one set of rights. A file license covers the creator’s own work,
+            while the building design, reference photos and brand may carry separate terms. We
+            publish landmarks only after sources and reuse rights are documented, and add new
+            batches as models clear review.
           </p>
         </div>
         <div className="rules">

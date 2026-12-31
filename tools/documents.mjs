@@ -62,7 +62,7 @@ function readmeBody(source) {
     .replace("(docs/landmarks.webp)", "(docs/library.webp)");
 }
 
-const website = "https://albertaz1992.github.io/every-landmark/";
+const website = "https://everylandmark.7mlstudio.com/";
 const siteLinks = new Set(["", "#library", "#view/sample/tower-bridge", "community/", "rights/"]);
 
 const github = "https://github.com/AlbertAZ1992/every-landmark/";

@@ -86,7 +86,9 @@ test("project installs use the bundled Skill name and the right agent flag", () 
   for (const path of ["README.md", "skills/everylandmark/README.md"])
     expect(read(path)).toContain(base + " --skill " + name);
   for (const agent of ["codex", "claude-code", "cursor"])
-    expect(read("docs/install.md")).toContain(base + " -s " + name + " -a " + agent + " --project\n");
+    expect(read("docs/install.md")).toContain(
+      base + " -s " + name + " -a " + agent + " --project\n",
+    );
   expect(read("site/out/docs/install/index.html")).toContain(base);
 });
 
@@ -103,7 +105,7 @@ test("the launch guide links to versioned downloads without a prelaunch notice",
 
 test("the GitHub header opens the gallery and interactive demo directly", () => {
   const source = read("README.md");
-  const site = "https://albertaz1992.github.io/every-landmark/";
+  const site = "https://everylandmark.7mlstudio.com/";
   const { html } = renderDoc("README.md", source);
   for (const [label, route] of [
     ["Website", ""],

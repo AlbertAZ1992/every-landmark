@@ -851,3 +851,72 @@
   text-underline-offset: 4px;
   color: var(--ink);
 }
+
+.curation {
+  margin-top: clamp(46px, 5vw, 76px);
+  padding-top: clamp(32px, 3.6vw, 48px);
+  border-top: 1px solid var(--line);
+}
+.curationHead {
+  max-width: 66ch;
+}
+.curationHead h2 {
+  font-size: clamp(24px, 2.5vw, 34px);
+  line-height: 1.18;
+  letter-spacing: -0.042em;
+}
+.curationHead p {
+  margin-top: 10px;
+  color: var(--secondary);
+  font-size: 15px;
+  line-height: 1.62;
+  text-wrap: pretty;
+}
+.curationGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(14px, 1.8vw, 22px);
+  margin-top: clamp(22px, 2.2vw, 30px);
+}
+.curationGrid article {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(18px, 2vw, 24px);
+  border-radius: 18px;
+  background: var(--porcelain);
+  border: 1px solid var(--line);
+  box-shadow: var(--lift);
+}
+.curationGrid h3 {
+  margin: 12px 0 0;
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 680;
+  letter-spacing: -0.025em;
+  line-height: 1.3;
+}
+.curationGrid p {
+  margin-top: 8px;
+  color: var(--secondary);
+  font-size: 14px;
+  line-height: 1.6;
+}
+.curationGrid code {
+  background: var(--wash);
+  padding: 0.1em 0.34em;
+  border-radius: 5px;
+  font-size: 0.86em;
+  color: var(--ink);
+}
+.curationGrid .kubai-icon-shield {
+  color: var(--icon-sage);
+}
+.curationGrid .textLink {
+  margin-top: auto;
+  padding-top: 14px;
+}
+@media (max-width: 860px) {
+  .curationGrid {
+    grid-template-columns: 1fr;
+  }
+}

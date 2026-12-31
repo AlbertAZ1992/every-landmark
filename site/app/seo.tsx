@@ -60,4 +60,5 @@ export const project = {
   programmingLanguage: "JavaScript",
   license: siteUrl + "license.txt",
   author: { "@type": "Person", name: "Albert Zhang", url: "https://albertaz.com" },
+  publisher: { "@type": "Organization", name: "7ML Studio", url: "https://7mlstudio.com/" },
 };

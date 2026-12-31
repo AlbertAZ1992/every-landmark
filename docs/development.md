@@ -33,8 +33,8 @@ They stage files locally and require no publishing credentials.
 ```sh
 (
   set -eu
-  export RELEASE_TAG=v0.1.0 SITE_BASE_PATH=/every-landmark SITE_ISSUES=1
-  export SITE_URL=https://albertaz1992.github.io/every-landmark/
+  export RELEASE_TAG=v0.1.0 SITE_BASE_PATH="" SITE_ISSUES=1
+  export SITE_URL=https://everylandmark.7mlstudio.com/
   pnpm build
   pnpm test
   pnpm stage-release

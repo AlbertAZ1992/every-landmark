@@ -148,7 +148,10 @@ export default function Community() {
       <main className="wrap community">
         <div className="invitation">
           <h1>Help build the library.</h1>
-          <p>Suggest a landmark, contribute a model or help verify a source.</p>
+          <p>
+            New landmarks ship in batches after automated checks and rights review. Suggest a
+            landmark, contribute a model or help verify a source.
+          </p>
           <Activity />
         </div>
         <div className="join">

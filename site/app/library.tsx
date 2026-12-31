@@ -6,6 +6,8 @@ import { useEffect, useState } from "react";
 import { CityPicker } from "@/city-picker";
 import CirclePlus from "kubai-icons-react/duotone/icons/circle-plus";
 import Download from "kubai-icons-react/duotone/icons/download";
+import GitPullRequest from "kubai-icons-react/duotone/icons/git-pull-request";
+import Layers from "kubai-icons-react/duotone/icons/layers";
 import Upload from "kubai-icons-react/duotone/icons/upload";
 import Grid3x3 from "kubai-icons-react/duotone/icons/grid-3x3";
 import LayoutGrid from "kubai-icons-react/duotone/icons/layout-grid";
@@ -218,7 +220,8 @@ function Intro({ items }: { items: Landmark[] }) {
       <div>
         <h2>Model library</h2>
         <p>
-          {items.length.toLocaleString("en-US")} models · {cities(items, "").length} cities
+          {items.length.toLocaleString("en-US")} reviewed models · {cities(items, "").length} cities
+          {" · "}Added in batches as rights clear
         </p>
       </div>
       <nav className="libraryActions" aria-label="Model library actions">
@@ -249,6 +252,56 @@ function Intro({ items }: { items: Landmark[] }) {
         )}
       </nav>
     </div>
+  );
+}
+
+function Curation({ count }: { count: number }) {
+  return (
+    <section className="curation" aria-labelledby="curation-title">
+      <div className="curationHead">
+        <h2 id="curation-title">Reviewed before release. Growing in batches.</h2>
+        <p>
+          Real buildings carry real rights. Instead of dumping unverified meshes, EveryLandmark
+          checks sources, geometry and reuse terms before any landmark clears for public download.
+        </p>
+      </div>
+      <div className="curationGrid">
+        <article>
+          <Shield size={22} trigger="parent" />
+          <h3>Every model clears review</h3>
+          <p>
+            Each of the {count.toLocaleString("en-US")} downloadable landmarks ships with near and
+            far GLBs, editable recipe JSON, source citations, a per-model license and{" "}
+            <code>REUSE.txt</code>.
+          </p>
+          <a className="textLink" href="./rights/">
+            Inspect rights reviews →
+          </a>
+        </article>
+        <article>
+          <Layers size={22} trigger="parent" />
+          <h3>Curated, ongoing releases</h3>
+          <p>
+            New cities and landmarks ship in batches as evidence is verified. Entries with open
+            questions stay on hold rather than shipping silently.
+          </p>
+          <a className="textLink" href="./docs/request/">
+            Request a landmark →
+          </a>
+        </article>
+        <article>
+          <GitPullRequest size={22} trigger="parent" />
+          <h3>Open GitHub review workflow</h3>
+          <p>
+            Submit a model or send a source correction by pull request. Automated checks verify
+            geometry and packages before a maintainer records a rights decision.
+          </p>
+          <a className="textLink" href="./community/">
+            See how review works →
+          </a>
+        </article>
+      </div>
+    </section>
   );
 }
 
@@ -311,6 +364,7 @@ export default function Library({
                 <a href="./docs/request/">Request a landmark →</a>
               </div>
             )}
+            <Curation count={byAccess(items, "download").length} />
           </>
         )}
       </main>

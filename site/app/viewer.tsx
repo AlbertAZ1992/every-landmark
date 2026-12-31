@@ -106,6 +106,8 @@ function Details({ item, lod, set }: { item: Landmark; lod: Detail; set: (v: Det
         <a href={"#format/" + item.id}>Model schema →</a>
       </small>
       <small>
+        <a href={"./rights/#" + item.id}>Rights review →</a>
+        {" · "}
         <a href={"./docs/correction/?model=" + item.id}>Suggest a correction →</a>
       </small>
     </aside>

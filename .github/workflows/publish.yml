@@ -37,8 +37,8 @@ jobs:
       contents: write
     env:
       RELEASE_TAG: ${{ inputs.version }}
-      SITE_URL: https://albertaz1992.github.io/every-landmark/
-      SITE_BASE_PATH: /every-landmark
+      SITE_URL: https://everylandmark.7mlstudio.com/
+      SITE_BASE_PATH: ''
       SITE_ISSUES: '1'
       NEXT_TELEMETRY_DISABLED: '1'
     steps:

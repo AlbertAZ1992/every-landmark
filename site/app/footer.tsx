@@ -28,7 +28,8 @@ function Creator({ root }: { root: string }) {
         EveryLandmark
       </a>
       <p>
-        Designed and built by <a href={portfolio}>Albert Zhang</a>.
+        Designed and built by <a href={portfolio}>Albert Zhang</a> at{" "}
+        <a href="https://7mlstudio.com/">7ML Studio</a>.
       </p>
       <nav className="contactLinks" aria-label="Find Albert Zhang">
         {contacts.map(({ label, href, Icon }) => (
@@ -60,6 +61,7 @@ export function SiteFooter({ root, online }: Props) {
       <nav aria-label="Library">
         <strong>Library</strong>
         <a href={root + "#library"}>Browse landmarks</a>
+        <a href={root + "rights/"}>Rights review</a>
         <a href={root + "#format"}>Model schema</a>
         <a href={root + "catalog.json"}>Model catalog (JSON)</a>
         <a href={root + "docs/guide/"}>Use the skill</a>

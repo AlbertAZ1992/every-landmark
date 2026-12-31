@@ -233,6 +233,7 @@
 .prose table {
   display: block;
   overflow-x: auto;
+  overflow-wrap: normal;
   margin: 22px 0;
   border-collapse: collapse;
   font-size: 14px;
@@ -241,6 +242,7 @@
 .prose :is(th, td) {
   padding: 10px 15px;
   border-bottom: 1px solid var(--line);
+  overflow-wrap: break-word;
 }
 .prose th {
   font-weight: 680;

@@ -77,7 +77,7 @@ export function Hero({ items }: { items: Landmark[] }) {
         <Shield trigger="parent" size={18} />
         <span>
           {downloadable} {downloadable === 1 ? "model" : "models"} available for download
-          {" · "}View rights and credits
+          {" · "}Every landmark is rights-reviewed before release{" · "}View reviews →
         </span>
       </a>
     </section>

@@ -8,7 +8,7 @@
 Know a landmark in your city? A name and a good reference are enough to start.
 You can help without writing code or making a 3D model.
 
-**First contribution?** Pick one open question in the [model review list](https://albertaz1992.github.io/every-landmark/rights/).
+**First contribution?** Pick one open question in the [model review list](https://everylandmark.7mlstudio.com/rights/).
 A reliable source or a corrected name is enough. Include the model ID, the revision
 and one sentence explaining what the link establishes. You never need to send a private file.
 

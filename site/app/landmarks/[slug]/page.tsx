@@ -73,7 +73,7 @@ function Meshes({ item }: { item: Landmark }) {
             </dt>
             <dd>
               {item[tier].triangles.toLocaleString("en-US")} triangles ·{" "}
-              {Math.ceil(item[tier].bytes / 1024)} KiB
+              {(item[tier].bytes / 1000).toLocaleString("en-US", { maximumFractionDigits: 1 })} kB
             </dd>
           </div>
         );
@@ -144,7 +144,8 @@ export default async function Page(ctx: Context) {
                   ? "Image only"
                   : "Download approved"}
             </strong>{" "}
-            · {item.rights.access === "hold" ? item.rights.note : item.rights.reason}
+            · {item.rights.access === "hold" ? item.rights.note : item.rights.reason}{" "}
+            <a href={"../../rights/#" + item.id}>Rights review →</a>
           </p>
           <p>
             {byline(item)} · <a href={base + "license.txt"}>{item.license} license</a>
