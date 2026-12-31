@@ -29,15 +29,25 @@ async function details({ params }: Context) {
 
 export async function generateMetadata(ctx: Context) {
   const { item, files, path } = await details(ctx);
+  const nearTris = item.near.triangles.toLocaleString("en-US");
+  const farTris = item.far.triangles.toLocaleString("en-US");
+  const downloadable = item.rights.access === "download";
   return describe({
-    title: item.name + " 3D model · " + item.city + " · EveryLandmark",
-    description:
-      `Explore the 3D model of ${item.name} in ${place(item)}. ` +
-      (item.rights.access === "download" ? "Download detailed and lightweight GLBs. " : "") +
-      "Check the sources, license and reuse rights.",
+    title:
+      item.name +
+      (downloadable ? " 3D Model (Free Low-Poly GLB)" : " 3D Architectural Study") +
+      " · " +
+      item.city +
+      " · EveryLandmark",
+    description: downloadable
+      ? `Download the free low-poly 3D model of ${item.name} in ${place(item)} as near (${nearTris} tris) ` +
+        `and far (${farTris} tris) GLB files for Three.js, MapLibre and WebGL. ` +
+        `${item.license} license with documented sources and rights review.`
+      : `Explore the low-poly 3D architectural study of ${item.name} in ${place(item)} ` +
+        `(${nearTris} / ${farTris} triangles). Check sources, ${item.license} license and reuse rights.`,
     path,
     image: files + "poster.webp",
-    alt: item.name + " in 3D",
+    alt: item.name + " low-poly 3D model in " + item.city,
   });
 }
 

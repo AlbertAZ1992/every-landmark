@@ -92,6 +92,10 @@ function destination(path, href, image) {
   if (!image && mesh && targets.has("models/" + mesh[1] + "/")) {
     return "../../landmarks/" + mesh[1] + "/";
   }
+  const folder = /^models\/([a-z0-9-]+)\/$/.exec(file);
+  if (!image && folder && !targets.has(file)) {
+    return "../../landmarks/" + folder[1] + "/";
+  }
   const target = (image ? assets : targets).get(file);
   assert(target, "Unknown reference in " + path + ": " + href);
   assert(!fragment || /^[a-z0-9-]+$/.test(fragment), "Invalid heading link");

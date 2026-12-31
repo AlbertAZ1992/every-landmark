@@ -16,7 +16,7 @@ export function describe({
   description,
   path,
   image = "share.png",
-  alt = "Twelve low-poly landmarks from the EveryLandmark library",
+  alt = "EveryLandmark free low-poly 3D landmark library and open-source AI skill",
   index = true,
 }: PageDetails): Metadata {
   const base = { title, description, robots: { index: Boolean(siteUrl) && index, follow: true } };
@@ -53,7 +53,8 @@ export function StructuredData({ data }: { data: Record<string, unknown> }) {
 export const project = {
   "@type": "SoftwareSourceCode",
   name: "EveryLandmark",
-  description: "An AI skill for finding city landmarks and building editable low-poly 3D models.",
+  description:
+    "Open-source MIT AI skill for Claude Code, Codex and Cursor plus a rights-reviewed library of free low-poly 3D city landmark GLBs.",
   image: siteUrl + "share.png",
   codeRepository: repository,
   url: siteUrl,

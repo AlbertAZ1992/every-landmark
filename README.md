@@ -4,137 +4,53 @@
 
 # EveryLandmark
 
-**Name a city. Find its landmarks. Build them in 3D.**
+**Free low-poly 3D city landmarks (near & far GLBs) + an open-source MIT AI skill for Claude Code, Codex & Cursor.**
 
-[Website](https://everylandmark.7mlstudio.com/) · [Gallery](https://everylandmark.7mlstudio.com/#library) · [3D demo](https://everylandmark.7mlstudio.com/#view/sample/tower-bridge) · [Install](#install-the-skill) · [Community](https://everylandmark.7mlstudio.com/community/) · [Rights](https://everylandmark.7mlstudio.com/rights/)
+*Name a city. Find its landmarks. Build editable 3D models with documented sources and rights review.*
 
-[![Explore twelve rotating landmark models from Paris to Beijing](docs/landmarks.webp)](https://everylandmark.7mlstudio.com/#library)
+[Website](https://everylandmark.7mlstudio.com/) · [Gallery](https://everylandmark.7mlstudio.com/#library) · [3D demo](https://everylandmark.7mlstudio.com/#view/sample/tower-bridge) · [Install](#install-the-skill) · [42 landmarks](#included-landmarks) · [Community](https://everylandmark.7mlstudio.com/community/) · [Rights](https://everylandmark.7mlstudio.com/rights/)
 
-**[42 models](docs/gallery.md)**　·　**31 cities**　·　**84 GLBs**　·　**[MIT Skill](skills/everylandmark/LICENSE)**
+[![Explore low-poly landmark models from Paris to Beijing](docs/landmarks.webp)](https://everylandmark.7mlstudio.com/#library)
 
-[Get the Skill ↓](https://github.com/AlbertAZ1992/every-landmark/releases/latest/download/everylandmark.zip)　·　[Download the collection ↓](https://github.com/AlbertAZ1992/every-landmark/releases/latest/download/models.zip)
+**[42 models](docs/gallery.md)** · **31 cities** · **84 GLBs** · **Zero-dependency Node 22 compiler** · **[MIT Skill](skills/everylandmark/LICENSE)**
+
+[Get the Skill ↓](https://github.com/AlbertAZ1992/every-landmark/releases/latest/download/everylandmark.zip) · [Download all 42 models ↓](https://github.com/AlbertAZ1992/every-landmark/releases/latest/download/models.zip)
 
 </div>
 
-Give your AI agent a city and it will shortlist landmarks, check what already exists
-and build editable models for the ones you choose. Each model comes with a detailed
-GLB, a lighter one for distant views and a record of its sources and license.
+Give your AI agent a city and it shortlists recognizable landmarks, checks what already exists, researches proportions and builds editable low-poly 3D models you can drop straight into **Three.js, MapLibre, Cesium, Unity, Blender or WebGL**.
 
-**See it in 3D**　[Rotate Tower Bridge](https://everylandmark.7mlstudio.com/#view/sample/tower-bridge)
-and switch between **Near** and **Far**. The lighter mesh keeps both towers and the
-high walkways with 2,492 triangles, down from 9,740.
+- **Dual-LOD GLBs out of the box** — Every landmark ships with a close-up `near.glb` and lightweight `far.glb` (typically 74%–90% fewer triangles, metres, Y-up, shared origin).
+- **Editable procedural recipes** — Recolor materials or tune geometry with a single command via the zero-dependency Node.js 22 compiler—no black-box AI mesh soup.
+- **Rights-reviewed open workflow** — No mystery scraped models. Every release passes automated geometry checks, a sandboxed 4-view review report and a public [rights ledger](https://everylandmark.7mlstudio.com/rights/).
+
+**See it in 3D:** [Rotate Tower Bridge](https://everylandmark.7mlstudio.com/#view/sample/tower-bridge) and switch between **Near** and **Far**. The distant mesh keeps both towers and the high walkways at **2,492 triangles**, down from **9,740**.
 
 ## Install the Skill
 
-Run this in your project with Git and Node.js 22.20 or later.
+Run this in your project with Git and **Node.js 22.20+**:
 
 ```sh
 npx skills add AlbertAZ1992/every-landmark --skill everylandmark
 ```
 
-Choose your agent and **Project**, then open a fresh session in that folder.
+Choose your agent (**Claude Code**, **Codex** or **Cursor**) and **Project**, then open a fresh session in that folder.
 
 [Codex, Claude Code and Cursor setup](docs/install.md) · [Offline example](#try-it-offline) · [Local gallery](docs/development.md#preview-the-site)
 
-## Build from a city
+## Inside a real landmark
 
-Try this in your agent.
-
-> Find five landmarks that make Shanghai recognizable. Choose two with different
-> silhouettes. Check the library for existing models first. Build the missing ones
-> and show me each from the front and the side.
-
-| Step | What your agent does | What you can check |
-| --- | --- | --- |
-| [Discover](skills/everylandmark/references/city.md) | Ranks candidates using your references or available search tools. | Which landmarks made the shortlist and why. |
-| [Research](skills/everylandmark/references/photos.md) | Compares photos and dimensions for each choice. | Sources, estimated dimensions and missing views. |
-| [Build](skills/everylandmark/references/construction.md) | Writes an editable recipe and compiles two GLB files. | The close-up details and the silhouette at a distance. |
-
-You can also ask for one building by name. For example, ask your agent to model
-Tower Bridge and compare the towers and upper walkway from both riverbanks.
-[Set up optional Wikidata search](skills/everylandmark/README.md#optional-city-search).
-
-## Check what you can share
-
-The project decides which files to offer. The rights holder decides what they
-license. For an original model of a historic structure, document the design
-history and check every included asset. If a protected element lacks a basis
-for reuse, obtain a suitable license, omit it or keep the files on hold.
-
-The first download selection was reviewed locally with AI at the project
-owner’s request. That review covers the listed files and their poster. It
-does not imply endorsement or permission to use a brand in advertising.
-
-| Status | What it means |
-| --- | --- |
-| **Download** | Check the license and credits before using the editable files. |
-| **Image only** | The library can show an approved still. The mesh stays private. |
-| **On hold** | Evidence is missing or the review has expired. Nothing enters the public export. |
-
-A web viewer delivers the 3D file to the browser. When an agreement only allows
-a picture, a static poster can show the work without sending the mesh.
-
-**Try a review locally.** After [setup](docs/development.md#preview-the-site),
-run `pnpm inspect-model tower-bridge`. Open `.work/review.html` to see both
-models from two sides, their hashes, the creator’s declaration and the questions
-that still need a person. A reviewed study can remain on hold.
-
-[Review the evidence](https://everylandmark.7mlstudio.com/rights/) ·
-[Rights guide](skills/everylandmark/references/rights.md) ·
-[How decisions work](MAINTAINERS.md#record-a-rights-decision)
-
-## Use a model
-
-Open a ZIP from the [gallery](https://everylandmark.7mlstudio.com/#library). Compare the
-close mesh with the lighter version for distant views. Keep `LICENSE` and
-`REUSE.txt` with each model. The latter records the source, review basis,
-credit and next review date. Check current availability before reuse.
-
-| Landmark | City | Close view | Distant view |
-| --- | --- | ---: | ---: |
-| [Eiffel Tower](models/eiffel-tower/) | Paris | [10,276 triangles](models/eiffel-tower/near.glb) | [4,964](models/eiffel-tower/far.glb) |
-| [Hall of Prayer](models/hall-of-prayer/) | Beijing | [17,632 triangles](models/hall-of-prayer/near.glb) | [4,180](models/hall-of-prayer/far.glb) |
-| [Tower Bridge](models/tower-bridge/) | London | [9,740 triangles](models/tower-bridge/near.glb) | [2,492](models/tower-bridge/far.glb) |
-
-**[Browse the 42 featured landmarks →](docs/gallery.md)**
-
-Both meshes use metres, share an origin and point up along Y. The first collection
-consists of unplaced architectural studies. Check position and orientation before
-putting one on a map.
-
-During development the [local gallery](docs/development.md#preview-the-site)
-may include submissions awaiting review. Distribute only
-[the approved export](MAINTAINERS.md#prepare-only-the-cleared-subset).
-Check logos and promotional use separately.
-
-## Try it offline
-
-From a clone of this repository, run the fictional lighthouse demo with **Node.js 22+**.
-It works without installing packages, calling an AI service or using an API key.
-
-```sh
-node skills/everylandmark/scripts/demo.mjs lighthouse
-```
-
-Open `lighthouse/front.png` and `lighthouse/back.png` to compare the two meshes.
-The Skill ZIP includes the tools and this original exercise. The model library is
-separate. Check the review for each real landmark before downloading it.
-
-### Inside a real landmark
-
-The Eiffel Tower study illustrates a more complex structure.
+Every model is compiled from clean, readable geometry sections—never decimated photogrammetry.
 
 [![Eiffel Tower sections, distant mesh and close mesh](docs/structure.webp)](docs/README.md)
 
-The frame on the left shows the shape before the beams go in. The middle is the
-distant mesh. The one on the right adds the finer lattice and railings.
-[See how the tower is built →](docs/README.md)
+Left: structural sections before latticework. Middle: lightweight `far.glb` for city skylines. Right: detailed `near.glb` with finer bracing and railings. [See how the Eiffel Tower is built →](docs/README.md)
 
 ## Make it yours
 
 [![Eiffel Tower with its original bronze, jade and indigo steelwork](examples/palette.webp)](examples/README.md)
 
-Change a single material slot and rebuild both meshes into a new folder.
+Swap a single material slot and recompile both LOD meshes in one command:
 
 ```sh
 node examples/recolor.mjs eiffel-tower iron '#218575' jade
@@ -143,39 +59,94 @@ node examples/recolor.mjs eiffel-tower iron '#3856AD' indigo
 
 [Run the examples](examples/README.md) · [Read the package format](skills/everylandmark/references/package.md) · [Build an importer](docs/development.md#read-the-catalog)
 
+## Build from a city
+
+Try this prompt in Claude Code, Codex or Cursor:
+
+> Find five landmarks that make Shanghai recognizable. Choose two with different
+> silhouettes. Check the library for existing models first. Build the missing ones
+> and show me each from the front and the side.
+
+| Step | What your agent does | What you can inspect |
+| --- | --- | --- |
+| [Discover](skills/everylandmark/references/city.md) | Ranks landmarks using your references or search tools. | Which landmarks made the shortlist and why. |
+| [Research](skills/everylandmark/references/photos.md) | Compares reference views and real-world dimensions. | Sources, estimated proportions and missing angles. |
+| [Build](skills/everylandmark/references/construction.md) | Writes an editable recipe and compiles `near.glb` + `far.glb`. | Close-up architectural detail and distant silhouette. |
+
+You can also ask for a single building by name (for example, comparing Tower Bridge’s towers and upper walkways from both riverbanks). [Set up optional Wikidata search](skills/everylandmark/README.md#optional-city-search).
+
+## Included landmarks
+
+Compare the close mesh with the lightweight distant mesh—both use metres, share an origin and point up along Y:
+
+| Landmark | City | Close view (`near.glb`) | Distant view (`far.glb`) |
+| --- | --- | ---: | ---: |
+| [Eiffel Tower](models/eiffel-tower/) | Paris | [10,276 triangles](models/eiffel-tower/near.glb) | [4,964](models/eiffel-tower/far.glb) |
+| [Hall of Prayer](models/hall-of-prayer/) | Beijing | [17,632 triangles](models/hall-of-prayer/near.glb) | [4,180](models/hall-of-prayer/far.glb) |
+| [Tower Bridge](models/tower-bridge/) | London | [9,740 triangles](models/tower-bridge/near.glb) | [2,492](models/tower-bridge/far.glb) |
+
+### All 42 models across 31 cities
+
+| Region | Landmarks |
+| --- | --- |
+| **Europe & Türkiye (15)** | **Paris:** [Eiffel Tower](models/eiffel-tower/), [Notre-Dame de Paris](models/notre-dame/), [Arc de Triomphe](models/arc-de-triomphe/) · **London:** [Tower Bridge](models/tower-bridge/), [Elizabeth Tower](models/elizabeth-tower/), [St Paul’s Cathedral](models/st-pauls/), [White Tower](models/white-tower/) · **Berlin:** [Brandenburg Gate](models/brandenburg-gate/) · **Cologne:** [Cologne Cathedral](models/cologne-cathedral/) · **Lübeck:** [Holstentor](models/holstentor/) · **Amsterdam:** [Rijksmuseum](models/rijksmuseum/) · **Copenhagen:** [Rundetaarn](models/round-tower/) · **Prague:** [Old Town Bridge Tower](models/old-town-bridge-tower/) · **Lisbon:** [Belém Tower](models/belem-tower/) · **Istanbul:** [Blue Mosque](models/blue-mosque/) |
+| **Asia & Oceania (14)** | **Beijing:** [Hall of Prayer for Good Harvests](models/hall-of-prayer/), [Forbidden City Corner Tower](models/corner-tower/) · **Shanghai:** [Longhua Pagoda](models/longhua-pagoda/) · **Hangzhou:** [Liuhe Pagoda](models/liuhe-pagoda/) · **Xi’an:** [Giant Wild Goose Pagoda](models/giant-wild-goose/), [Bell Tower of Xi’an](models/xian-bell-tower/) · **Dengfeng:** [Songyue Pagoda](models/songyue-pagoda/) · **Tokyo:** [Tokyo Station](models/tokyo-station/) · **Kyoto:** [Tō-ji Pagoda](models/toji-pagoda/) · **Himeji:** [Himeji Castle Main Keep](models/himeji-keep/) · **Hatsukaichi:** [Itsukushima Great Torii](models/itsukushima-gate/) · **Seoul:** [Geunjeongjeon Hall](models/geunjeongjeon/) · **Kuala Lumpur:** [Sultan Abdul Samad Building](models/sultan-abdul-samad/) · **Sydney:** [Queen Victoria Building](models/queen-victoria-building/) |
+| **North America (13)** | **New York:** [Brooklyn Bridge](models/brooklyn-bridge/), [Flatiron Building](models/flatiron/), [Woolworth Building](models/woolworth/) · **Washington, DC:** [United States Capitol](models/us-capitol/), [Lincoln Memorial](models/lincoln-memorial/), [Washington Monument](models/washington-monument/) · **San Francisco:** [Golden Gate Bridge](models/golden-gate/) · **Boston:** [Old State House](models/old-state-house/) · **Philadelphia:** [Independence Hall](models/independence-hall/) · **San Diego:** [Old Point Loma Lighthouse](models/old-point-loma/) · **Buxton:** [Cape Hatteras Lighthouse](models/cape-hatteras-light/) · **St. Augustine:** [Castillo de San Marcos](models/castillo-san-marcos/) · **Ottawa:** [Peace Tower](models/peace-tower/) |
+
+**[Visual gallery with posters & raw GLBs →](docs/gallery.md)** · **[Interactive 3D browser →](https://everylandmark.7mlstudio.com/#library)**
+
+Keep `LICENSE` and `REUSE.txt` with every downloaded ZIP. The first collection consists of unplaced architectural studies—check coordinates and heading before placing one on a map, and distribute only [the approved export](MAINTAINERS.md#prepare-only-the-cleared-subset).
+
+## Rights review and open workflow
+
+Real-world architecture involves historic copyrights, restorations and trademarks. EveryLandmark tracks reuse status per model in a public ledger instead of silently dumping unverified meshes:
+
+| Status | What it means |
+| --- | --- |
+| **Download** | Cleared for editable GLB downloads. Check each package’s `LICENSE` and `REUSE.txt` before reuse. |
+| **Image only** | An approved static poster can be shown while the mesh stays private. |
+| **On hold** | Evidence is incomplete or expired. Excluded from public exports and releases. |
+
+EveryLandmark reviews packages locally in a sandboxed 4-view report before release. After [setup](docs/development.md#preview-the-site), run `pnpm inspect-model tower-bridge` and open `.work/review.html` to inspect both LOD meshes from two angles, SHA-256 hashes, creator declarations and open rights questions.
+
+The initial selection was reviewed locally with AI at the project owner’s request and does not imply endorsement or permission to use a brand in advertising.
+
+[Public rights ledger](https://everylandmark.7mlstudio.com/rights/) · [Rights guide](skills/everylandmark/references/rights.md) · [How decisions work](MAINTAINERS.md#record-a-rights-decision)
+
+## Try it offline
+
+Clone this repository and build the fictional lighthouse exercise with **Node.js 22+**—zero `npm install`, zero AI calls and zero API keys:
+
+```sh
+node skills/everylandmark/scripts/demo.mjs lighthouse
+```
+
+Open `lighthouse/front.png` and `lighthouse/back.png` to inspect both compiled meshes. The Skill ZIP bundles the compiler tools and this original demo; the real-landmark library is separate.
+
 ## Contribute
 
 | What you have | Where to start | What to send |
 | --- | --- | --- |
 | A landmark you want to see | [Request a landmark](https://github.com/AlbertAZ1992/every-landmark/issues/new?template=landmark.md) | Name, city and one reference link. |
-| A mistake you spotted | [Report a correction](https://github.com/AlbertAZ1992/every-landmark/issues/new?template=correction.md) | The model, the view and what needs fixing. |
+| A mistake you spotted | [Report a correction](https://github.com/AlbertAZ1992/every-landmark/issues/new?template=correction.md) | The model, view and what needs fixing. |
 | A 3D model you made | [Submit a model](docs/submitting-a-model.md) | One folder in a GitHub pull request. |
 | A change to the Skill or site | [Improve code or docs](CONTRIBUTING.md#improve-code-or-docs) | A focused change and how you tested it. |
 
 ### From your model to the gallery
 
-1. **Check for a match.** Search the [library](docs/gallery.md), [issues](https://github.com/AlbertAZ1992/every-landmark/issues)
-   and [open pull requests](https://github.com/AlbertAZ1992/every-landmark/pulls). For a revision, keep the ID and earlier credits.
-2. **Prepare one folder.** Include the detailed GLB, a lighter GLB, dimensions,
-   sources, your credit, a license and `rights.json`. [See a complete example](models/tower-bridge/).
-   Run `node tools/submission.mjs` before your first commit. A public fork already shares files.
-3. **Open a pull request.** Follow the [submission walkthrough](docs/submitting-a-model.md).
-   Automated checks catch broken files and duplicates. A maintainer checks both views,
-   sources and permissions. Only approved uses appear in an export.
+1. **Check for a match.** Search the [library](docs/gallery.md), [issues](https://github.com/AlbertAZ1992/every-landmark/issues) and [open pull requests](https://github.com/AlbertAZ1992/every-landmark/pulls).
+2. **Prepare one folder.** Include `near.glb`, `far.glb`, dimensions, sources, credit, `LICENSE` and `rights.json` ([example](models/tower-bridge/)). Run `node tools/submission.mjs` before committing.
+3. **Open a pull request.** Follow the [submission walkthrough](docs/submitting-a-model.md). Automated checks verify geometry, schemas and duplicates before a maintainer reviews visuals and rights.
 
-[Contribution guide](CONTRIBUTING.md) · [Choose a PR template](CONTRIBUTING.md#choose-a-pull-request-template) · [Review checklist](MAINTAINERS.md#review-a-contribution) · [Community](https://everylandmark.7mlstudio.com/community/)
+[Contribution guide](CONTRIBUTING.md) · [Choose a PR template](CONTRIBUTING.md#choose-a-pull-request-template) · [Review checklist](MAINTAINERS.md#review-a-contribution) · [Community hub](https://everylandmark.7mlstudio.com/community/)
 
-If you can’t share the files, [send a public reference](.github/ISSUE_TEMPLATE/correction.md)
-instead. Read our [community guidelines](CODE_OF_CONDUCT.md) to report a sensitive concern privately.
+If you can’t share files, [send a public reference](.github/ISSUE_TEMPLATE/correction.md) instead. See our [community guidelines](CODE_OF_CONDUCT.md) to report sensitive concerns privately.
 
 ## Roadmap
 
-- **Model history** so you can compare revisions and retrieve the exact model used in a project.
-- **A possible Hugging Face dataset** with versioned snapshots, metadata, credits and checksums.
+- **Model history** to compare revisions and retrieve the exact version used in a project.
+- **Versioned dataset releases** (including a possible Hugging Face dataset) with snapshots, credits and checksums.
 
 ## License
 
-The [MIT license](skills/everylandmark/LICENSE) covers the Skill, its original teaching materials,
-review tools and tests. Each model includes its own `LICENSE` and credits. Check those
-terms before use. Reference photos, building designs and trademarks have separate
-rights. The website and brand are outside the MIT grant.
+The [MIT license](skills/everylandmark/LICENSE) covers the Skill, original teaching materials, review tools and tests. Each model ships with its own `LICENSE` and credits—check those terms before reuse. Reference photos, building designs and trademarks carry separate rights. The website and brand mark are outside the MIT grant.

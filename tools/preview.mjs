@@ -13,6 +13,7 @@ const mime = new Map(
     ".json": "application/json",
     ".zip": "application/zip",
     ".png": "image/png",
+    ".svg": "image/svg+xml",
     ".webp": "image/webp",
     ".glb": "model/gltf-binary",
     ".ico": "image/x-icon",

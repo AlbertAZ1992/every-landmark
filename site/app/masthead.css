@@ -25,14 +25,14 @@
 }
 .brand img {
   width: auto;
-  height: var(--control, 43px);
+  height: calc(var(--control, 43px) - 4px);
   object-fit: contain;
-  transform: translateY(-5px) rotate(-5deg);
+  transform: translateY(-2px) rotate(-4deg);
   filter: drop-shadow(0 3px 2px #33251623);
   transition: transform 0.24s ease;
 }
 .brand:hover img {
-  transform: translateY(-7px) rotate(3deg);
+  transform: translateY(-5px) rotate(3deg);
 }
 .top nav {
   margin-left: auto;

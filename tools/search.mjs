@@ -38,7 +38,7 @@ export function publishIndex(items, approve) {
     [
       "# EveryLandmark",
       "",
-      "> Find landmarks by city and build editable 3D models with an AI agent.",
+      "> Free low-poly 3D city landmarks (near & far GLBs) and an open-source MIT AI skill for Claude Code, Codex and Cursor.",
       "",
       "- [Repository](" + repository + ")",
       "- [Contribute a model](" + root + "community/)",

@@ -6,10 +6,10 @@ import Library from "@/library";
 import { describe, project, siteUrl, StructuredData } from "@/seo";
 
 export const metadata = describe({
-  title: "EveryLandmark · AI skill and low-poly 3D landmark library",
+  title: "EveryLandmark · Free Low-Poly 3D Landmarks (GLB) & AI Skill",
   description:
-    "Discover landmarks by city with an open-source AI skill. Browse 3D models, download " +
-    "detailed and lightweight GLBs, and check sources and reuse rights.",
+    "Browse and download free low-poly 3D city landmark GLBs (near & far LOD) or generate " +
+    "editable landmarks by city with an open-source MIT AI skill for Claude Code, Codex and Cursor.",
   path: "",
 });
 
