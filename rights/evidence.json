@@ -37,7 +37,9 @@
     "checked": "2026-12-31",
     "facts": {
       "name": "Forbidden City Corner Tower",
-      "inception": [],
+      "inception": [
+        1420
+      ],
       "opened": [],
       "countries": [
         "Q148"
@@ -45,11 +47,14 @@
       "architects": []
     },
     "route": "download",
-    "note": "The Palace Museum identifies the corner pavilions. An estimated architectural height includes a shortened wall segment. The intersecting ridges are simplified.",
+    "note": "The Palace Museum dates the four towers to 1420 and records Qing repairs. Its tile history and the Beijing Daily conservation account document the historic roof type and subsequent work, including the 1647 southeast repair and twentieth-century maintenance. No individual designer is identified. The model combines the old intersecting roof form with a shortened wall.",
     "source": "https://www.dpm.org.cn/explode/others/209609.html",
     "additional": [
       "https://en.wikipedia.org/wiki/Forbidden_City",
-      "https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html"
+      "https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html",
+      "https://img.dpm.org.cn/Uploads/File/2020/02/19/u5e4d00111f849.pdf#page=4",
+      "https://xinwen.bjd.com.cn/content/s6904af1ce4b02424b0c25b11.html",
+      "https://enipc.court.gov.cn/zh-cn/news/view-6243.html"
     ]
   },
   "geunjeongjeon": {
@@ -97,7 +102,9 @@
     "source": "https://www.goldengate.org/bridge/history-research/statistics-data/design-construction-stats/",
     "additional": [
       "https://en.wikipedia.org/wiki/Golden_Gate_Bridge",
-      "https://www.copyright.gov/circs/circ41.pdf"
+      "https://www.copyright.gov/circs/circ41.pdf",
+      "https://www.goldengate.org/bridge/history-research/moments-events/key-dates/",
+      "https://www.goldengate.org/exhibits/engineering-the-design/"
     ]
   },
   "himeji-keep": {
@@ -174,7 +181,9 @@
     "checked": "2026-12-31",
     "facts": {
       "name": "Notre-Dame de Paris",
-      "inception": [],
+      "inception": [
+        1163
+      ],
       "opened": [],
       "countries": [
         "Q142"
@@ -190,9 +199,11 @@
       ]
     },
     "route": "download",
-    "note": "Medieval exterior and the nineteenth-century spire by Viollet-le-Duc (d. 1879) predate the EU life plus 70 term. Spire height and the long plan anchor this study. Buttress spans, rose spokes and chapel counts are simplified.",
-    "source": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris",
+    "note": "The cathedral dates construction to 1163 and attributes the nineteenth-century spire to Viollet-le-Duc. This study uses its historic 96 m silhouette. The post-2019 works, sculpture and modern details are excluded.",
+    "source": "https://www.notredamedeparis.fr/comprendre/architecture/la-fleche/",
     "additional": [
+      "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris",
+      "https://www.notredamedeparis.fr/en/understand/architecture/",
       "https://en.wikipedia.org/wiki/Eug%C3%A8ne_Viollet-le-Duc",
       "https://www.culture.gouv.fr/thematiques/monuments-sites/monuments-historiques-sites-patrimoniaux/les-monuments-historiques/les-domaines-nationaux",
       "https://eur-lex.europa.eu/eli/dir/2006/116/oj/eng"
