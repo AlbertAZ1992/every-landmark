@@ -1,0 +1,56 @@
+{
+  "schema": "everylandmark/1",
+  "name": "The Treasury at Petra",
+  "height": 55.0,
+  "signature": "A two-storey tomb front with a round central pavilion and urn, carved into a red sandstone cliff.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Al-Khazneh",
+    "https://whc.unesco.org/en/list/326/"
+  ],
+  "estimates": [
+    "The front of about 25 m by 39 m follows published figures.",
+    "The surrounding cliff is an invented block that stands on its own. It is not a survey of the site.",
+    "Weathered figures and reliefs are reduced to simple shapes.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24001,
+      "bytes": 1495492,
+      "sha256": "4dcacf3cb0fc3728b75ed86f1b06811e25a35f346bf6f7b67bdc56f495802f12",
+      "min": [
+        -37.99198532104492,
+        0.0,
+        -26.769664764404297
+      ],
+      "max": [
+        38.0,
+        55.0,
+        26.995990753173828
+      ]
+    },
+    "far": {
+      "triangles": 5500,
+      "bytes": 323552,
+      "sha256": "edefa1f41d54f84921f1a06c69106b606d0fd1bbe74b4272b042f132e44d8caf",
+      "min": [
+        -38.0,
+        0.0,
+        -26.735050201416016
+      ],
+      "max": [
+        38.0,
+        55.0,
+        27.0
+      ]
+    }
+  }
+}
