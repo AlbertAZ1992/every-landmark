@@ -1,0 +1,55 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Ali Qapu",
+  "height": 40.0,
+  "signature": "A tall gatehouse carrying an open terrace with slim wooden columns under a flat roof.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ali_Qapu",
+    "https://whc.unesco.org/en/list/115/"
+  ],
+  "estimates": [
+    "A height of 48 m is often published. This model is 40 m high, which is estimated from its proportions.",
+    "The columns follow the published 18, and the rooms behind are closed volumes.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24000,
+      "bytes": 1232032,
+      "sha256": "5c6a19b48727fa4599ecf569709f5ea59d383059d5fa537a09fb1ff6608a5f5d",
+      "min": [
+        -19.0,
+        0.0,
+        -21.5
+      ],
+      "max": [
+        19.0,
+        40.0,
+        21.5
+      ]
+    },
+    "far": {
+      "triangles": 5500,
+      "bytes": 291560,
+      "sha256": "0a430f6b4d376285b2b35cfb1617b21c0e4a3cf3cbbd7e826a43238b16b4932a",
+      "min": [
+        -19.0,
+        0.0,
+        -21.5
+      ],
+      "max": [
+        19.0,
+        40.0,
+        21.5
+      ]
+    }
+  }
+}
