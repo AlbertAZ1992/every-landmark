@@ -1,0 +1,55 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Gate of Supreme Harmony",
+  "height": 24.0,
+  "signature": "A wide double-roofed gate hall on a white terrace, with a lower gate on each side.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gate_of_Supreme_Harmony",
+    "https://whc.unesco.org/en/list/439/"
+  ],
+  "estimates": [
+    "No published height or width was used. The size of about 206 by 30 m and 24 m in height is estimated and includes the side gates.",
+    "Side gates, railings and roof figures are simplified.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24001,
+      "bytes": 1354732,
+      "sha256": "b41ac4aadc6960202697c0be9054b9e7f89fdc727ba65554204726747989f714",
+      "min": [
+        -103.0999984741211,
+        0.0,
+        -14.899999618530273
+      ],
+      "max": [
+        103.0999984741211,
+        24.0,
+        14.899999618530273
+      ]
+    },
+    "far": {
+      "triangles": 5500,
+      "bytes": 292392,
+      "sha256": "d4f68c80692ec1d41b2eff61876277ddf22e6d10f53aae941890ff21bebef18c",
+      "min": [
+        -103.0999984741211,
+        0.0,
+        -14.899999618530273
+      ],
+      "max": [
+        103.0999984741211,
+        24.0,
+        14.899999618530273
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "origin": "An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library.",
+  "reuse": "No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+  "subject": "The palace gate rebuilt by 1894 after a fire, with the side gates in the same line. The hall sign is not reproduced. The design is out of copyright by age.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gate_of_Supreme_Harmony",
+    "https://whc.unesco.org/en/list/439/"
+  ],
+  "requested": "download"
+}
