@@ -1,0 +1,11 @@
+{
+  "origin": "An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library.",
+  "reuse": "No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+  "subject": "The Great South Gate completed in 1203. The guardian statues inside are not modeled. The temple is an active religious site, and I found no published rule about models of the gate.",
+  "sources": [
+    "https://www.todaiji.or.jp/en/information/nandaimon/",
+    "https://en.wikipedia.org/wiki/T%C5%8Ddai-ji",
+    "https://whc.unesco.org/en/list/870/"
+  ],
+  "requested": "download"
+}
