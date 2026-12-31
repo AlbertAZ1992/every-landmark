@@ -1,0 +1,58 @@
+{
+  "schema": "everylandmark/1",
+  "name": "CN Tower",
+  "height": 553.33,
+  "signature": "Three tapering fins around a hexagonal core, a white radome ring below the glazed observation decks, a small SkyPod and a stepped antenna with narrow red markings.",
+  "sources": [
+    "https://www.cntower.ca/plan-your-visit/at-the-tower/common-questions",
+    "https://www.cntower.ca/explore-the-tower",
+    "https://www.cntower.ca/media/2226/download",
+    "https://ewh.ieee.org/reg/7/millennium/cntower/cntower_overview.html",
+    "https://eic-ici.ca/honours_award/cit12/CN.pdf"
+  ],
+  "estimates": [
+    "Total height and observation levels at 342, 346, 351 and 447 metres follow CN Tower visitor information and its Architect Design Brief.",
+    "Fin profiles, shaft widths, deck diameters, window spacing, mast stages and finishes are stylized estimates. Surrounding structures and signage are omitted.",
+    "The IEEE history places the radome at 338 m. Its rounded cross-section, underside supports and antenna markings are visual estimates from the CN Tower Architect Design Brief, page 1. The hexagonal core follows the Engineering Institute of Canada description.",
+    "Cool aluminium, blue-grey glazing and warmer concrete are colour studies, not measured finishes. Panel joints, roof equipment and window reflections are simplified for the solid-colour format."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 9264,
+      "bytes": 570488,
+      "sha256": "f64a92c28286bbfad8607cb9723dbe704c5a9c26c65e9d880b713a626979d52b",
+      "min": [
+        -25.69967269897461,
+        0,
+        -26.5
+      ],
+      "max": [
+        25.69967269897461,
+        553.3300170898438,
+        22.299999237060547
+      ]
+    },
+    "far": {
+      "triangles": 1448,
+      "bytes": 91560,
+      "sha256": "8edce9c31312ba4682e270e2b749596ecd3d87429c65d55811de0eaac00c648c",
+      "min": [
+        -25.69967269897461,
+        0,
+        -26.5
+      ],
+      "max": [
+        25.69967269897461,
+        553.3300170898438,
+        22.350000381469727
+      ]
+    }
+  }
+}
