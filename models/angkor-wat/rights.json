@@ -1,0 +1,10 @@
+{
+  "origin": "An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library.",
+  "reuse": "No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+  "subject": "The central temple of the 12th century, built under Suryavarman II. The bas-reliefs and devata carvings are not reproduced.",
+  "sources": [
+    "https://whc.unesco.org/en/list/668/",
+    "https://en.wikipedia.org/wiki/Angkor_Wat"
+  ],
+  "requested": "download"
+}
