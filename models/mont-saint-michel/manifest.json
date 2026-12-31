@@ -1,0 +1,55 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Mont-Saint-Michel",
+  "height": 157.0,
+  "signature": "A cone of rock and houses rising from ramparts to an abbey church with a needle spire.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mont-Saint-Michel",
+    "https://whc.unesco.org/en/list/80/"
+  ],
+  "estimates": [
+    "The rock is published as 92 m high. The spire top at 157 m is an estimate.",
+    "Houses, streets and ramparts are a free arrangement, not a survey. The rock is an invented shape.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24000,
+      "bytes": 1345420,
+      "sha256": "70efda11f454ba7440b9e3f6144f9efea842fafdb578f126fdefb26dc42e3078",
+      "min": [
+        -137.24090576171875,
+        0.0,
+        -104.6772689819336
+      ],
+      "max": [
+        139.3000030517578,
+        157.0,
+        106.1671142578125
+      ]
+    },
+    "far": {
+      "triangles": 5501,
+      "bytes": 325108,
+      "sha256": "cba4fb496bdb751afd3f7ffab88590e8cdc96f3a8d2d4277408de8b456ce976d",
+      "min": [
+        -137.24090576171875,
+        0.0,
+        -104.6772689819336
+      ],
+      "max": [
+        138.9713134765625,
+        157.0,
+        105.62105560302734
+      ]
+    }
+  }
+}
