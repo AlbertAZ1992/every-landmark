@@ -1,0 +1,10 @@
+{
+  "origin": "An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library.",
+  "reuse": "No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. No map data was used for the shape of the building.",
+  "subject": "The Nabataean rock-cut tomb known as Al-Khazneh, from the 1st century AD. No inscriptions, tents or visitor fittings.",
+  "sources": [
+    "https://whc.unesco.org/en/list/326/",
+    "https://en.wikipedia.org/wiki/Al-Khazneh"
+  ],
+  "requested": "download"
+}
