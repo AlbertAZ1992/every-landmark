@@ -10,7 +10,12 @@ export function ModelActions({ item, root }: Props) {
   const view = root === "./" ? link(item) : root + link(item);
   const file = item.download?.replace(/^\.\//, root);
   const available = item.rights.access === "download" && file;
-  const review = item.rights.access === "display" ? "Image only" : "On hold";
+  const review =
+    item.rights.access === "preview"
+      ? "Preview only on this site"
+      : item.rights.access === "display"
+        ? "Image only"
+        : "On hold";
   return (
     <div className="modelActions">
       <a href={view} title="View in 3D" aria-label={"View " + item.name + " in 3D"}>

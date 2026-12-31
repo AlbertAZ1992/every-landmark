@@ -33,8 +33,10 @@ async function publishModel(row, report, options) {
     const path = join(snapshot, file);
     copyFileSync(join(model, file), path);
     stableFile(path);
+    if (file === "recipe.json" && report.access === "preview") continue;
     copyFileSync(path, approve(base + file));
   }
+  if (report.access === "preview") rmSync(join(dest, base, "recipe.json"), { force: true });
   const archive = join(dir, id + ".zip");
   const filename = base + id + ".zip";
   if (report.access === "download") {
@@ -58,7 +60,8 @@ async function publishModel(row, report, options) {
     license,
     kind,
     keys,
-    hasRecipe,
+    hasRecipe: hasRecipe && report.access !== "preview",
+    offerDownload: report.access === "download",
     ...(report.access === "download" && {
       download: modelAsset(id, "zip", options.tag ?? ""),
       sha256: digest(archive),
@@ -103,6 +106,8 @@ export async function exportLibrary(options) {
   const archive = join(dir, "models.zip");
   if (bundleDownloads(join(dir, "packages"), reports, archive)) {
     copyFileSync(archive, approve("models.zip"));
+  } else {
+    rmSync(join(options.dest, "models.zip"), { force: true });
   }
   return entries;
 }

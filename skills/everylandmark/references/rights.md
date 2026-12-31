@@ -95,6 +95,9 @@ Failed lookups leave open questions. A passing build does not approve a release.
 - **On hold** keeps files and images out of public exports. Ask for missing evidence.
 - **Image only** permits this project to show a reviewed still with the required credit.
   It grants no independent right to repost the image.
+- **3D preview only** requires a separate decision covering the public source and
+  interactive viewing. The website serves both meshes and credits without offering
+  download packages. A still review alone cannot enable this.
 - **Download** allows the project to distribute the approved version. Read its
   license, attribution and third-party terms before reuse.
 

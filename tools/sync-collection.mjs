@@ -229,6 +229,7 @@ function renderRegionalIndex(rows) {
 
 export function updateReadme(source, rows) {
   const modelCount = rows.length;
+  const downloadCount = rows.filter((r) => r.offerDownload !== false).length;
   const cityCount = new Set(rows.map((r) => r.city)).size;
   const glbCount = modelCount * 2;
 
@@ -239,7 +240,7 @@ export function updateReadme(source, rows) {
       /\*\*\[\d+ models\]\(docs\/gallery\.md\)\*\* · \*\*\d+ cities\*\* · \*\*\d+ GLBs\*\*/,
       `**[${modelCount} models](docs/gallery.md)** · **${cityCount} cities** · **${glbCount} GLBs**`,
     ],
-    [/\[Download all \d+ models ↓\]/, `[Download all ${modelCount} models ↓]`],
+    [/\[Download (?:all )?\d+ models ↓\]/, `[Download ${downloadCount === modelCount ? "all " : ""}${downloadCount} models ↓]`],
     [
       /### All \d+ models across \d+ cities\n\n(?:\|[^\n]*\n)+/,
       `### All ${modelCount} models across ${cityCount} cities\n\n${renderRegionalIndex(rows)}\n`,
@@ -310,7 +311,10 @@ export async function syncCollection(root, { check = false } = {}) {
 
   const readmePath = join(root, "README.md");
   const prevReadme = readFileSync(readmePath, "utf8");
-  const nextReadme = updateReadme(prevReadme, cleared);
+  const nextReadme = updateReadme(prevReadme, cleared.map((row) => ({
+    ...row,
+    offerDownload: decisions[row.id].use === "download" && decisions[row.id].offerDownload !== false,
+  })));
   if (prevReadme !== nextReadme) {
     drift.push("README.md");
     if (!check) {

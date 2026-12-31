@@ -3,7 +3,7 @@ import { execFileSync } from "node:child_process";
 import { existsSync, realpathSync } from "node:fs";
 import { releaseBase } from "#downloads";
 import { review } from "#review";
-import { ledger } from "#rights";
+import { hasPublicMesh, ledger } from "#rights";
 import { material, reviewDigest, verifyReview } from "#release-review";
 import { syncCollection } from "#sync-collection";
 
@@ -51,7 +51,7 @@ export async function prepareRelease(root, version, { dryRun = false, skipGit = 
     ...row,
     posterHash: row.approval?.posterHash ?? null,
   }));
-  const blocked = rows.filter((r) => r.access !== "download" || !r.posterHash);
+  const blocked = rows.filter((r) => !hasPublicMesh(r) || !r.posterHash);
   assert(
     blocked.length === 0,
     "Release blocked by unapproved models: " + blocked.map((r) => r.id).join(", "),

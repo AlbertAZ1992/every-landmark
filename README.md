@@ -104,6 +104,7 @@ Real-world architecture involves historic copyrights, restorations and trademark
 | Status | What it means |
 | --- | --- |
 | **Download** | Cleared for editable GLB downloads. Check each package’s `LICENSE` and `REUSE.txt` before reuse. |
+| **3D preview only** | The source stays public on GitHub. The website shows both meshes and credits without offering a download or including the model in a ZIP. |
 | **Image only** | An approved static poster can be shown while the mesh stays private. |
 | **On hold** | Evidence is incomplete or expired. Excluded from public exports and releases. |
 

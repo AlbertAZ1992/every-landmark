@@ -83,7 +83,7 @@ export function conflict(row, other) {
 export function listedUse(item) {
   const { access, expires } = item.rights ?? item;
   if (access === "hold") return "hold";
-  if (!["display", "download"].includes(access)) return "unknown";
+  if (!["display", "preview", "download"].includes(access)) return "unknown";
   if (!/^\d{4}-\d\d-\d\d$/.test(expires)) return "unknown";
   const until = Date.parse(expires);
   if (!Number.isFinite(until) || new Date(until).toISOString().slice(0, 10) !== expires)

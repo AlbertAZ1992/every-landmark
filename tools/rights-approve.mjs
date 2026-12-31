@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { existsSync, mkdirSync, readFileSync, realpathSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { readModels, audit } from "#review";
-import { digest, ledger, screening } from "#rights";
+import { hasPublicMesh, digest, ledger, screening } from "#rights";
 import { imageFor } from "#cleared";
 import { syncCollection } from "#sync-collection";
 
@@ -42,7 +42,7 @@ export function pendingDraft(root, { outPath } = {}) {
   const models = readModels(root);
   audit(models);
   const rows = screening(models, root);
-  const pending = rows.filter((r) => r.access !== "download");
+  const pending = rows.filter((r) => !hasPublicMesh(r));
   const draft = {};
   const year = todayUtc().slice(0, 4);
 
@@ -104,7 +104,13 @@ export async function approveRights(
     assert(row, "Unknown model ID: " + id);
     const spec = entries[id];
     const use = spec.use ?? "download";
-    assert(use === "download" || use === "display", `Invalid use "${use}" for ${id}`);
+    assert(["download", "display", "preview"].includes(use), `Invalid use "${use}" for ${id}`);
+    if (use === "preview") {
+      assert(spec.publicSource === true && spec.interactive === true && spec.offerDownload === false,
+        "A preview needs an explicit review of the public source and viewer");
+    }
+    if (spec.offerDownload !== undefined)
+      assert(typeof spec.offerDownload === "boolean" && (!spec.offerDownload || use === "download"), "Invalid download setting");
     assertFilled(spec.basis, "basis", id);
     assertFilled(spec.credit, "credit", id);
     assertFilled(spec.source, "source", id);
@@ -161,6 +167,8 @@ export async function approveRights(
       geometry: true,
       references: true,
       poster: true,
+      ...(spec.offerDownload !== undefined ? { offerDownload: spec.offerDownload } : {}),
+      ...(use === "preview" ? { publicSource: true, interactive: true } : {}),
       ...(use === "download" ? { redistribution: true, editable: true } : {}),
     };
   }
@@ -173,14 +181,14 @@ export async function approveRights(
     const row = verified.find((r) => r.id === id);
     const expectedUse = entries[id].use ?? "download";
     assert.equal(
-      row?.access,
+      row?.approval?.use,
       expectedUse,
       `Approval for ${id} did not clear (${row?.access}: ${row?.reason})`,
     );
   }
 
   const syncResult = sync ? await syncCollection(root) : null;
-  const remainingHold = verified.filter((r) => r.access !== "download").map((r) => r.id);
+  const remainingHold = verified.filter((r) => !hasPublicMesh(r)).map((r) => r.id);
   return { approved: ids, remainingHold, syncResult };
 }
 
@@ -191,10 +199,12 @@ export async function autoApprovePending(
   const models = readModels(root);
   audit(models);
   const rows = screening(models, root);
+  assert(use !== "preview", "Interactive previews require a separate explicit review");
   const requestedIds = filterIds?.length ? new Set(filterIds) : null;
   const targets = rows.filter((r) => {
+    if (r.access === "preview" || r.route === "preview") return false;
     if (requestedIds) return requestedIds.has(r.id);
-    return r.access !== "download";
+    return !hasPublicMesh(r);
   });
 
   if (requestedIds) {

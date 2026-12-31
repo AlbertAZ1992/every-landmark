@@ -47,7 +47,9 @@ function card(item) {
     "<h3>" + escape(item.name) + "</h3>",
     "<p>" + escape(item.city) + " · r" + item.revision + "</p>",
     '<div class="pair">' + preview + file + "</div>",
-    "<small>" + (file ? escape(item.license) : "Image only") + " · </small>",
+    "<small>" +
+      (file ? escape(item.license) : item.access === "preview" ? "Preview only" : "Image only") +
+      " · </small>",
     "<small>" + escape(item.credit) + " · Review by " + escape(item.expires) + "</small>",
     "</article>",
   ].join("\n");
@@ -55,6 +57,7 @@ function card(item) {
 
 function page(items) {
   const count = items.filter((item) => item.access === "download").length;
+  const preview = items.filter((item) => item.access === "preview").length;
   const bulk = count
     ? '<a download href="library/all/models.zip">Download ' +
       count +
@@ -99,7 +102,7 @@ Ask it to find five landmarks in a city and model one from several views.</p>
 recipe. Open near.glb in a 3D viewer.</small>
 </header>
 <h2>Landmark library</h2>
-<p>${count} downloadable · ${items.length - count} image only</p>
+<p>${count} downloadable · ${preview} preview only · ${items.length - count - preview} image only</p>
 ${bulk}
 <section>${contents}</section>
 <footer>

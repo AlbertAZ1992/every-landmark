@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { readModels, audit, verifyRecipe } from "#review";
-import { screening, digest, dueReviews, signals, ledger } from "#rights";
+import { hasPublicMesh, screening, digest, dueReviews, signals, ledger } from "#rights";
 import { lookup } from "#lookup";
 import { imageFor } from "#cleared";
 import { assemble } from "#artifacts";
@@ -100,7 +100,9 @@ if (release || mode === "--check") {
   }
 }
 function cell(value) {
-  return String(value).replaceAll("|", "&#124;").replace(/[\r\n]+/g, " ");
+  return String(value)
+    .replaceAll("|", "&#124;")
+    .replace(/[\r\n]+/g, " ");
 }
 
 const lines = rows.map((row) =>
@@ -111,7 +113,9 @@ const lines = rows.map((row) =>
     row.approval?.expires ?? "—",
     row.reason,
     row.approval?.source ?? row.sources[0] ?? "—",
-  ].map(cell).join(" | "),
+  ]
+    .map(cell)
+    .join(" | "),
 );
 writeFileSync(
   join(work, "review.md"),
@@ -144,9 +148,7 @@ if (mode === "--check") {
   assert(!missing.length, "Missing rights evidence: " + missing.map((r) => r.id).join(", "));
 }
 if (release) {
-  const blocked = rows.filter(
-    (r) => r.access !== "download" || r.approval.posterHash !== r.posterHash,
-  );
+  const blocked = rows.filter((r) => !hasPublicMesh(r) || r.approval.posterHash !== r.posterHash);
   assert(
     !blocked.length,
     "Full site contains restricted files: " + blocked.map((r) => r.id).join(", "),

@@ -11,7 +11,7 @@ and select the latest successful run. Check the commit and date before acting.
 It runs at 23:17 UTC daily (07:17 in Beijing) and on package, poster or ledger pushes to
 `community`. Use **Run workflow** on that branch for a fresh look between checks.
 
-- **Merged** counts folders on the checked commit. **Eligible** counts current download
+- **Merged** counts folders on the checked commit. **Eligible** counts current public mesh
   decisions with matching package, evidence and poster. Check blocked items first.
 - **Open pull requests** shows CI and review status, including stacked changes targeting
   another branch. Only merged files count. Follow each PR link for the latest details.
@@ -162,11 +162,29 @@ Check the original sources and resolve conflicts. Refresh never approves a model
 | Field | What the reviewer signs off on |
 | --- | --- |
 | `fingerprint`, `posterHash` | Copy both exact hashes from the refreshed report after inspecting the still. |
-| `use` | Choose `display` for the still alone or `download` for the package and still. |
+| `use` | Choose `display` for a still, `preview` for public source and a 3D viewer, or `download` for the full package. |
 | `reviewer`, `reviewed`, `expires` | Public reviewer name, review date and first invalid day in YYYY-MM-DD, UTC. |
 | `basis`, `source`, `credit` | State the basis, public HTTPS reference and exact attribution. Keep confidential records private. |
 | `subject`, `geometry`, `references`, `poster` | Confirm each with `true` only after checking it. |
 | `redistribution`, `editable` | Required for downloads, including the recipe and downstream reuse under the package terms. |
+
+### Publish a 3D preview without website downloads
+
+For an approved downloadable model, setting `offerDownload` to `false` in its
+decision removes it from website downloads. The default for `download` is true.
+A more limited decision requires a separate evidence route and use of `preview`,
+with `publicSource: true`, `interactive: true` and `offerDownload: false`.
+Document the exact public source license, attribution, subject review and
+viewer scope. The website sends both GLBs to browsers. A public repository
+also exposes the recipe and source files. Use this scope only when both are
+appropriate. Record any limits on commercial use or endorsement.
+
+Keep the contributor’s declaration intact. A request for a still or a still
+approval by itself cannot authorize an interactive preview. A preview needs
+an explicit review in a separate ledger change. Automatic approval cannot
+grant this scope. Check that the preview appears in search, detail pages
+and both viewer levels, with no download link or entry in any release ZIP.
+The author and license must stay with the public source and preview.
 
 Require code owner approval on the default branch for policy, decisions and workflow changes.
 CODEOWNERS alone cannot enforce this. A model PR may never edit the ledger.
