@@ -1,0 +1,55 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Taj Mahal",
+  "height": 73.0,
+  "signature": "A white onion dome above deep pointed arches, with four slender minarets at the corners of the plinth.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Taj_Mahal",
+    "https://whc.unesco.org/en/list/252/"
+  ],
+  "estimates": [
+    "Total height of 73 m follows the published figure. Minarets, chhatris and arch proportions are estimated.",
+    "The calligraphy and stone inlay are reduced to plain bands.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24000,
+      "bytes": 1439568,
+      "sha256": "56cfe5823d5a136891cedfc166ef2d1063867676c6d4216dc3729afa6f0ac429",
+      "min": [
+        -52.599998474121094,
+        0.0,
+        -52.5
+      ],
+      "max": [
+        52.599998474121094,
+        73.0,
+        52.70000076293945
+      ]
+    },
+    "far": {
+      "triangles": 5500,
+      "bytes": 309596,
+      "sha256": "934b533557351404f0d91bcc5a77b0644849e51123046aed139d501892e8c10b",
+      "min": [
+        -52.599998474121094,
+        0.0,
+        -52.5
+      ],
+      "max": [
+        52.599998474121094,
+        73.0,
+        52.70000076293945
+      ]
+    }
+  }
+}
