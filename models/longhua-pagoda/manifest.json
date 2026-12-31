@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Longhua Pagoda",
+  "height": 40.64,
+  "signature": "Seven octagonal stages with a brick core, red timber galleries, dark swept eaves and a bronze finial.",
+  "sources": [
+    "https://www.meet-in-shanghai.net/en/national-key-cultural-relics-protection-unit/longhua-pagoda-076179/",
+    "https://en.wikipedia.org/wiki/Longhua_Temple"
+  ],
+  "estimates": [
+    "The city tourism record gives 40.64 m. Gallery depth, eave lift and the finial are interpreted.",
+    "Original low-poly study. Colors and small details are approximate."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 18300,
+      "bytes": 1323944,
+      "sha256": "e75c3baefc38728ab41f15e08b014785a491336d46f3782174947b3430515596",
+      "min": [
+        -6.146085739135742,
+        0,
+        -6.146085739135742
+      ],
+      "max": [
+        6.146085739135742,
+        40.63999938964844,
+        6.146085739135742
+      ]
+    },
+    "far": {
+      "triangles": 5564,
+      "bytes": 406316,
+      "sha256": "3dd99cde069faf390b0b6060c579fd4b8534e06e75a8abf6f1c17ad348a6c40c",
+      "min": [
+        -6.126180171966553,
+        0,
+        -6.126180171966553
+      ],
+      "max": [
+        6.126180171966553,
+        40.63999938964844,
+        6.126180171966553
+      ]
+    }
+  }
+}

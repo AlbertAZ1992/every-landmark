@@ -1,0 +1,19 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "longhua-pagoda",
+  "revision": 1,
+  "kind": "study",
+  "city": "Shanghai",
+  "country": "China",
+  "view": [
+    0.36,
+    0.22
+  ],
+  "authors": [
+    "EveryLandmark contributors"
+  ],
+  "license": "MIT",
+  "keys": [
+    "wikidata:Q19854145"
+  ]
+}
