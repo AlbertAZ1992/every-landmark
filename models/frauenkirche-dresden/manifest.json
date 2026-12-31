@@ -1,0 +1,54 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Frauenkirche",
+  "height": 91.0,
+  "signature": "A steep bell-shaped stone dome with a lantern, rising between four corner turrets.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Frauenkirche,_Dresden"
+  ],
+  "estimates": [
+    "The height of 91 m follows the published figure, rounded.",
+    "The mix of dark old and pale new stones is reduced to a few flat colors. Window shapes are simplified.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24001,
+      "bytes": 1345548,
+      "sha256": "e02bf207ede87bdf45f8ad4c8dbaeb488b9250c71049b2618d77f714bdc925bf",
+      "min": [
+        -21.65999984741211,
+        0.0,
+        -25.712499618530273
+      ],
+      "max": [
+        21.65999984741211,
+        91.0,
+        25.209999084472656
+      ]
+    },
+    "far": {
+      "triangles": 5501,
+      "bytes": 304484,
+      "sha256": "e1ff802971cd3317b13b057a29b1a27b8646a9339e26e6e4057647d731dbe742",
+      "min": [
+        -20.989999771118164,
+        0.0,
+        -25.638500213623047
+      ],
+      "max": [
+        20.989999771118164,
+        91.0,
+        24.540000915527344
+      ]
+    }
+  }
+}
