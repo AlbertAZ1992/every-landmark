@@ -1,0 +1,12 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "cn-tower",
+  "revision": 1,
+  "kind": "study",
+  "city": "Toronto",
+  "country": "Canada",
+  "authors": [
+    "div8k"
+  ],
+  "license": "MIT"
+}

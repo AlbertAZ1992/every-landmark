@@ -1,0 +1,756 @@
+{
+  "name": "CN Tower",
+  "height": 553.33,
+  "signature": "Three tapering concrete fins frame recessed elevator tracks below a flared observation disc, a high SkyPod and a stepped striped antenna.",
+  "sources": [
+    "https://www.cntower.ca/plan-your-visit/at-the-tower/common-questions",
+    "https://www.cntower.ca/explore-the-tower",
+    "https://www.cntower.ca/media/2226/download"
+  ],
+  "estimates": [
+    "Total height and observation levels at 342, 346, 351 and 447 metres follow CN Tower visitor information and its Architect Design Brief.",
+    "Fin profiles, shaft widths, deck diameters, window spacing, mast stages and finishes are stylized estimates. Surrounding structures and signage are omitted."
+  ],
+  "colors": {
+    "concrete": "#c6c3b9",
+    "sun": "#e6e3d9",
+    "shadow": "#888780",
+    "glass": "#264659",
+    "steel": "#516577",
+    "white": "#f3f2eb",
+    "red": "#bf3935"
+  },
+  "parts": [
+    {
+      "slot": "shadow",
+      "sections": [
+        [
+          0,
+          21,
+          21
+        ],
+        [
+          170,
+          16,
+          16
+        ],
+        [
+          330,
+          13,
+          13
+        ]
+      ],
+      "sides": 12
+    },
+    {
+      "slot": "concrete",
+      "sections": [
+        [
+          0,
+          11,
+          25,
+          0,
+          14
+        ],
+        [
+          50,
+          10,
+          20,
+          0,
+          12
+        ],
+        [
+          155,
+          8,
+          12,
+          0,
+          9
+        ],
+        [
+          260,
+          7,
+          7,
+          0,
+          7
+        ],
+        [
+          332,
+          6,
+          5,
+          0,
+          6
+        ]
+      ],
+      "repeat": 3,
+      "turn": 120
+    },
+    {
+      "slot": "glass",
+      "sections": [
+        [
+          0,
+          5.8,
+          2,
+          0,
+          -10
+        ],
+        [
+          170,
+          5,
+          2,
+          0,
+          -7.8
+        ],
+        [
+          331,
+          4.4,
+          2,
+          0,
+          -6.2
+        ]
+      ],
+      "repeat": 3,
+      "turn": 120
+    },
+    {
+      "slot": "sun",
+      "sections": [
+        [
+          0,
+          0.42,
+          0.65,
+          -2.8,
+          -11
+        ],
+        [
+          170,
+          0.36,
+          0.6,
+          -2.408,
+          -8.8
+        ],
+        [
+          330,
+          0.32,
+          0.55,
+          -2.1279999999999997,
+          -7.2
+        ]
+      ],
+      "repeat": 3,
+      "turn": 120,
+      "nearOnly": true
+    },
+    {
+      "slot": "sun",
+      "sections": [
+        [
+          0,
+          0.42,
+          0.65,
+          0,
+          -11
+        ],
+        [
+          170,
+          0.36,
+          0.6,
+          0,
+          -8.8
+        ],
+        [
+          330,
+          0.32,
+          0.55,
+          0,
+          -7.2
+        ]
+      ],
+      "repeat": 3,
+      "turn": 120,
+      "nearOnly": true
+    },
+    {
+      "slot": "sun",
+      "sections": [
+        [
+          0,
+          0.42,
+          0.65,
+          2.8,
+          -11
+        ],
+        [
+          170,
+          0.36,
+          0.6,
+          2.408,
+          -8.8
+        ],
+        [
+          330,
+          0.32,
+          0.55,
+          2.1279999999999997,
+          -7.2
+        ]
+      ],
+      "repeat": 3,
+      "turn": 120,
+      "nearOnly": true
+    },
+    {
+      "slot": "concrete",
+      "sections": [
+        [
+          324,
+          16,
+          16
+        ],
+        [
+          330,
+          28,
+          28
+        ],
+        [
+          338,
+          41,
+          41
+        ],
+        [
+          342,
+          43,
+          43
+        ]
+      ],
+      "sides": 48
+    },
+    {
+      "slot": "glass",
+      "sections": [
+        [
+          342,
+          43,
+          43
+        ],
+        [
+          346,
+          44,
+          44
+        ],
+        [
+          351,
+          43,
+          43
+        ],
+        [
+          354,
+          41,
+          41
+        ]
+      ],
+      "sides": 48
+    },
+    {
+      "slot": "sun",
+      "sections": [
+        [
+          354,
+          42,
+          42
+        ],
+        [
+          355,
+          42,
+          42
+        ],
+        [
+          358,
+          32,
+          32
+        ]
+      ],
+      "sides": 48
+    },
+    {
+      "slot": "steel",
+      "sections": [
+        [
+          358,
+          32,
+          32
+        ],
+        [
+          361,
+          30,
+          30
+        ],
+        [
+          364,
+          19,
+          19
+        ]
+      ],
+      "sides": 48
+    },
+    {
+      "slot": "white",
+      "sections": [
+        [
+          337.66,
+          41.6,
+          41.6
+        ],
+        [
+          338.34,
+          41.6,
+          41.6
+        ]
+      ],
+      "sides": 48,
+      "nearOnly": true
+    },
+    {
+      "slot": "white",
+      "sections": [
+        [
+          341.66,
+          43.7,
+          43.7
+        ],
+        [
+          342.34,
+          43.7,
+          43.7
+        ]
+      ],
+      "sides": 48,
+      "nearOnly": true
+    },
+    {
+      "slot": "white",
+      "sections": [
+        [
+          345.66,
+          44.6,
+          44.6
+        ],
+        [
+          346.34,
+          44.6,
+          44.6
+        ]
+      ],
+      "sides": 48,
+      "nearOnly": true
+    },
+    {
+      "slot": "white",
+      "sections": [
+        [
+          350.36,
+          43.9,
+          43.9
+        ],
+        [
+          351.03999999999996,
+          43.9,
+          43.9
+        ]
+      ],
+      "sides": 48,
+      "nearOnly": true
+    },
+    {
+      "slot": "white",
+      "sections": [
+        [
+          353.66,
+          42.7,
+          42.7
+        ],
+        [
+          354.34,
+          42.7,
+          42.7
+        ]
+      ],
+      "sides": 48,
+      "nearOnly": true
+    },
+    {
+      "slot": "white",
+      "sections": [
+        [
+          357.66,
+          32.6,
+          32.6
+        ],
+        [
+          358.34,
+          32.6,
+          32.6
+        ]
+      ],
+      "sides": 48,
+      "nearOnly": true
+    },
+    {
+      "slot": "sun",
+      "sections": [
+        [
+          342,
+          0.26,
+          0.58,
+          0,
+          21.48
+        ],
+        [
+          346,
+          0.26,
+          0.58,
+          0,
+          21.98
+        ],
+        [
+          351,
+          0.26,
+          0.58,
+          0,
+          21.48
+        ],
+        [
+          354,
+          0.26,
+          0.58,
+          0,
+          20.48
+        ]
+      ],
+      "repeat": 48,
+      "turn": 7.5,
+      "nearOnly": true
+    },
+    {
+      "slot": "concrete",
+      "sections": [
+        [
+          364,
+          13,
+          13
+        ],
+        [
+          443,
+          10,
+          10
+        ]
+      ],
+      "sides": 24
+    },
+    {
+      "slot": "shadow",
+      "sections": [
+        [
+          442,
+          10.2,
+          10.2
+        ],
+        [
+          445,
+          15.6,
+          15.6
+        ],
+        [
+          447,
+          16,
+          16
+        ]
+      ],
+      "sides": 32
+    },
+    {
+      "slot": "glass",
+      "sections": [
+        [
+          447,
+          16,
+          16
+        ],
+        [
+          450,
+          15,
+          15
+        ]
+      ],
+      "sides": 32
+    },
+    {
+      "slot": "white",
+      "sections": [
+        [
+          450,
+          15.6,
+          15.6
+        ],
+        [
+          451,
+          15.6,
+          15.6
+        ],
+        [
+          454,
+          9,
+          9
+        ]
+      ],
+      "sides": 32
+    },
+    {
+      "slot": "steel",
+      "sections": [
+        [
+          454,
+          9,
+          9
+        ],
+        [
+          457,
+          7,
+          7
+        ]
+      ],
+      "sides": 24
+    },
+    {
+      "slot": "white",
+      "sections": [
+        [
+          457,
+          6.6,
+          6.6
+        ],
+        [
+          478,
+          6.138,
+          6.138
+        ]
+      ],
+      "sides": 16
+    },
+    {
+      "slot": "steel",
+      "sections": [
+        [
+          457,
+          7.08,
+          7.08
+        ],
+        [
+          457.52,
+          7.08,
+          7.08
+        ]
+      ],
+      "sides": 16,
+      "nearOnly": true
+    },
+    {
+      "slot": "red",
+      "sections": [
+        [
+          478,
+          5.4,
+          5.4
+        ],
+        [
+          494,
+          5.022,
+          5.022
+        ]
+      ],
+      "sides": 16
+    },
+    {
+      "slot": "steel",
+      "sections": [
+        [
+          478,
+          5.880000000000001,
+          5.880000000000001
+        ],
+        [
+          478.52,
+          5.880000000000001,
+          5.880000000000001
+        ]
+      ],
+      "sides": 16,
+      "nearOnly": true
+    },
+    {
+      "slot": "white",
+      "sections": [
+        [
+          494,
+          4.4,
+          4.4
+        ],
+        [
+          510,
+          4.0920000000000005,
+          4.0920000000000005
+        ]
+      ],
+      "sides": 16
+    },
+    {
+      "slot": "steel",
+      "sections": [
+        [
+          494,
+          4.880000000000001,
+          4.880000000000001
+        ],
+        [
+          494.52,
+          4.880000000000001,
+          4.880000000000001
+        ]
+      ],
+      "sides": 16,
+      "nearOnly": true
+    },
+    {
+      "slot": "red",
+      "sections": [
+        [
+          510,
+          3.4,
+          3.4
+        ],
+        [
+          524,
+          3.162,
+          3.162
+        ]
+      ],
+      "sides": 16
+    },
+    {
+      "slot": "steel",
+      "sections": [
+        [
+          510,
+          3.88,
+          3.88
+        ],
+        [
+          510.52,
+          3.88,
+          3.88
+        ]
+      ],
+      "sides": 16,
+      "nearOnly": true
+    },
+    {
+      "slot": "white",
+      "sections": [
+        [
+          524,
+          2.5,
+          2.5
+        ],
+        [
+          538,
+          2.325,
+          2.325
+        ]
+      ],
+      "sides": 16
+    },
+    {
+      "slot": "steel",
+      "sections": [
+        [
+          524,
+          2.98,
+          2.98
+        ],
+        [
+          524.52,
+          2.98,
+          2.98
+        ]
+      ],
+      "sides": 16,
+      "nearOnly": true
+    },
+    {
+      "slot": "red",
+      "sections": [
+        [
+          538,
+          1.7,
+          1.7
+        ],
+        [
+          549,
+          1.581,
+          1.581
+        ]
+      ],
+      "sides": 16
+    },
+    {
+      "slot": "steel",
+      "sections": [
+        [
+          538,
+          2.1799999999999997,
+          2.1799999999999997
+        ],
+        [
+          538.52,
+          2.1799999999999997,
+          2.1799999999999997
+        ]
+      ],
+      "sides": 16,
+      "nearOnly": true
+    },
+    {
+      "slot": "white",
+      "sections": [
+        [
+          549,
+          0.95,
+          0.95
+        ],
+        [
+          553.33,
+          0.8835,
+          0.8835
+        ]
+      ],
+      "sides": 16
+    },
+    {
+      "slot": "steel",
+      "sections": [
+        [
+          549,
+          1.43,
+          1.43
+        ],
+        [
+          549.52,
+          1.43,
+          1.43
+        ]
+      ],
+      "sides": 16,
+      "nearOnly": true
+    }
+  ]
+}

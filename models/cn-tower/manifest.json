@@ -1,0 +1,54 @@
+{
+  "schema": "everylandmark/1",
+  "name": "CN Tower",
+  "height": 553.33,
+  "signature": "Three tapering concrete fins frame recessed elevator tracks below a flared observation disc, a high SkyPod and a stepped striped antenna.",
+  "sources": [
+    "https://www.cntower.ca/plan-your-visit/at-the-tower/common-questions",
+    "https://www.cntower.ca/explore-the-tower",
+    "https://www.cntower.ca/media/2226/download"
+  ],
+  "estimates": [
+    "Total height and observation levels at 342, 346, 351 and 447 metres follow CN Tower visitor information and its Architect Design Brief.",
+    "Fin profiles, shaft widths, deck diameters, window spacing, mast stages and finishes are stylized estimates. Surrounding structures and signage are omitted."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 5740,
+      "bytes": 417436,
+      "sha256": "460afcb25b4783f5d3e53a1605ed179892cf00489932c8d64e45aaadd6236442",
+      "min": [
+        -25.69967269897461,
+        0,
+        -26.5
+      ],
+      "max": [
+        25.69967269897461,
+        553.3300170898438,
+        22.299999237060547
+      ]
+    },
+    "far": {
+      "triangles": 1396,
+      "bytes": 104552,
+      "sha256": "f51f02a91e9a2f2b024c4d0251e7c54f4b490f921a07a637e2d1f1fe266e1966",
+      "min": [
+        -25.69967269897461,
+        0,
+        -26.5
+      ],
+      "max": [
+        25.69967269897461,
+        553.3300170898438,
+        22
+      ]
+    }
+  }
+}
