@@ -15,20 +15,23 @@ export function describe({
   title,
   description,
   path,
-  image = "library.webp",
+  image = "share.png",
   alt = "Twelve low-poly landmarks from the EveryLandmark library",
   index = true,
 }: PageDetails): Metadata {
   const base = { title, description, robots: { index: Boolean(siteUrl) && index, follow: true } };
   if (!siteUrl) return base;
   const url = siteUrl + path;
-  const images = [{ url: siteUrl + image, alt }];
+  const large = image === "share.png";
+  const size = large ? { width: 1200, height: 630, type: "image/png" } : {};
+  const images = [{ url: siteUrl + image, alt, ...size }];
   return {
     ...base,
     alternates: { canonical: url },
     openGraph: { type: "website", siteName: "EveryLandmark", title, description, url, images },
     twitter: {
-      card: image === "library.webp" ? "summary_large_image" : "summary",
+      creator: "@Az1992Albert",
+      card: large ? "summary_large_image" : "summary",
       title,
       description,
       images,
@@ -51,6 +54,7 @@ export const project = {
   "@type": "SoftwareSourceCode",
   name: "EveryLandmark",
   description: "An AI skill for finding city landmarks and building editable low-poly 3D models.",
+  image: siteUrl + "share.png",
   codeRepository: repository,
   url: siteUrl,
   programmingLanguage: "JavaScript",

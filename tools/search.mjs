@@ -41,6 +41,7 @@ export function publishIndex(items, approve) {
       "> Find landmarks by city and build editable 3D models with an AI agent.",
       "",
       "- [Repository](" + repository + ")",
+      "- [Contribute a model](" + root + "community/)",
       "- [Model catalog](" + root + "catalog.json)",
       "- [Model rights review](" + root + "rights/)",
       "- [Model licenses and credits](" + root + "docs/package/)",
@@ -48,6 +49,10 @@ export function publishIndex(items, approve) {
       "## Guides",
       "",
       ...guides.map((page) => "- [" + page.label + "](" + root + page.raw + ")"),
+      "",
+      "## Models and sources",
+      "",
+      ...items.map(({ name, city, id }) => `- [${name}, ${city}](${root}landmarks/${id}/)`),
       "",
     ].join("\n"),
   );

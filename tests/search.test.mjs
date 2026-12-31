@@ -1,5 +1,6 @@
 import { readFileSync, existsSync } from "node:fs";
 import { test, expect } from "vitest";
+import sharp from "sharp";
 import { routes } from "#preview";
 
 const read = (name) => readFileSync("site/out/" + name, "utf8");
@@ -38,6 +39,26 @@ test("every landmark has an HTML page with working credits, viewer, image and me
     expect(page).toContain('property="og:image" content="' + data.image + '"');
     expect(page).toContain('name="twitter:image" content="' + data.image + '"');
   }
+});
+
+test("the public library shares one wide cover and links every model by its own URL", async () => {
+  const home = read("index.html");
+  const blocks = [...home.matchAll(/<script type="application\/ld\+json">(.+?)<\/script>/g)];
+  if (!site) {
+    expect(blocks).toHaveLength(0);
+    expect(home).toContain('content="noindex, follow"');
+    return;
+  }
+  const cover = await sharp("site/out/share.png").metadata();
+  expect(cover).toMatchObject({ width: 1200, height: 630, format: "png" });
+  expect(home).toContain('property="og:image" content="' + site + 'share.png"');
+  expect(home).toContain('name="twitter:card" content="summary_large_image"');
+  const list = JSON.parse(blocks[1][1]);
+  expect(list).toMatchObject({ "@type": "ItemList", numberOfItems: catalog.length });
+  const urls = catalog.map(({ id }) => site + "landmarks/" + id + "/");
+  expect(list.itemListElement.map((entry) => entry.url)).toEqual(urls);
+  const guide = read("llms.txt");
+  for (const url of urls) expect(guide).toContain(url);
 });
 
 test("the sitemap contains only indexable pages with distinct titles and descriptions", () => {

@@ -32,11 +32,9 @@ export async function generateMetadata(ctx: Context) {
   return describe({
     title: item.name + " 3D model · " + item.city + " · EveryLandmark",
     description:
-      "Explore " +
-      item.name +
-      " in " +
-      place(item) +
-      ". Explore both levels of detail and check the sources, file license and reuse status.",
+      `Explore the 3D model of ${item.name} in ${place(item)}. ` +
+      (item.rights.access === "download" ? "Download detailed and lightweight GLBs. " : "") +
+      "Check the sources, license and reuse rights.",
     path,
     image: files + "poster.webp",
     alt: item.name + " in 3D",

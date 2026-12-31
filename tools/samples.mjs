@@ -1,3 +1,4 @@
+import sharp from "sharp";
 import { publishIndex } from "#search";
 import { prepareDocs } from "#documents";
 import { exportLibrary } from "#library";
@@ -67,6 +68,27 @@ const runtime = ["next/license.md", "react/LICENSE", "react-dom/LICENSE", "three
   (file) => file.split("/")[0] + "\n" + readFileSync("node_modules/" + file, "utf8"),
 );
 writeFileSync(approve("site-credits.txt"), [icons, ...notices, ...runtime].join("\n\n"));
+async function socialCard() {
+  const label = Buffer.from(`<svg width="1200" height="190" xmlns="http://www.w3.org/2000/svg">
+    <g text-anchor="middle" fill="#20201e">
+      <text x="600" y="101" font-family="Georgia,serif" font-weight="bold"
+        font-size="86" letter-spacing="-4">EveryLandmark</text>
+      <text x="600" y="161" font-family="sans-serif" font-size="34">
+        Name a city. Find its landmarks. Build them in 3D.
+      </text>
+    </g>
+  </svg>`);
+  const models = await sharp("docs/library.webp").resize(1110).png().toBuffer();
+  await sharp({ create: { width: 1200, height: 630, channels: 3, background: "#f8f8f6" } })
+    .composite([
+      { input: label, left: 0, top: 18 },
+      { input: models, left: 45, top: 223 },
+    ])
+    .png()
+    .toFile(approve("share.png"));
+}
+
+await socialCard();
 prepareDocs(approve);
 publishIndex(entries, approve);
 const example = entries.find((item) => item.id === "tower-bridge") ?? entries[0];
