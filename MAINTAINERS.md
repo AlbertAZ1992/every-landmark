@@ -4,6 +4,24 @@ Every accepted landmark lives in one folder under `models/`. The same files
 drive the gallery, package downloads and catalog. The editor of an existing
 landmark keeps its ID, authors, license and earlier subject identifiers.
 
+## Check the daily summary
+
+Open [Daily review](https://github.com/AlbertAZ1992/every-landmark/actions/workflows/daily.yml)
+and select the latest successful run. Check the commit and date before acting.
+It runs at 23:17 UTC daily (07:17 in Beijing) and on package, poster or ledger pushes to
+`community`. Use **Run workflow** on that branch for a fresh look between checks.
+
+- **Merged** counts folders on the checked commit. **Eligible** counts current download
+  decisions with matching package, evidence and poster. Check blocked items first.
+- **Open pull requests** shows CI and review status, including stacked changes targeting
+  another branch. Only merged files count. Follow each PR link for the latest details.
+- **Eligible since** compares new models, revisions and review changes to the latest
+  GitHub release. Check removals and permissions due within 30 days separately.
+
+The read-only job never merges or publishes. A green run means the report was generated.
+Check the hold count and complete the [release review](#inspect-the-release) before publishing.
+The daily artifact includes longer lists. Up to 200 open PRs are sampled per run.
+
 ## Review a contribution
 
 Open the pull request and its **Review landmark packages** run. The reviewer comes
@@ -50,6 +68,27 @@ its own code. It cannot grant rights to someone else’s design. See the
 If the evidence is incomplete, request clarification before merging. For an
 existing model, check the source tree, examples, generated previews and earlier
 releases before sharing a build. Removing a gallery card leaves those copies intact.
+
+## Review an owner batch
+
+Contributors still submit one model at a time. For a coordinated addition the repository
+owner can submit up to 20 new packages together from a same-repository branch named
+`models/batch-*`. The trusted reviewer verifies the PR author and repository in the GitHub
+event. Batches cannot change existing models, code, decisions or gallery art.
+
+Open the index in **model-review**. Check every entry's views, sources and rights.
+The checks cover all models, including duplicates within the batch. Remove any
+questionable package from the proposed batch before merging and check the new run.
+Keep decisions in a separate PR against the accepted models. Get independent approval.
+For a stack, review the tooling first and target `community` again after each parent lands.
+
+To reproduce this check locally, point a trusted checkout at the batch commit whose
+first parent is the base. The local switch has no effect in GitHub Actions.
+
+```sh
+REVIEW_LOCAL_BATCH=1 node tools/review.mjs --candidate /path/to/batch
+REVIEW_LOCAL_BATCH=1 node tools/report.mjs --candidate /path/to/batch
+```
 
 ## Record a rights decision
 

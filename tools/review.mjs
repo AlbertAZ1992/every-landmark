@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
-import { existsSync, lstatSync, readdirSync, realpathSync } from "node:fs";
+import { existsSync, lstatSync, readdirSync, readFileSync, realpathSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { screening } from "#rights";
 import { record, regular, sizes, verifyRecipe } from "#skill-submission";
@@ -77,7 +77,7 @@ export function compareRevisions(before, after, expected) {
   assert.equal(row.license, prior.license, "License changes need separate review");
 }
 
-export function scope(paths) {
+function folders(paths) {
   const ids = new Set();
   for (const path of paths) {
     const [root, id, file, ...more] = path.split("/");
@@ -87,11 +87,52 @@ export function scope(paths) {
     );
     ids.add(id);
   }
-  assert.equal(ids.size, 1, "Change one model per pull request");
-  return ids.values().next().value;
+  return [...ids].sort();
 }
 
-function checkDiff(root) {
+export function scope(paths) {
+  const ids = folders(paths);
+  assert.equal(ids.length, 1, "Change one model per pull request");
+  return ids[0];
+}
+
+export function ownerBatch({ repository, pull_request: pr }) {
+  if (repository?.full_name !== "AlbertAZ1992/every-landmark") return false;
+  return (
+    pr?.head?.repo?.full_name === repository.full_name &&
+    pr.user?.id === repository.owner?.id &&
+    !!repository.owner?.id &&
+    pr.head.ref.startsWith("models/batch-")
+  );
+}
+
+function isBatch(candidate) {
+  const { GITHUB_EVENT_NAME, GITHUB_EVENT_PATH } = process.env;
+  if (!process.env.GITHUB_ACTIONS && process.env.REVIEW_LOCAL_BATCH === "1") return true;
+  const { GITHUB_JOB, GITHUB_WORKSPACE } = process.env;
+  if (GITHUB_JOB !== "package" || !GITHUB_WORKSPACE) return false;
+  if (resolve(candidate) !== resolve(GITHUB_WORKSPACE, "candidate")) return false;
+  if (GITHUB_EVENT_NAME !== "pull_request" || !GITHUB_EVENT_PATH) return false;
+  return ownerBatch(JSON.parse(readFileSync(GITHUB_EVENT_PATH, "utf8")));
+}
+
+export function modelScope(files, batch) {
+  if (!batch) return [scope(files)];
+  const ids = folders(files);
+  assert(ids.length > 0 && ids.length <= 20, "Submit 1 to 20 new models per batch");
+  return ids;
+}
+
+export function checkAdditions(before, after, ids) {
+  const old = new Map(before.map((row) => [row.id, row.digest]));
+  const now = new Map(after.map((row) => [row.id, row.digest]));
+  for (const [id, hash] of old) assert.equal(now.get(id), hash, "Batch changed " + id);
+  const added = after.filter((row) => !old.has(row.id));
+  assert.deepEqual(added.map((row) => row.id).sort(), ids, "Batch must only add models");
+  for (const row of added) compareRevisions([], [row], row.id);
+}
+
+function checkDiff(root, batch) {
   const args = [
     "-C",
     root,
@@ -105,21 +146,23 @@ function checkDiff(root) {
     "HEAD",
   ];
   const files = execFileSync("git", args, { encoding: "utf8" }).split("\0").filter(Boolean);
-  return scope(files);
+  return modelScope(files, batch);
 }
 
 export function review(root, candidate) {
-  const id = candidate ? checkDiff(candidate) : undefined;
+  const batch = candidate && isBatch(candidate);
+  const ids = candidate ? checkDiff(candidate, batch) : [];
   const rows = readModels(candidate ?? root);
-  if (candidate) compareRevisions(readModels(root), rows, id);
+  if (batch) checkAdditions(readModels(root), rows, ids);
+  else if (candidate) compareRevisions(readModels(root), rows, ids[0]);
   const rights = screening(rows, root);
   const warnings = audit(rows);
   for (const item of rights) {
-    if (id && item.id !== id) continue;
+    if (candidate && !ids.includes(item.id)) continue;
     if (candidate) assert(item.declaration, "New models and revisions require rights.json");
     item.replay = verifyRecipe(join(candidate ?? root, "models", item.id));
   }
-  return { checked: rows.length, warnings, id, rights };
+  return { checked: rows.length, warnings, id: ids[0], ids, rights };
 }
 
 const script = process.argv[1];
@@ -133,9 +176,9 @@ if (script && existsSync(script) && import.meta.filename === realpathSync(script
     const report = review(process.cwd(), target ? resolve(process.argv[3]) : undefined);
     console.log("Community packages checked:", report.checked);
     for (const warning of report.warnings) console.log("Manual review:", warning);
-    if (report.id) {
-      const changed = report.rights.find((row) => row.id === report.id);
-      console.log("Rights review:", changed.access, changed.reason);
+    for (const id of report.ids) {
+      const changed = report.rights.find((row) => row.id === id);
+      console.log("Rights review:", changed.access, id, changed.reason);
       console.log(changed.replay);
     }
     console.log("A maintainer must still check the shape, permissions, sources and attribution.");
