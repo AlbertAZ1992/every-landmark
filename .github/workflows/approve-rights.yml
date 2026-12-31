@@ -1,0 +1,227 @@
+name: Approve pending rights
+on:
+  workflow_dispatch:
+    inputs:
+      models:
+        description: 'Model IDs to approve (comma-separated, leave blank for all pending merged models)'
+        type: string
+        required: false
+        default: ''
+      basis:
+        description: 'Optional custom rights basis (leave blank to derive from each model rights.json)'
+        type: string
+        required: false
+        default: ''
+      credit:
+        description: 'Optional custom credit line (leave blank to use Model © YEAR author (LICENSE))'
+        type: string
+        required: false
+        default: ''
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: approve-rights
+  cancel-in-progress: false
+
+jobs:
+  approve:
+    if: >-
+      github.repository == 'AlbertAZ1992/every-landmark' &&
+      github.actor == 'AlbertAZ1992' &&
+      (
+        github.event_name == 'workflow_dispatch' ||
+        (
+          github.event_name == 'issue_comment' &&
+          github.event.issue.pull_request != null &&
+          github.event.comment.author_association == 'OWNER' &&
+          (
+            github.event.comment.body == '/approve' ||
+            startsWith(github.event.comment.body, '/approve ')
+          )
+        )
+      )
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      issues: write
+      pull-requests: read
+    steps:
+      - name: Check out default branch (trusted merged files only)
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: community
+          token: ${{ github.token }}
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: 22
+          package-manager-cache: false
+
+      - name: Resolve target models and approval notes
+        id: resolve
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT_NAME: ${{ github.event_name }}
+          PR_NUMBER: ${{ github.event.issue.number }}
+          COMMENT_BODY: ${{ github.event.comment.body }}
+          INPUT_MODELS: ${{ inputs.models }}
+          INPUT_BASIS: ${{ inputs.basis }}
+          INPUT_CREDIT: ${{ inputs.credit }}
+        run: |
+          set -euo pipefail
+          node --input-type=module - << 'JS'
+          import { execFileSync } from "node:child_process";
+          import { appendFileSync } from "node:fs";
+
+          const out = (k, v) => appendFileSync(process.env.GITHUB_OUTPUT, `${k}=${v}\n`);
+          const event = process.env.EVENT_NAME;
+
+          if (event === "workflow_dispatch") {
+            out("skip", "false");
+            out("models", (process.env.INPUT_MODELS || "").trim());
+            out("basis", (process.env.INPUT_BASIS || "").replace(/[\r\n]+/g, " ").trim());
+            out("credit", (process.env.INPUT_CREDIT || "").replace(/[\r\n]+/g, " ").trim());
+            out("label", "batch workflow");
+            process.exit(0);
+          }
+
+          const prNumber = process.env.PR_NUMBER;
+          const pr = JSON.parse(
+            execFileSync("gh", ["api", `repos/${process.env.GITHUB_REPOSITORY}/pulls/${prNumber}`], {
+              encoding: "utf8",
+            }),
+          );
+          if (!pr.merged) {
+            execFileSync("gh", [
+              "issue",
+              "comment",
+              prNumber,
+              "--body",
+              "Merge this pull request into `community` first, then comment `/approve` again to record rights and update the gallery.",
+            ]);
+            out("skip", "true");
+            process.exit(0);
+          }
+
+          const files = JSON.parse(
+            execFileSync(
+              "gh",
+              ["api", "--paginate", `repos/${process.env.GITHUB_REPOSITORY}/pulls/${prNumber}/files`],
+              { encoding: "utf8" },
+            ),
+          );
+          const ids = [
+            ...new Set(
+              files
+                .map((f) => /^models\/([a-z0-9-]+)\//.exec(f.filename)?.[1])
+                .filter(Boolean),
+            ),
+          ].sort();
+
+          if (!ids.length) {
+            execFileSync("gh", [
+              "issue",
+              "comment",
+              prNumber,
+              "--body",
+              "No `models/<id>/` files were found in this pull request.",
+            ]);
+            out("skip", "true");
+            process.exit(0);
+          }
+
+          const rawBody = (process.env.COMMENT_BODY || "").trim();
+          const rest = rawBody.slice("/approve".length).replace(/[\r\n]+/g, " ").trim();
+          out("skip", "false");
+          out("models", ids.join(","));
+          out("basis", rest);
+          out("credit", "");
+          out("label", `PR #${prNumber}`);
+          JS
+
+      - name: Install dependencies
+        if: steps.resolve.outputs.skip != 'true'
+        run: |
+          set -euo pipefail
+          corepack enable
+          pnpm install --frozen-lockfile --ignore-scripts
+
+      - name: Record rights, render posters and sync gallery + README
+        if: steps.resolve.outputs.skip != 'true'
+        id: approve
+        env:
+          TARGET_MODELS: ${{ steps.resolve.outputs.models }}
+          CUSTOM_BASIS: ${{ steps.resolve.outputs.basis }}
+          CUSTOM_CREDIT: ${{ steps.resolve.outputs.credit }}
+          ACTOR: ${{ github.actor }}
+          LABEL: ${{ steps.resolve.outputs.label }}
+        run: |
+          set -euo pipefail
+          args=(tools/rights-approve.mjs --auto --reviewer "$ACTOR (GitHub Actions $LABEL)")
+          if [[ -n "$TARGET_MODELS" ]]; then
+            args+=(--models "$TARGET_MODELS")
+          fi
+          if [[ -n "$CUSTOM_BASIS" ]]; then
+            args+=(--basis "$CUSTOM_BASIS")
+          fi
+          if [[ -n "$CUSTOM_CREDIT" ]]; then
+            args+=(--credit "$CUSTOM_CREDIT")
+          fi
+          node "${args[@]}"
+
+          if git diff --quiet && [[ -z "$(git status --porcelain)" ]]; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Verify lint, types, collection sync, build and tests
+        if: steps.resolve.outputs.skip != 'true' && steps.approve.outputs.changed == 'true'
+        run: |
+          set -euo pipefail
+          pnpm review
+          pnpm rights --check
+          pnpm sync:collection --check
+          pnpm lint
+          pnpm typecheck
+          pnpm build
+          pnpm test
+
+      - name: Commit and push updated rights ledger, posters and docs
+        if: steps.resolve.outputs.skip != 'true' && steps.approve.outputs.changed == 'true'
+        id: push
+        env:
+          LABEL: ${{ steps.resolve.outputs.label }}
+          TARGET_MODELS: ${{ steps.resolve.outputs.models }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rights/evidence.json rights/decisions.json docs/collection/ docs/gallery.md README.md
+          scope="${TARGET_MODELS:-pending landmarks}"
+          git commit -m "Approve rights and sync gallery for ${scope} (${LABEL})"
+          git push origin HEAD:community
+          sha=$(git rev-parse --short HEAD)
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+
+      - name: Reply on pull request
+        if: github.event_name == 'issue_comment' && steps.resolve.outputs.skip != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.issue.number }}
+          CHANGED: ${{ steps.approve.outputs.changed }}
+          SHA: ${{ steps.push.outputs.sha }}
+          TARGET_MODELS: ${{ steps.resolve.outputs.models }}
+        run: |
+          set -euo pipefail
+          if [[ "$CHANGED" == "true" ]]; then
+            gh issue comment "$PR_NUMBER" --body "Rights approved and gallery/posters synced on \`community\` (\`$SHA\`) for \`$TARGET_MODELS\`. Ready for the next \`Publish the library\` release."
+          else
+            gh issue comment "$PR_NUMBER" --body "Rights and gallery for \`$TARGET_MODELS\` are already up to date on \`community\`."
+          fi

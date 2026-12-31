@@ -1,0 +1,11 @@
+{
+  "origin": "An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library.",
+  "reuse": "No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+  "subject": "Bartholdi’s statue and Hunt’s pedestal, dedicated in 1886. The tablet carries no inscription. The flame is a simplified shape and does not copy the 1986 torch in detail. No museum buildings.",
+  "sources": [
+    "https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm",
+    "https://whc.unesco.org/en/list/307/",
+    "https://www.copyright.gov/circs/circ15a.pdf"
+  ],
+  "requested": "download"
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "statue-of-liberty",
+  "revision": 1,
+  "kind": "study",
+  "city": "New York",
+  "country": "United States",
+  "view": [
+    0.45,
+    0.2
+  ],
+  "authors": [
+    "hpppxl"
+  ],
+  "license": "MIT"
+}

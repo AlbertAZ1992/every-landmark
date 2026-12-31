@@ -97,6 +97,22 @@ for the license, creator credits and sources.
 | San Francisco | New York | Ottawa | Boston |
 | [Near](../models/golden-gate/near.glb) · [Far](../models/golden-gate/far.glb) | [Near](../models/woolworth/near.glb) · [Far](../models/woolworth/far.glb) | [Near](../models/peace-tower/near.glb) · [Far](../models/peace-tower/far.glb) | [Near](../models/old-state-house/near.glb) · [Far](../models/old-state-house/far.glb) |
 
+## World wonders
+
+| [Taj Mahal](../models/taj-mahal/) | [Angkor Wat](../models/angkor-wat/) | [The Treasury at Petra](../models/petra-treasury/) | [Hagia Sophia](../models/hagia-sophia/) |
+| :---: | :---: | :---: | :---: |
+| [![Taj Mahal](collection/taj-mahal.webp)](../models/taj-mahal/) | [![Angkor Wat](collection/angkor-wat.webp)](../models/angkor-wat/) | [![The Treasury at Petra](collection/petra-treasury.webp)](../models/petra-treasury/) | [![Hagia Sophia](collection/hagia-sophia.webp)](../models/hagia-sophia/) |
+| Agra | Siem Reap | Wadi Musa | Istanbul |
+| [Near](../models/taj-mahal/near.glb) · [Far](../models/taj-mahal/far.glb) | [Near](../models/angkor-wat/near.glb) · [Far](../models/angkor-wat/far.glb) | [Near](../models/petra-treasury/near.glb) · [Far](../models/petra-treasury/far.glb) | [Near](../models/hagia-sophia/near.glb) · [Far](../models/hagia-sophia/far.glb) |
+
+## Iconic monuments
+
+| [Statue of Liberty](../models/statue-of-liberty/) | [Saint Basil’s Cathedral](../models/st-basils-cathedral/) | [Stonehenge](../models/stonehenge/) |
+| :---: | :---: | :---: |
+| [![Statue of Liberty](collection/statue-of-liberty.webp)](../models/statue-of-liberty/) | [![Saint Basil’s Cathedral](collection/st-basils-cathedral.webp)](../models/st-basils-cathedral/) | [![Stonehenge](collection/stonehenge.webp)](../models/stonehenge/) |
+| New York | Moscow | Amesbury |
+| [Near](../models/statue-of-liberty/near.glb) · [Far](../models/statue-of-liberty/far.glb) | [Near](../models/st-basils-cathedral/near.glb) · [Far](../models/st-basils-cathedral/far.glb) | [Near](../models/stonehenge/near.glb) · [Far](../models/stonehenge/far.glb) |
+
 ## Working with a model
 
 Use metres and keep the Y axis pointing up. Both meshes share an origin, so you can

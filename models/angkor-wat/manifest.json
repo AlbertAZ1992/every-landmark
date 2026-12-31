@@ -1,0 +1,56 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Angkor Wat",
+  "height": 65.0,
+  "signature": "Five lotus-bud towers on stepped terraces inside concentric rectangular galleries.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Angkor_Wat",
+    "https://whc.unesco.org/en/list/668/"
+  ],
+  "estimates": [
+    "The central tower height of 65 m and the outer gallery of roughly 187 by 215 m follow published figures.",
+    "Porches add to the overall plan size. Minor courts, libraries and stairs are simplified.",
+    "The moat, causeway and outer wall are omitted.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24000,
+      "bytes": 1277516,
+      "sha256": "999546dd2aba1b25bd2136150c85b6b41d919cf9c00a24d80c40f01d08a5c1c5",
+      "min": [
+        -101.47000122070312,
+        4.440892098500626e-16,
+        -110.91000366210938
+      ],
+      "max": [
+        105.47000122070312,
+        65.0,
+        122.11000061035156
+      ]
+    },
+    "far": {
+      "triangles": 5500,
+      "bytes": 293140,
+      "sha256": "79bb49c2b93b62e28bf4f8c7589ce0f283eabe5f6b15c7933fed5867920eecc1",
+      "min": [
+        -100.75499725341797,
+        0.0,
+        -110.08999633789062
+      ],
+      "max": [
+        104.75499725341797,
+        65.0,
+        121.29000091552734
+      ]
+    }
+  }
+}

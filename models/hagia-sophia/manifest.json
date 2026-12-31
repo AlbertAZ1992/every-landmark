@@ -1,0 +1,55 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Hagia Sophia",
+  "height": 60.0,
+  "signature": "A broad shallow dome between two half domes, held by massive buttresses and framed by four minarets.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hagia_Sophia",
+    "https://whc.unesco.org/en/list/356/"
+  ],
+  "estimates": [
+    "The dome top at about 56 m follows the published 55 to 56 m. The minarets are set to 60 m by estimate.",
+    "Window groups, buttress profiles and annexes are simplified.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24000,
+      "bytes": 1352420,
+      "sha256": "cb076cb20f91d278cb6214e31216d230d30a0a1f4a88dd4f3959f37383fd33a9",
+      "min": [
+        -43.529998779296875,
+        0.0,
+        -56.72999954223633
+      ],
+      "max": [
+        47.73500061035156,
+        60.0,
+        60.8650016784668
+      ]
+    },
+    "far": {
+      "triangles": 5500,
+      "bytes": 303484,
+      "sha256": "5d12410ab6e7763b001b6ede3967c4f825be68e76dcce3a7b1b2e516f33e1651",
+      "min": [
+        -43.33000183105469,
+        0.0,
+        -56.529998779296875
+      ],
+      "max": [
+        47.5,
+        60.0,
+        57.935001373291016
+      ]
+    }
+  }
+}

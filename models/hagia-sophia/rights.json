@@ -1,0 +1,11 @@
+{
+  "origin": "An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library.",
+  "reuse": "No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+  "subject": "The church of 537 by Anthemius and Isidore, with minarets of the 15th and 16th centuries. The exterior only, without mosaics, calligraphy or the surrounding tombs in detail.",
+  "sources": [
+    "https://whc.unesco.org/en/list/356/",
+    "https://en.wikipedia.org/wiki/Hagia_Sophia",
+    "https://telifhaklari.ktb.gov.tr/TR-332373/telif-hakki-kac-yil-sureyle-korunur.html"
+  ],
+  "requested": "download"
+}
