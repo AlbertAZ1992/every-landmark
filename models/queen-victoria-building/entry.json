@@ -1,0 +1,19 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "queen-victoria-building",
+  "revision": 1,
+  "kind": "study",
+  "city": "Sydney",
+  "country": "Australia",
+  "view": [
+    0.66,
+    0.33
+  ],
+  "authors": [
+    "EveryLandmark contributors"
+  ],
+  "license": "MIT",
+  "keys": [
+    "wikidata:Q54518"
+  ]
+}

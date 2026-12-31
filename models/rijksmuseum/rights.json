@@ -1,0 +1,12 @@
+{
+  "origin": "EveryLandmark contributors created this AI-assisted study of Rijksmuseum Main Building from original procedural shapes.",
+  "reuse": "The MIT license covers the contributed recipe and generated geometry. No reference imagery, third-party meshes or textures are embedded. No rights in names or marks are granted.",
+  "subject": "The museum dates the Cuypers building to 1885. Cuypers died in 1921, outside the EU life plus 70 term. Excludes the recent atrium, restored murals, art collection, signage and museum logo.",
+  "sources": [
+    "https://www.rijksmuseum.nl/en/about-us/what-we-do/history",
+    "https://en.wikipedia.org/wiki/Rijksmuseum",
+    "https://en.wikipedia.org/wiki/Pierre_Cuypers",
+    "https://eur-lex.europa.eu/eli/dir/2006/116/oj/eng"
+  ],
+  "requested": "download"
+}

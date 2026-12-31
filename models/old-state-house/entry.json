@@ -1,0 +1,19 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "old-state-house",
+  "revision": 1,
+  "kind": "study",
+  "city": "Boston",
+  "country": "United States",
+  "view": [
+    0.9,
+    0.25
+  ],
+  "authors": [
+    "EveryLandmark contributors"
+  ],
+  "license": "MIT",
+  "keys": [
+    "wikidata:Q1320533"
+  ]
+}

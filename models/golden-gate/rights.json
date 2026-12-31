@@ -1,0 +1,11 @@
+{
+  "origin": "EveryLandmark contributors created this AI-assisted study of Golden Gate Bridge from original procedural shapes.",
+  "reuse": "The MIT license covers the contributed recipe and generated geometry. No reference imagery, third-party meshes or textures are embedded. No rights in names or marks are granted.",
+  "subject": "The district dates this span to 1937. US Copyright Office Circular 41 excludes bridges from architectural works protection. Original structural simplification only. No plans, toll signage, district seal, promotional identity or lighting scheme.",
+  "sources": [
+    "https://www.goldengate.org/bridge/history-research/statistics-data/design-construction-stats/",
+    "https://en.wikipedia.org/wiki/Golden_Gate_Bridge",
+    "https://www.copyright.gov/circs/circ41.pdf"
+  ],
+  "requested": "download"
+}

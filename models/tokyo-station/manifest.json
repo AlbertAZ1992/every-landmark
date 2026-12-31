@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Tokyo Station Marunouchi Building",
+  "height": 35,
+  "signature": "A long red brick frontage with pale stone bands, twin octagonal domes and a central pediment.",
+  "sources": [
+    "https://www.tokyostationcity.com/en/learning/",
+    "https://en.wikipedia.org/wiki/Tokyo_Station"
+  ],
+  "estimates": [
+    "Estimated height and deliberately compacted wings emphasize the historic end domes. The station complex is excluded.",
+    "Original low-poly study. Colors and small details are approximate."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 23404,
+      "bytes": 1692072,
+      "sha256": "fb6985cae7671a0231e888bde639a04a1f6ad8300801c88f3f4f043a57c4a366",
+      "min": [
+        -126.84031677246094,
+        0,
+        -15.602350234985352
+      ],
+      "max": [
+        126.84031677246094,
+        35,
+        15.602350234985352
+      ]
+    },
+    "far": {
+      "triangles": 7004,
+      "bytes": 510624,
+      "sha256": "6f3cbad4e38ec929eceba71eb59b58ff630e7df016bafd4bc47e9ffcd105d960",
+      "min": [
+        -126.84031677246094,
+        0,
+        -15.602350234985352
+      ],
+      "max": [
+        126.84031677246094,
+        35,
+        15.602350234985352
+      ]
+    }
+  }
+}

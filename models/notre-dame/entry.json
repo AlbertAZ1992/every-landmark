@@ -1,0 +1,19 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "notre-dame",
+  "revision": 1,
+  "kind": "study",
+  "city": "Paris",
+  "country": "France",
+  "view": [
+    0.82,
+    0.31
+  ],
+  "authors": [
+    "EveryLandmark contributors"
+  ],
+  "license": "MIT",
+  "keys": [
+    "wikidata:Q2981"
+  ]
+}

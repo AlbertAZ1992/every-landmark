@@ -1,0 +1,19 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "tokyo-station",
+  "revision": 1,
+  "kind": "study",
+  "city": "Tokyo",
+  "country": "Japan",
+  "view": [
+    0.68,
+    0.34
+  ],
+  "authors": [
+    "EveryLandmark contributors"
+  ],
+  "license": "MIT",
+  "keys": [
+    "wikidata:Q283196"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "sultan-abdul-samad",
+  "revision": 1,
+  "kind": "study",
+  "city": "Kuala Lumpur",
+  "country": "Malaysia",
+  "view": [
+    0.45,
+    0.29
+  ],
+  "authors": [
+    "EveryLandmark contributors"
+  ],
+  "license": "MIT",
+  "keys": [
+    "wikidata:Q615958"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "round-tower",
+  "revision": 1,
+  "kind": "study",
+  "city": "Copenhagen",
+  "country": "Denmark",
+  "view": [
+    0.39,
+    0.25
+  ],
+  "authors": [
+    "EveryLandmark contributors"
+  ],
+  "license": "MIT",
+  "keys": [
+    "wikidata:Q1140534"
+  ]
+}

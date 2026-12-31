@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Old Town Bridge Tower",
+  "height": 47,
+  "signature": "A stone gate with a pointed arch, tall hipped slate roof, narrow dormers and four corner pinnacles.",
+  "sources": [
+    "https://prague.eu/en/objevujte/old-town-bridge-tower-staromestska-mostecka-vez/",
+    "https://en.wikipedia.org/wiki/Old_Town_Bridge_Tower"
+  ],
+  "estimates": [
+    "Height and the construction date are approximate. The gate passage and dormer profiles are stylized.",
+    "Original low-poly study. Colors and small details are approximate."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 3804,
+      "bytes": 278932,
+      "sha256": "d16d5b7a49eb278c2e9cd9fb13883f71e27c53a4aa0d07886e0f974ba58fe292",
+      "min": [
+        -8.607999801635742,
+        0,
+        -6.3480000495910645
+      ],
+      "max": [
+        8.607999801635742,
+        47,
+        6.3480000495910645
+      ]
+    },
+    "far": {
+      "triangles": 1832,
+      "bytes": 136304,
+      "sha256": "77b340abcd8780ae155363c2388f1c622facde96f0ea222a2893573271fc27c0",
+      "min": [
+        -8.566399574279785,
+        0,
+        -6.306399822235107
+      ],
+      "max": [
+        8.566399574279785,
+        47,
+        6.306399822235107
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Rijksmuseum Main Building",
+  "height": 47,
+  "signature": "Gabled brick wings, slate corner pavilions and tall twin turrets framing an open central passage.",
+  "sources": [
+    "https://www.rijksmuseum.nl/en/about-us/what-we-do/history",
+    "https://en.wikipedia.org/wiki/Rijksmuseum"
+  ],
+  "estimates": [
+    "Height and wing lengths are estimates. The courtyards and repeated bays are compressed.",
+    "Original low-poly study. Colors and small details are approximate."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 13192,
+      "bytes": 955984,
+      "sha256": "93d559366a046b78ab40ce522f1cc9fdccf34b2ba1acbfad63a6965947dad993",
+      "min": [
+        -68.32543182373047,
+        0,
+        -22
+      ],
+      "max": [
+        68.32543182373047,
+        47,
+        22
+      ]
+    },
+    "far": {
+      "triangles": 7256,
+      "bytes": 528584,
+      "sha256": "f04f83d4aa00f0724fa6e62cb07edd3f470c24567a0ed4c134f54e0a163a72c7",
+      "min": [
+        -68.32543182373047,
+        0,
+        -22
+      ],
+      "max": [
+        68.32543182373047,
+        47,
+        22
+      ]
+    }
+  }
+}

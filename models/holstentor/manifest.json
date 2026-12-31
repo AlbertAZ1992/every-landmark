@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Holstentor",
+  "height": 30,
+  "signature": "Twin brick cylinders with steep copper cones flanking a recessed gate and a stepped gable.",
+  "sources": [
+    "https://museum-holstentor.de/about-holstentor",
+    "https://en.wikipedia.org/wiki/Holstentor"
+  ],
+  "estimates": [
+    "The two drums are upright. Height, slit count, parapet steps and cone angle are estimated.",
+    "Original low-poly study. Colors and small details are approximate."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 8412,
+      "bytes": 612548,
+      "sha256": "3d1f9b388c23dd8ac55e27d72d65bfe5b802482ba2d525c64368f7ba4fb1d38c",
+      "min": [
+        -14.885000228881836,
+        0,
+        -6.335000038146973
+      ],
+      "max": [
+        14.885000228881836,
+        30,
+        6.335000038146973
+      ]
+    },
+    "far": {
+      "triangles": 3404,
+      "bytes": 250124,
+      "sha256": "dc2b8a03912e720cede2babd6398697bdd513cf27e353bc58dc3c57a0ef43f44",
+      "min": [
+        -14.885000228881836,
+        0,
+        -6.335000038146973
+      ],
+      "max": [
+        14.885000228881836,
+        30,
+        6.335000038146973
+      ]
+    }
+  }
+}

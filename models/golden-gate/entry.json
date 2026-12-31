@@ -1,0 +1,19 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "golden-gate",
+  "revision": 1,
+  "kind": "study",
+  "city": "San Francisco",
+  "country": "United States",
+  "view": [
+    1.06,
+    0.14
+  ],
+  "authors": [
+    "EveryLandmark contributors"
+  ],
+  "license": "MIT",
+  "keys": [
+    "wikidata:Q44440"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Queen Victoria Building",
+  "height": 58,
+  "signature": "An elongated sandstone arcade, a large ribbed central dome, corner cupolas and round arches.",
+  "sources": [
+    "https://news.cityofsydney.nsw.gov.au/articles/celebrating-120-years-of-the-queen-victoria-building",
+    "https://en.wikipedia.org/wiki/Queen_Victoria_Building"
+  ],
+  "estimates": [
+    "Height is approximate. The arcade count and end bays are reduced. Dome and skylight profiles are stylized.",
+    "Original low-poly study. Colors and small details are approximate."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 43224,
+      "bytes": 3118344,
+      "sha256": "0a106718584624b1e2c0dcb5bd87150acad389426960559b5bb5da9d181de927",
+      "min": [
+        -94.50499725341797,
+        0,
+        -17.31920051574707
+      ],
+      "max": [
+        94.50499725341797,
+        58,
+        17.31920051574707
+      ]
+    },
+    "far": {
+      "triangles": 13432,
+      "bytes": 973204,
+      "sha256": "56d6c75790d0b19867189be11d821eddf055431802d8bb268819c9a2a0c90be1",
+      "min": [
+        -94.50499725341797,
+        0,
+        -17.31920051574707
+      ],
+      "max": [
+        94.50499725341797,
+        58,
+        17.31920051574707
+      ]
+    }
+  }
+}

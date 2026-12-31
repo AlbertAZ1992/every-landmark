@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Golden Gate Bridge",
+  "height": 227.4,
+  "signature": "Two orange stepped portals, a suspended truss deck, sagging main cables and steel hanger pairs.",
+  "sources": [
+    "https://www.goldengate.org/bridge/history-research/statistics-data/design-construction-stats/",
+    "https://en.wikipedia.org/wiki/Golden_Gate_Bridge"
+  ],
+  "estimates": [
+    "The main span is 1,280 m. The side spans end at anchors. Cable thickness, deck width and hanger spacing are exaggerated for map scale.",
+    "Original low-poly study. Colors and small details are approximate."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 14704,
+      "bytes": 1061664,
+      "sha256": "7315e3da02d3c49300f9b5ba01c07c9b6ce0dfbd0f9a9267178e4a2f1dfc0b79",
+      "min": [
+        -994.5,
+        0,
+        -52.5
+      ],
+      "max": [
+        994.5,
+        227.39999389648438,
+        52.5
+      ]
+    },
+    "far": {
+      "triangles": 5032,
+      "bytes": 365252,
+      "sha256": "c3b2dfcd338a6e272df7ad846a723aaeb9b685b64165fc8a095b7c61d3eefabe",
+      "min": [
+        -994.5,
+        0,
+        -52.5
+      ],
+      "max": [
+        994.5,
+        227.39999389648438,
+        52.5
+      ]
+    }
+  }
+}

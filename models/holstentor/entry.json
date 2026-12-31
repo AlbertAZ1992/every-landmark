@@ -1,0 +1,19 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "holstentor",
+  "revision": 1,
+  "kind": "study",
+  "city": "Lübeck",
+  "country": "Germany",
+  "view": [
+    0.45,
+    0.24
+  ],
+  "authors": [
+    "EveryLandmark contributors"
+  ],
+  "license": "MIT",
+  "keys": [
+    "wikidata:Q321229"
+  ]
+}

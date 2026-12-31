@@ -1,0 +1,53 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Forbidden City Corner Tower",
+  "height": 27.5,
+  "signature": "Crossing yellow tile roofs, vermilion galleries and a gilt top above a tapered corner of the city wall.",
+  "sources": [
+    "https://www.dpm.org.cn/explode/others/209609.html",
+    "https://en.wikipedia.org/wiki/Forbidden_City"
+  ],
+  "estimates": [
+    "An estimated architectural height includes a shortened wall segment. The intersecting ridges are simplified.",
+    "Original low-poly study. Colors and small details are approximate."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 21424,
+      "bytes": 1548208,
+      "sha256": "8221f38926ede5e283f841ce2791b2ac44b1242b1cf54198399acef4281e9ca2",
+      "min": [
+        -11.556978225708008,
+        0,
+        -11.556978225708008
+      ],
+      "max": [
+        11.556978225708008,
+        27.5,
+        11.556978225708008
+      ]
+    },
+    "far": {
+      "triangles": 4632,
+      "bytes": 338536,
+      "sha256": "1267759a0db17d11e304b2cb313a4ece4561eb36bec80ab80c4c76fe5469f941",
+      "min": [
+        -11.484999656677246,
+        0,
+        -11.484999656677246
+      ],
+      "max": [
+        11.484999656677246,
+        27.5,
+        11.484999656677246
+      ]
+    }
+  }
+}

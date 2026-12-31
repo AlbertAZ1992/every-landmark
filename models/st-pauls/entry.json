@@ -1,0 +1,19 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "st-pauls",
+  "revision": 1,
+  "kind": "study",
+  "city": "London",
+  "country": "United Kingdom",
+  "view": [
+    0.82,
+    0.27
+  ],
+  "authors": [
+    "EveryLandmark contributors"
+  ],
+  "license": "MIT",
+  "keys": [
+    "wikidata:Q173882"
+  ]
+}

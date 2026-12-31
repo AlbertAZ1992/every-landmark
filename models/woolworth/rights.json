@@ -1,0 +1,12 @@
+{
+  "origin": "EveryLandmark contributors created this AI-assisted study of Woolworth Building from original procedural shapes.",
+  "reuse": "The MIT license covers the contributed recipe and generated geometry. No reference imagery, third-party meshes or textures are embedded. No rights in names or marks are granted.",
+  "subject": "The city designation report documents Gilbert’s 1913 office building. Its construction predates the US architectural works cutoff in Circular 41. No facade sculptures, corporate lettering, trade dress claims, later signs or interiors.",
+  "sources": [
+    "https://s-media.nyc.gov/agencies/lpc/lp/1273.pdf#page=1",
+    "https://en.wikipedia.org/wiki/Woolworth_Building",
+    "https://en.wikipedia.org/wiki/Cass_Gilbert",
+    "https://www.copyright.gov/circs/circ41.pdf"
+  ],
+  "requested": "download"
+}
