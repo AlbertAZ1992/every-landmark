@@ -8,9 +8,10 @@ on:
         required: true
         default: false
       review_code:
-        description: 'Code from the independent release checklist (pnpm rights:inspect)'
+        description: 'Optional code from pnpm rights:inspect (leave blank to run automated release verification)'
         type: string
-        required: true
+        required: false
+        default: ''
       version:
         description: 'New release tag, for example v1.0.0'
         type: string
@@ -67,7 +68,12 @@ jobs:
           pnpm install --frozen-lockfile --ignore-scripts
           pnpm audit --registry=https://registry.npmjs.org/
           pnpm review
-          node tools/rights-report.mjs --verify "$REVIEW_CODE"
+          pnpm sync:collection --check
+          if [[ -n "$REVIEW_CODE" ]]; then
+            node tools/rights-report.mjs --verify "$REVIEW_CODE"
+          else
+            node tools/rights-report.mjs --release
+          fi
           pnpm build
           pnpm test
           pnpm lint

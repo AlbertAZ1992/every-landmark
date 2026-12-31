@@ -5,7 +5,7 @@ import { expect, test } from "vitest";
 import { renderDoc } from "#documents";
 import { screening } from "#rights";
 import { readModels } from "#review";
-import { approveRights, pendingDraft } from "#rights-approve";
+import { approveRights, autoApprovePending, pendingDraft } from "#rights-approve";
 import { regionFor, renderGallery, syncCollection, updateReadme } from "#sync-collection";
 import { prepareRelease } from "../tools/release.mjs";
 
@@ -112,3 +112,45 @@ test("prepareRelease validates version and computes a verified 64-char review co
   expect(ready.code).toMatch(/^[a-f0-9]{64}$/);
   expect(ready.models).toBeGreaterThanOrEqual(49);
 }, 25000);
+
+test("autoApprovePending derives rights ledger entries from submitted rights.json with zero manual JSON", async () => {
+  const dir = makeTempRepo();
+  try {
+    for (const file of ["evidence.json", "decisions.json"]) {
+      const path = join(dir, "rights", file);
+      const data = JSON.parse(readFileSync(path, "utf8"));
+      delete data["taj-mahal"];
+      writeFileSync(path, JSON.stringify(data, null, 2) + "\n");
+    }
+
+    const res = await autoApprovePending(dir, {
+      models: ["taj-mahal"],
+      reviewer: "AlbertAZ1992 (GitHub Actions PR #7)",
+      reviewed: "2026-12-31",
+    });
+    expect(res.approved).toEqual(["taj-mahal"]);
+    expect(res.remainingHold).toEqual([]);
+
+    const rows = screening(readModels(dir), dir);
+    const taj = rows.find((r) => r.id === "taj-mahal");
+    expect(taj?.access).toBe("download");
+    expect(taj?.approval?.basis).toContain("1648");
+    expect(taj?.approval?.credit).toContain("hpppxl (MIT)");
+
+    const check = await syncCollection(dir, { check: true });
+    expect(check.drift).toEqual([]);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test("approve-rights workflow is owner-only, checks out community, and pins all actions", () => {
+  const yml = readFileSync(".github/workflows/approve-rights.yml", "utf8");
+  expect(yml).toContain("github.actor == 'AlbertAZ1992'");
+  expect(yml).toContain("github.event.comment.author_association == 'OWNER'");
+  expect(yml).toContain("ref: community");
+  expect(yml).not.toContain("pull_request_target");
+  for (const [, action] of yml.matchAll(/uses: (\S+)/g)) {
+    expect(action).toMatch(/@[0-9a-f]{40}$/);
+  }
+});

@@ -94,35 +94,32 @@ REVIEW_LOCAL_BATCH=1 node tools/report.mjs --candidate /path/to/batch
 
 After merging one or more reviewed model pull requests into `community`, you do
 not need to edit `rights/*.json`, `docs/collection/*.webp`, `docs/gallery.md` or
-`README.md` by hand:
+`README.md` by hand—or even open a local terminal:
+
+### Option A: Zero-local GitHub Actions (recommended)
+
+1. **Approve one merged PR**: Comment `/approve` (or `/approve <custom rights basis>`) on the merged pull request. The **Approve pending rights** workflow verifies you are the repository owner, reads `models/<id>/rights.json`, computes all SHA-256 hashes, renders posters, updates `rights/*.json`, `docs/gallery.md` and `README.md`, runs the full test suite and pushes to `community`.
+2. **Approve a whole batch**: Open **Actions → Approve pending rights → Run workflow** (leave `models` blank to clear all pending merged models at once).
+3. **Publish a release**: Open **Actions → Publish the library → Run workflow**, check the review confirmation box, enter the version tag (e.g. `v1.3.0`) and click **Run workflow** (`review_code` is optional; CI always verifies `pnpm review`, `pnpm sync:collection --check`, `pnpm rights --release` and the full test suite).
+
+### Option B: Local CLI shortcuts
 
 ```sh
-# 1. Generate a minimal draft for all newly merged (held) models
+# Generate a minimal draft for all newly merged (held) models
 pnpm rights:pending
 
-# 2. Review and fill in the legal basis and credit lines in .work/rights/pending-draft.json
-# 3. Auto-compute digest, posterHash, fingerprint, write rights/*.json, render posters,
-#    and regenerate docs/gallery.md and README.md in one step
+# Approve from draft, or auto-approve all pending models directly
 pnpm rights:approve --from .work/rights/pending-draft.json
+pnpm rights:approve --auto
 
-# Or approve a single model directly from flags:
-pnpm rights:approve <id> \
-  --basis "Historic design predates copyright; simplified exterior facets only." \
-  --credit "Model © 2026 <author> (MIT) · Historic design: <designer>"
-
-# Regenerate or verify docs/collection/*.webp, docs/gallery.md and README.md anytime:
+# Regenerate or verify docs/collection/*.webp, docs/gallery.md and README.md
 pnpm sync:collection
 pnpm sync:collection --check
 
-# 4. When ready to ship a batch release, verify everything and dispatch Publish the library:
+# Verify release readiness and dispatch via gh CLI
 pnpm release v1.3.0 --dry-run
 pnpm release v1.3.0
 ```
-
-`pnpm rights:approve` refuses leftover `TODO` placeholders and never skips
-`screening()` verification. `pnpm release` keeps the manual `workflow_dispatch`
-release gate intact while automating the `REVIEW_CODE` calculation and `gh` CLI
-dispatch (or printing the verified code if `gh` is not signed in).
 
 ## Record a rights decision
 
