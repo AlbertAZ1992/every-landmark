@@ -1,0 +1,55 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Meridian Gate",
+  "height": 38.0,
+  "signature": "A U-shaped red fortress gate with five yellow-roofed pavilions reaching out on both sides.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Meridian_Gate",
+    "https://whc.unesco.org/en/list/439/"
+  ],
+  "estimates": [
+    "No published dimensions were used. The size of about 150 by 108 m and 38 m in height is estimated.",
+    "Bay counts, railings and roof figures are simplified.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24000,
+      "bytes": 1440720,
+      "sha256": "6c7c67fa0c3cd03b9500d1554db94665ab22f1f4f5e613de3619201967ebfea0",
+      "min": [
+        -74.8499984741211,
+        0.0,
+        -54.0
+      ],
+      "max": [
+        74.8499984741211,
+        38.0,
+        54.0
+      ]
+    },
+    "far": {
+      "triangles": 5500,
+      "bytes": 275004,
+      "sha256": "322ec7e71defd05b9f1dc6b18c15c520c1bf4c51f401ba5f5081f5168f6f500d",
+      "min": [
+        -74.8499984741211,
+        0.0,
+        -54.0
+      ],
+      "max": [
+        74.8499984741211,
+        38.0,
+        54.0
+      ]
+    }
+  }
+}
