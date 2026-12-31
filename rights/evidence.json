@@ -508,6 +508,28 @@
       "https://wwj.beijing.gov.cn/bjww/362760/362767/556574/556607/wwzpdbsyjbhxf/556998/index.html"
     ]
   },
+  "longhua-pagoda": {
+    "digest": "a427085b0be94e7d50d136b91a0299b1d02c551a65c8a85183ad99390b6e7b0e",
+    "qid": "Q19854145",
+    "checked": "2026-12-31",
+    "facts": {
+      "name": "Longhua Pagoda",
+      "inception": [],
+      "opened": [],
+      "countries": [
+        "Q148"
+      ],
+      "architects": []
+    },
+    "route": "download",
+    "note": "The Shanghai heritage account places the pagoda in the Song period. The city tourism record gives 40.64 m. Gallery depth, eave lift and the finial are interpreted.",
+    "source": "https://www.meet-in-shanghai.net/en/national-key-cultural-relics-protection-unit/longhua-pagoda-076179/",
+    "additional": [
+      "https://en.wikipedia.org/wiki/Longhua_Temple",
+      "https://english.shanghai.gov.cn/en-ScenicSpots/20240102/1e097ed191fe482fa383a4d6802130b6.html",
+      "https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html"
+    ]
+  },
   "old-point-loma": {
     "digest": "9bdaf9ff75b4b544181f11846e83546c770c22b3b5b57c88512ef9a336614f28",
     "checked": "2026-12-30",

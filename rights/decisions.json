@@ -254,6 +254,23 @@
     "redistribution": true,
     "editable": true
   },
+  "longhua-pagoda": {
+    "fingerprint": "5d7156fc5fb54a1be4ed16fa8cdde4da1d1ca430affcee412ff915b9c42dd9c4",
+    "posterHash": "d7c58c2d12d065c7730fac4c358c3b66a8f8810858030ab8ff823982741afb52",
+    "use": "download",
+    "reviewer": "Codex (AI, local project review at owner request)",
+    "reviewed": "2026-12-31",
+    "expires": "2027-12-31",
+    "basis": "The Shanghai heritage account places the pagoda in the Song period. China’s Article 23 economic terms elapsed for that historic form. The seven tiers follow the old typology, omitting recent restoration ornament.",
+    "source": "https://www.meet-in-shanghai.net/en/national-key-cultural-relics-protection-unit/longhua-pagoda-076179/",
+    "credit": "Model © 2026 EveryLandmark contributors (MIT) · Historic design: Song dynasty builders",
+    "subject": true,
+    "geometry": true,
+    "references": true,
+    "poster": true,
+    "redistribution": true,
+    "editable": true
+  },
   "old-point-loma": {
     "fingerprint": "91ea3893400a8379e1b64b33cdf5a8961c8f5e3c1dab8f8d16557e0c90e7b446",
     "posterHash": "c79474ad01ca7b95ab202746780bc7045b4304593f8dbbb4c949c25229b1a668",
