@@ -10,7 +10,7 @@
 
 [![Explore twelve rotating landmark models from Paris to Beijing](docs/landmarks.webp)](https://everylandmark.7mlstudio.com/#library)
 
-**[22 models](docs/gallery.md)**　·　**16 cities**　·　**44 GLBs**　·　**[MIT Skill](skills/everylandmark/LICENSE)**
+**[42 models](docs/gallery.md)**　·　**31 cities**　·　**84 GLBs**　·　**[MIT Skill](skills/everylandmark/LICENSE)**
 
 [Get the Skill ↓](https://github.com/AlbertAZ1992/every-landmark/releases/latest/download/everylandmark.zip)　·　[Download the collection ↓](https://github.com/AlbertAZ1992/every-landmark/releases/latest/download/models.zip)
 
@@ -96,7 +96,7 @@ credit and next review date. Check current availability before reuse.
 | [Hall of Prayer](models/hall-of-prayer/) | Beijing | [17,632 triangles](models/hall-of-prayer/near.glb) | [4,180](models/hall-of-prayer/far.glb) |
 | [Tower Bridge](models/tower-bridge/) | London | [9,740 triangles](models/tower-bridge/near.glb) | [2,492](models/tower-bridge/far.glb) |
 
-**[Browse the 22 featured landmarks →](docs/gallery.md)**
+**[Browse the 42 featured landmarks →](docs/gallery.md)**
 
 Both meshes use metres, share an origin and point up along Y. The first collection
 consists of unplaced architectural studies. Check position and orientation before
