@@ -1,0 +1,55 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Stonehenge",
+  "height": 7.17,
+  "signature": "A broken ring of upright stones with surviving lintels around taller trilithons.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Stonehenge",
+    "https://whc.unesco.org/en/list/373/"
+  ],
+  "estimates": [
+    "A circle about 30 m across and a tallest upright of about 7 m follow published figures.",
+    "Stone positions follow the present ruin approximately. Individual shapes, bluestones and fallen stones are not surveyed.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 14774,
+      "bytes": 939424,
+      "sha256": "6f785911faee8b3ee5e18ce64d5397b9f63ce97e888220d4d90d65b2ab57d164",
+      "min": [
+        -16.215890884399414,
+        0.0,
+        -16.472646713256836
+      ],
+      "max": [
+        16.42310905456543,
+        7.170000076293945,
+        16.258352279663086
+      ]
+    },
+    "far": {
+      "triangles": 5500,
+      "bytes": 332140,
+      "sha256": "43de548619427c1344526fc0c03c3de9c17a3d6aa5d4377ed6fc54392b194a5d",
+      "min": [
+        -15.93478012084961,
+        0.0,
+        -16.281085968017578
+      ],
+      "max": [
+        16.16122055053711,
+        7.170000076293945,
+        16.07391357421875
+      ]
+    }
+  }
+}

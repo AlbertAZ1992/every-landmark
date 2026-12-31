@@ -1,0 +1,10 @@
+{
+  "origin": "An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library.",
+  "reuse": "No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. No map data was used for the shape of the building.",
+  "subject": "The prehistoric sarsen and bluestone setting in its present state. Paths, fences, the ditch and the visitor centre are omitted.",
+  "sources": [
+    "https://whc.unesco.org/en/list/373/",
+    "https://en.wikipedia.org/wiki/Stonehenge"
+  ],
+  "requested": "download"
+}
