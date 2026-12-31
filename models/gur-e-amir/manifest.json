@@ -1,0 +1,55 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Gur-e-Amir",
+  "height": 37.0,
+  "signature": "A large ribbed turquoise dome on a tall inscribed drum, behind a small walled court with a portal.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gur-e-Amir",
+    "https://whc.unesco.org/en/list/603/"
+  ],
+  "estimates": [
+    "Published heights vary and are marked as uncertain. The dome top at 37 m is estimated.",
+    "The ribs, court walls and minarets are simplified.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24000,
+      "bytes": 1391756,
+      "sha256": "86955d3ae09bded0c28df34d168404eb7d3695bf22577eabf99b8391bdf3c165",
+      "min": [
+        -23.25,
+        0.0,
+        -34.04999923706055
+      ],
+      "max": [
+        23.25,
+        37.0,
+        34.04999923706055
+      ]
+    },
+    "far": {
+      "triangles": 5500,
+      "bytes": 311760,
+      "sha256": "e9bb765ab0681cbeb16a48d51b2cd0f0566b02f8d92fa47b63c0ae67266848b0",
+      "min": [
+        -23.25,
+        0.0,
+        -34.04999923706055
+      ],
+      "max": [
+        23.221193313598633,
+        37.0,
+        34.04999923706055
+      ]
+    }
+  }
+}
