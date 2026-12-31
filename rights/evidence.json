@@ -1,4 +1,571 @@
 {
+  "arc-de-triomphe": {
+    "digest": "74e582b6eafddd495cd1995c0bb34c87e4de6b2fd52a624dcbe819a0a14765a8",
+    "qid": "Q64436",
+    "checked": "2026-12-31",
+    "facts": {
+      "name": "Arc de Triomphe",
+      "inception": [],
+      "opened": [
+        1836
+      ],
+      "countries": [
+        "Q142"
+      ],
+      "architects": [
+        {
+          "name": "Jean-François Chalgrin",
+          "human": true,
+          "died": [
+            1811
+          ]
+        }
+      ]
+    },
+    "route": "download",
+    "note": "The Étoile arch completed in 1836 is distinct from the Carrousel arch. Overall dimensions and major openings follow historical measurements. Cornices and pier offsets are simplified.",
+    "source": "https://www.paris-arc-de-triomphe.fr/en/discover/histoire-de-l-arc-de-triomphe",
+    "additional": [
+      "https://en.wikipedia.org/wiki/Arc_de_Triomphe",
+      "https://en.wikipedia.org/wiki/Jean_Chalgrin",
+      "https://www.culture.gouv.fr/thematiques/monuments-sites/monuments-historiques-sites-patrimoniaux/les-monuments-historiques/les-domaines-nationaux",
+      "https://eur-lex.europa.eu/eli/dir/2006/116/oj/eng"
+    ]
+  },
+  "corner-tower": {
+    "digest": "9c0c219bf68d9d15e885bb995030e22b8e9660c0a6841c7dfef198a26c1647c3",
+    "checked": "2026-12-31",
+    "facts": {
+      "name": "Forbidden City Corner Tower",
+      "inception": [
+        1420
+      ],
+      "opened": [],
+      "countries": [
+        "Q148"
+      ],
+      "architects": []
+    },
+    "route": "download",
+    "note": "The Palace Museum dates the four towers to 1420 and records Qing repairs. Its tile history and the Beijing Daily conservation account document the historic roof type and subsequent work, including the 1647 southeast repair and twentieth-century maintenance. No individual designer is identified. The model combines the old intersecting roof form with a shortened wall.",
+    "source": "https://www.dpm.org.cn/explode/others/209609.html",
+    "additional": [
+      "https://en.wikipedia.org/wiki/Forbidden_City",
+      "https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html",
+      "https://img.dpm.org.cn/Uploads/File/2020/02/19/u5e4d00111f849.pdf#page=4",
+      "https://xinwen.bjd.com.cn/content/s6904af1ce4b02424b0c25b11.html",
+      "https://enipc.court.gov.cn/zh-cn/news/view-6243.html"
+    ]
+  },
+  "geunjeongjeon": {
+    "digest": "d87ed449db4474d069874afb00193ecc909dc3c58e2dca6acaab70ca51f89536",
+    "qid": "Q10855678",
+    "checked": "2026-12-31",
+    "facts": {
+      "name": "Geunjeongjeon Hall",
+      "inception": [],
+      "opened": [
+        1867
+      ],
+      "countries": [
+        "Q884"
+      ],
+      "architects": []
+    },
+    "route": "download",
+    "note": "The palace authority dates the reconstruction to 1867. Estimated height includes the two terraces. Stairs, brackets, rail spacing and hip curves are compressed.",
+    "source": "https://royal.khs.go.kr/ENG/contents/E101010000.do",
+    "additional": [
+      "https://en.wikipedia.org/wiki/Gyeongbokgung",
+      "https://english.seoul.go.kr/wp-content/uploads/2023/05/Captivated_by_Seoul.pdf#page=16",
+      "https://www.wipo.int/wipolex/en/legislation/details/23632",
+      "https://www.copyright.or.kr/eng/doc/copyrightlaw_pdf/Introduction%2Bto%2Bthe%2BKorean%2BCopyright%2Bsystem.pdf#page=42"
+    ]
+  },
+  "golden-gate": {
+    "digest": "f736d589b9a2761b2492a35de71b663c73732b0e992207f0f5c10343099629a0",
+    "qid": "Q44440",
+    "checked": "2026-12-31",
+    "facts": {
+      "name": "Golden Gate Bridge",
+      "inception": [],
+      "opened": [
+        1937
+      ],
+      "countries": [
+        "Q30"
+      ],
+      "architects": []
+    },
+    "route": "download",
+    "note": "The district dates this span to 1937. US Copyright Office Circular 41 excludes bridges from architectural works protection. The main span is 1,280 m. The side spans end at anchors. Cable thickness, deck width and hanger spacing are exaggerated for map scale.",
+    "source": "https://www.goldengate.org/bridge/history-research/statistics-data/design-construction-stats/",
+    "additional": [
+      "https://en.wikipedia.org/wiki/Golden_Gate_Bridge",
+      "https://www.copyright.gov/circs/circ41.pdf",
+      "https://www.goldengate.org/bridge/history-research/moments-events/key-dates/",
+      "https://www.goldengate.org/exhibits/engineering-the-design/"
+    ]
+  },
+  "himeji-keep": {
+    "digest": "184c8170d263da941a28e90c30fa5446f4689ef83efd89507bcb0e17e0be5103",
+    "checked": "2026-12-31",
+    "facts": {
+      "name": "Himeji Castle Main Keep",
+      "inception": [],
+      "opened": [
+        1609
+      ],
+      "countries": [
+        "Q17"
+      ],
+      "architects": []
+    },
+    "route": "download",
+    "note": "The main keep dates to 1609. The 46.4 m height includes the stone foundation. Eave offsets, gable profiles and slit spacing are stylized.",
+    "source": "https://www.japan.travel/en/world-heritage/himeji-jo-castle/",
+    "additional": [
+      "https://en.wikipedia.org/wiki/Himeji_Castle",
+      "https://www.cric.or.jp/english/doc/LawOfJapan_202603.pdf#page=54"
+    ]
+  },
+  "holstentor": {
+    "digest": "168c33bdf392bef428a15fa35fbd8239f826d3d4e5c634835c05396da735962e",
+    "qid": "Q321229",
+    "checked": "2026-12-31",
+    "facts": {
+      "name": "Holstentor",
+      "inception": [],
+      "opened": [
+        1478
+      ],
+      "countries": [
+        "Q183"
+      ],
+      "architects": []
+    },
+    "route": "download",
+    "note": "The city museum dates the gate to 1464–78. The two drums are upright. Height, slit count, parapet steps and cone angle are estimated.",
+    "source": "https://museum-holstentor.de/about-holstentor",
+    "additional": [
+      "https://en.wikipedia.org/wiki/Holstentor",
+      "https://eur-lex.europa.eu/eli/dir/2006/116/oj/eng"
+    ]
+  },
+  "itsukushima-gate": {
+    "digest": "1e716d63a18ba23150dbe8a8153ebd2414e5e1ffe785cb05aa9e96a237e9df57",
+    "qid": "Q97940130",
+    "checked": "2026-12-31",
+    "facts": {
+      "name": "Itsukushima Great Torii",
+      "inception": [],
+      "opened": [
+        1875
+      ],
+      "countries": [
+        "Q17"
+      ],
+      "architects": []
+    },
+    "route": "download",
+    "note": "The freestanding large torii is the 1875 structure. The height is approximate. Post rake, timber diameters, saddle and foot spacing are estimates.",
+    "source": "https://www.itsukushimajinja.jp/jp/construction.html",
+    "additional": [
+      "https://en.wikipedia.org/wiki/Itsukushima_Shrine",
+      "https://www.cric.or.jp/english/doc/LawOfJapan_202603.pdf#page=54"
+    ]
+  },
+  "notre-dame": {
+    "digest": "4668dc14f865449497d227db569b98de6d0710cae7fed63b9c240a0654b38d6d",
+    "qid": "Q2981",
+    "checked": "2026-12-31",
+    "facts": {
+      "name": "Notre-Dame de Paris",
+      "inception": [
+        1163
+      ],
+      "opened": [],
+      "countries": [
+        "Q142"
+      ],
+      "architects": [
+        {
+          "name": "Eugène Viollet-le-Duc",
+          "human": true,
+          "died": [
+            1879
+          ]
+        }
+      ]
+    },
+    "route": "download",
+    "note": "The cathedral dates construction to 1163 and attributes the nineteenth-century spire to Viollet-le-Duc. This study uses its historic 96 m silhouette. The post-2019 works, sculpture and modern details are excluded.",
+    "source": "https://www.notredamedeparis.fr/comprendre/architecture/la-fleche/",
+    "additional": [
+      "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris",
+      "https://www.notredamedeparis.fr/en/understand/architecture/",
+      "https://en.wikipedia.org/wiki/Eug%C3%A8ne_Viollet-le-Duc",
+      "https://www.culture.gouv.fr/thematiques/monuments-sites/monuments-historiques-sites-patrimoniaux/les-monuments-historiques/les-domaines-nationaux",
+      "https://eur-lex.europa.eu/eli/dir/2006/116/oj/eng"
+    ]
+  },
+  "old-state-house": {
+    "digest": "e32ff2668dc3c5707a480f4945e752669536bc7da4583937b1e299e8dd9f43a4",
+    "qid": "Q1320533",
+    "checked": "2026-12-31",
+    "facts": {
+      "name": "Old State House",
+      "inception": [],
+      "opened": [
+        1713
+      ],
+      "countries": [
+        "Q30"
+      ],
+      "architects": []
+    },
+    "route": "download",
+    "note": "The National Park Service dates the building to 1713. Approximate historic height. Balcony width, dormer pitch and cupola tiers are interpreted.",
+    "source": "https://www.nps.gov/places/old-state-house.htm",
+    "additional": [
+      "https://en.wikipedia.org/wiki/Old_State_House_(Boston)",
+      "https://www.copyright.gov/circs/circ41.pdf"
+    ]
+  },
+  "old-town-bridge-tower": {
+    "digest": "cdc8a7c87d008d0c172f4950ccc878ef08b548af92448dd3d81269883418b72a",
+    "qid": "Q445762",
+    "checked": "2026-12-31",
+    "facts": {
+      "name": "Old Town Bridge Tower",
+      "inception": [],
+      "opened": [],
+      "countries": [
+        "Q213"
+      ],
+      "architects": [
+        {
+          "name": "Peter Parler",
+          "human": true,
+          "died": [
+            1399
+          ]
+        }
+      ]
+    },
+    "route": "download",
+    "note": "The city describes the fourteenth-century gate. Height and the construction date are approximate. The gate passage and dormer profiles are stylized.",
+    "source": "https://prague.eu/en/objevujte/old-town-bridge-tower-staromestska-mostecka-vez/",
+    "additional": [
+      "https://en.wikipedia.org/wiki/Old_Town_Bridge_Tower",
+      "https://en.wikipedia.org/wiki/Peter_Parler",
+      "https://eur-lex.europa.eu/eli/dir/2006/116/oj/eng"
+    ]
+  },
+  "peace-tower": {
+    "digest": "f85dc888f0b9b10864106c03b8df2f079d5d81347df56344bd876d5b254e0794",
+    "qid": "Q3533602",
+    "checked": "2026-12-31",
+    "facts": {
+      "name": "Peace Tower",
+      "inception": [],
+      "opened": [
+        1927
+      ],
+      "countries": [
+        "Q16"
+      ],
+      "architects": [
+        {
+          "name": "John A. Pearson",
+          "human": true,
+          "died": [
+            1940
+          ]
+        }
+      ]
+    },
+    "route": "download",
+    "note": "The 1927 tower design by Pearson (d. 1940) predates Canada’s term extension, which did not revive expired work. No reliance on picture exceptions. Height follows the parliamentary precinct record. Clock size, corner piers and the roof taper are interpreted.",
+    "source": "https://www.canada.ca/en/public-services-procurement/services/infrastructure-buildings/parliamentary-precinct/discover/peace-tower.html",
+    "additional": [
+      "https://en.wikipedia.org/wiki/Peace_Tower",
+      "https://en.wikipedia.org/wiki/John_A._Pearson",
+      "https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/guide-copyright"
+    ]
+  },
+  "queen-victoria-building": {
+    "digest": "feae4b0bcfd3c07e5a5a1614fa71b84bd756800505f40998460cb5ac228d56d0",
+    "qid": "Q54518",
+    "checked": "2026-12-31",
+    "facts": {
+      "name": "Queen Victoria Building",
+      "inception": [],
+      "opened": [
+        1898
+      ],
+      "countries": [
+        "Q408"
+      ],
+      "architects": [
+        {
+          "name": "George McRae",
+          "human": true,
+          "died": [
+            1923
+          ]
+        }
+      ]
+    },
+    "route": "download",
+    "note": "The City dates the original building to 1898. McRae died in 1923, outside the Australian term for the published design. No reliance on a photographic exception. Height is approximate. The arcade count and end bays are reduced. Dome and skylight profiles are stylized.",
+    "source": "https://news.cityofsydney.nsw.gov.au/articles/celebrating-120-years-of-the-queen-victoria-building",
+    "additional": [
+      "https://en.wikipedia.org/wiki/Queen_Victoria_Building",
+      "https://en.wikipedia.org/wiki/George_McRae",
+      "https://www.library.gov.au/services/copyright-library-collections/how-long-does-copyright-last"
+    ]
+  },
+  "rijksmuseum": {
+    "digest": "5d509b8de27913ed1d1b4ec2a17efff9d25985f521b43038f8bd2efd5e6dbd5d",
+    "checked": "2026-12-31",
+    "facts": {
+      "name": "Rijksmuseum Main Building",
+      "inception": [],
+      "opened": [
+        1885
+      ],
+      "countries": [
+        "Q55"
+      ],
+      "architects": [
+        {
+          "name": "Pierre Cuypers",
+          "human": true,
+          "died": [
+            1921
+          ]
+        }
+      ]
+    },
+    "route": "download",
+    "note": "The museum dates the Cuypers building to 1885. Height and wing lengths are estimates. The courtyards and repeated bays are compressed.",
+    "source": "https://www.rijksmuseum.nl/en/about-us/what-we-do/history",
+    "additional": [
+      "https://en.wikipedia.org/wiki/Rijksmuseum",
+      "https://en.wikipedia.org/wiki/Pierre_Cuypers",
+      "https://eur-lex.europa.eu/eli/dir/2006/116/oj/eng"
+    ]
+  },
+  "round-tower": {
+    "digest": "ee8e7de2d07a0c10e02003cc290c93fd076696d7e71a00c7db73874579ccd30d",
+    "qid": "Q1140534",
+    "checked": "2026-12-31",
+    "facts": {
+      "name": "Rundetaarn",
+      "inception": [],
+      "opened": [
+        1642
+      ],
+      "countries": [
+        "Q35"
+      ],
+      "architects": [
+        {
+          "name": "Hans van Steenwinckel the Younger",
+          "human": true,
+          "died": [
+            1639
+          ]
+        }
+      ]
+    },
+    "route": "download",
+    "note": "The 1642 tower attributed to Steenwinckel (d. 1639) predates the EU life plus 70 term. A generic dome marks the observatory location. It omits the 1929 instrument housing design, monogram, rebus, modern rail artwork and equipment. The observation platform is 34.8 m high. The generic 7 m cap and a plain railing replace observatory details.",
+    "source": "https://www.rundetaarn.dk/en/good-to-know/",
+    "additional": [
+      "https://en.wikipedia.org/wiki/Rundetaarn",
+      "https://en.wikipedia.org/wiki/Hans_van_Steenwinckel_the_Younger",
+      "https://eur-lex.europa.eu/eli/dir/2006/116/oj/eng"
+    ]
+  },
+  "st-pauls": {
+    "digest": "12769de0d989b316be5ac681fd207505a1a0f32c5dd212f0ee969ad7f2eedde0",
+    "qid": "Q173882",
+    "checked": "2026-12-31",
+    "facts": {
+      "name": "St Paul’s Cathedral",
+      "inception": [],
+      "opened": [
+        1710
+      ],
+      "countries": [
+        "Q145"
+      ],
+      "architects": [
+        {
+          "name": "Christopher Wren",
+          "human": true,
+          "died": [
+            1723
+          ]
+        }
+      ]
+    },
+    "route": "download",
+    "note": "Wren’s cathedral was completed in 1710. He died in 1723, beyond the UK life plus 70 term. No reproduction of archive drawings, sculpture, recent art, lighting or cathedral branding. Height includes the cross. The nave, hidden inner dome and front orders use simplified proportions.",
+    "source": "https://www.stpauls.co.uk/wren-office-drawings",
+    "additional": [
+      "https://en.wikipedia.org/wiki/St_Paul%27s_Cathedral",
+      "https://en.wikipedia.org/wiki/Christopher_Wren",
+      "https://www.gov.uk/copyright/how-long-copyright-lasts"
+    ]
+  },
+  "sultan-abdul-samad": {
+    "digest": "c78eb88529f3765637430049f16760376a819b181629c774324577297b21762c",
+    "qid": "Q615958",
+    "checked": "2026-12-31",
+    "facts": {
+      "name": "Sultan Abdul Samad Building",
+      "inception": [],
+      "opened": [
+        1897
+      ],
+      "countries": [
+        "Q833"
+      ],
+      "architects": [
+        {
+          "name": "Arthur Charles Alfred Norman",
+          "human": true,
+          "died": [
+            1944
+          ]
+        },
+        {
+          "name": "Regent Alfred John Bidwell",
+          "human": true,
+          "died": [
+            1918
+          ]
+        },
+        {
+          "name": "Arthur Benison Hubback",
+          "human": true,
+          "died": [
+            1948
+          ]
+        }
+      ]
+    },
+    "route": "download",
+    "note": "This 1897 government building predates Malaysia’s government-work term and the ordinary life plus 50 term even for Hubback (d. 1948). The clock tower sets the height. Arcades and end wings use reduced bay counts.",
+    "source": "https://www.abhubback.com/government-office-kuala-lumpur",
+    "additional": [
+      "https://en.wikipedia.org/wiki/Sultan_Abdul_Samad_Building",
+      "https://storage.ebrochures.malaysia.travel/storage/IDB_PDF_KLD_EN.pdf#page=7",
+      "https://en.wikipedia.org/wiki/A._C._Norman",
+      "https://en.wikipedia.org/wiki/Arthur_Benison_Hubback",
+      "https://en.wikipedia.org/wiki/Regent_Alfred_John_Bidwell",
+      "https://www.wipo.int/wipolex/en/legislation/details/22674"
+    ]
+  },
+  "toji-pagoda": {
+    "digest": "0cd50957a6e9868655221effee519bec2cdbbc531ad7c9d513a09b951008929b",
+    "qid": "Q107020572",
+    "checked": "2026-12-31",
+    "facts": {
+      "name": "Tō-ji Five-Story Pagoda",
+      "inception": [],
+      "opened": [
+        1644
+      ],
+      "countries": [
+        "Q17"
+      ],
+      "architects": []
+    },
+    "route": "download",
+    "note": "Tō-ji dates this five-story tower to 1644. Approximate height includes the sōrin. Timber bays, roof curvature and ring spacing are interpreted.",
+    "source": "https://toji.or.jp/smp/guide/gojunoto/",
+    "additional": [
+      "https://en.wikipedia.org/wiki/T%C5%8D-ji",
+      "https://www.cric.or.jp/english/doc/LawOfJapan_202603.pdf#page=54"
+    ]
+  },
+  "tokyo-station": {
+    "digest": "fa48231cb597009e0e86cefeaf0e2fc6abfe148e6029391679f14d56307533b4",
+    "qid": "Q283196",
+    "checked": "2026-12-31",
+    "facts": {
+      "name": "Tokyo Station Marunouchi Building",
+      "inception": [],
+      "opened": [
+        1914
+      ],
+      "countries": [
+        "Q17"
+      ],
+      "architects": [
+        {
+          "name": "Tatsuno Kingo",
+          "human": true,
+          "died": [
+            1919
+          ]
+        },
+        {
+          "name": "Kasai Manji",
+          "human": true,
+          "died": [
+            1942
+          ]
+        }
+      ]
+    },
+    "route": "download",
+    "note": "The subject is the 1914 Marunouchi frontage led by Tatsuno (d. 1919) of the Tatsuno–Kasai office. Estimated height and deliberately compacted wings emphasize the historic end domes. The station complex is excluded.",
+    "source": "https://www.tokyostationcity.com/en/learning/",
+    "additional": [
+      "https://en.wikipedia.org/wiki/Tokyo_Station",
+      "https://www.tokyostationcity.com/learning/pdf/history_panel02.pdf#page=1",
+      "https://www.ndl.go.jp/portrait/e/datas/289",
+      "https://www.tobunken.go.jp/materials/bukko/8550.html",
+      "https://www.cric.or.jp/english/doc/LawOfJapan_202603.pdf#page=54"
+    ]
+  },
+  "woolworth": {
+    "digest": "9fae21e725461e0612c3c5be7305df3f2ecb8d1f863ece4a94ca5ef6585c6d72",
+    "qid": "Q217652",
+    "checked": "2026-12-31",
+    "facts": {
+      "name": "Woolworth Building",
+      "inception": [],
+      "opened": [
+        1913
+      ],
+      "countries": [
+        "Q30"
+      ],
+      "architects": [
+        {
+          "name": "Cass Gilbert",
+          "human": true,
+          "died": [
+            1934
+          ]
+        }
+      ]
+    },
+    "route": "download",
+    "note": "The city designation report documents Gilbert’s 1913 office building. The historic roof sets the approximate height. Rib spacing, setbacks and window counts are stylized.",
+    "source": "https://s-media.nyc.gov/agencies/lpc/lp/1273.pdf#page=1",
+    "additional": [
+      "https://en.wikipedia.org/wiki/Woolworth_Building",
+      "https://en.wikipedia.org/wiki/Cass_Gilbert",
+      "https://www.copyright.gov/circs/circ41.pdf"
+    ]
+  },
   "belem-tower": {
     "digest": "14a6fe2dbe78ac4677be57f692a24f20871f20a88589cf5c2785529f098b3868",
     "qid": "Q215003",
