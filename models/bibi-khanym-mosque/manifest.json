@@ -1,0 +1,55 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Bibi-Khanym Mosque",
+  "height": 41.0,
+  "signature": "A huge entrance portal facing an even larger one across a wide court, with a turquoise dome behind it.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bibi-Khanym_Mosque",
+    "https://whc.unesco.org/en/list/603/"
+  ],
+  "estimates": [
+    "The dome of about 40 m follows the published figure. The court is shorter than the published 167 by 109 m.",
+    "Side domes, walls and tile patterns are simplified.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24001,
+      "bytes": 1333180,
+      "sha256": "62c3fa9af23e386e300937fafa747a2318b4342b1a5329f88eb13c29bedc67a8",
+      "min": [
+        -51.79999923706055,
+        0.0,
+        -68.26000213623047
+      ],
+      "max": [
+        51.79999923706055,
+        41.0,
+        68.63780212402344
+      ]
+    },
+    "far": {
+      "triangles": 5500,
+      "bytes": 276736,
+      "sha256": "21a48065461c636863b32fdc53843f56062d5a40bbd53fe8f8915a7c0c847240",
+      "min": [
+        -51.79999923706055,
+        0.0,
+        -68.26000213623047
+      ],
+      "max": [
+        51.79999923706055,
+        41.0,
+        68.57577514648438
+      ]
+    }
+  }
+}

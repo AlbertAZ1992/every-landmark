@@ -1,0 +1,16 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "bibi-khanym-mosque",
+  "revision": 1,
+  "kind": "study",
+  "city": "Samarkand",
+  "country": "Uzbekistan",
+  "view": [
+    0.5,
+    0.36
+  ],
+  "authors": [
+    "hpppxl"
+  ],
+  "license": "MIT"
+}
