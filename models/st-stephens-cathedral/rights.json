@@ -1,0 +1,10 @@
+{
+  "origin": "An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library.",
+  "reuse": "No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+  "subject": "The cathedral with its south tower finished in 1433. The roof was rebuilt after the fire of 1945 with the traditional pattern. The design is out of copyright by age.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/St._Stephen%27s_Cathedral,_Vienna",
+    "https://whc.unesco.org/en/list/1033/"
+  ],
+  "requested": "download"
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "everylandmark/1",
+  "name": "St. Stephen’s Cathedral",
+  "height": 137.0,
+  "signature": "One tall openwork spire beside a steep roof with a bold zigzag of colored tiles.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/St._Stephen%27s_Cathedral,_Vienna",
+    "https://whc.unesco.org/en/list/1033/"
+  ],
+  "estimates": [
+    "The south tower of about 137 m and the length of 107 m follow published figures.",
+    "The tile zigzag is laid out in larger steps than on the real roof. The eagle and coats of arms on the choir roof are omitted.",
+    "The choir end and the smaller chapels are simplified.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24001,
+      "bytes": 1392296,
+      "sha256": "e722aa5e04d91af7ddda198375d69e49984d26e1e0d79825491a1b322a592521",
+      "min": [
+        -35.849998474121094,
+        0.0,
+        -52.220428466796875
+      ],
+      "max": [
+        35.849998474121094,
+        137.0,
+        57.20000076293945
+      ]
+    },
+    "far": {
+      "triangles": 5500,
+      "bytes": 294492,
+      "sha256": "b86c093daf34762e800ec8ee207a6ea0bced4e4324fb758591c9ddb4696d4402",
+      "min": [
+        -35.849998474121094,
+        0.0,
+        -51.3900260925293
+      ],
+      "max": [
+        35.849998474121094,
+        137.0,
+        57.20000076293945
+      ]
+    }
+  }
+}
