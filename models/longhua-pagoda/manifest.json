@@ -20,9 +20,9 @@
   "units": "m",
   "models": {
     "near": {
-      "triangles": 18300,
-      "bytes": 1323944,
-      "sha256": "e75c3baefc38728ab41f15e08b014785a491336d46f3782174947b3430515596",
+      "triangles": 19168,
+      "bytes": 1386436,
+      "sha256": "6e3b88a56d48c6d29ce16f9bb3b7848463fc98ad4ccb80ec17f4e08b2056204a",
       "min": [
         -6.146085739135742,
         0,
@@ -35,9 +35,9 @@
       ]
     },
     "far": {
-      "triangles": 5564,
-      "bytes": 406316,
-      "sha256": "3dd99cde069faf390b0b6060c579fd4b8534e06e75a8abf6f1c17ad348a6c40c",
+      "triangles": 6432,
+      "bytes": 468808,
+      "sha256": "b356614b0d978f5a9298123d430390daeeb14198ed948942bcc4aefc6fb9d3ff",
       "min": [
         -6.126180171966553,
         0,
