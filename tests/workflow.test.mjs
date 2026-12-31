@@ -1,6 +1,6 @@
-import { cpSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { dirname, join } from "node:path";
 import { tmpdir } from "node:os";
-import { join } from "node:path";
 import { expect, test } from "vitest";
 import { renderDoc } from "#documents";
 import { screening } from "#rights";
@@ -11,7 +11,19 @@ import { prepareRelease } from "../tools/release.mjs";
 
 function makeTempRepo() {
   const dir = mkdtempSync(join(tmpdir(), "everylandmark-workflow-"));
-  for (const rel of ["models/stonehenge", "models/taj-mahal", "rights", "docs", "README.md"]) {
+  for (const rel of [
+    "models/stonehenge",
+    "models/taj-mahal",
+    "rights",
+    "docs",
+    "README.md",
+    "LICENSE.md",
+    "examples/palette.webp",
+    "site/app/tower.webp",
+    "skills/everylandmark/assets/lighthouse.png",
+    "skills/everylandmark/LICENSE",
+  ]) {
+    mkdirSync(dirname(join(dir, rel)), { recursive: true });
     cpSync(rel, join(dir, rel), { recursive: true });
   }
   // Keep only the two copied models in the temp ledger so audit/screening stay self-contained
@@ -45,13 +57,19 @@ test("renderGallery and updateReadme handle new regions without raw HTML", () =>
       country: "Brazil",
     },
   ];
+  const expectedModels = rows.length;
+  const expectedCities = new Set(rows.map((r) => r.city)).size;
+  const expectedGlbs = expectedModels * 2;
+
   const gallery = renderGallery(rows);
   expect(gallery).toContain("## More in South America");
   expect(gallery).toContain("[![Christ the Redeemer](collection/christ-the-redeemer.webp)]");
 
   const readme = updateReadme(readFileSync("README.md", "utf8"), rows);
-  expect(readme).toContain("[50 landmarks](#included-landmarks)");
-  expect(readme).toContain("**[50 models](docs/gallery.md)** · **37 cities** · **100 GLBs**");
+  expect(readme).toContain(`[${expectedModels} landmarks](#included-landmarks)`);
+  expect(readme).toContain(
+    `**[${expectedModels} models](docs/gallery.md)** · **${expectedCities} cities** · **${expectedGlbs} GLBs**`,
+  );
   expect(readme).toContain("**South America (1)**");
   expect(readme).toContain("**Rio de Janeiro:** [Christ the Redeemer](models/christ-the-redeemer/)");
   expect(() => renderDoc("README.md", readme)).not.toThrow();
@@ -105,13 +123,29 @@ test("pendingDraft -> approveRights -> syncCollection automates ledger, poster, 
   }
 });
 
-test("prepareRelease validates version and computes a verified 64-char review code", async () => {
-  await expect(prepareRelease(process.cwd(), "bad-tag", { dryRun: true, skipGit: true })).rejects.toThrow();
-  const ready = await prepareRelease(process.cwd(), "v9.9.9", { dryRun: true, skipGit: true });
-  expect(ready.version).toBe("v9.9.9");
-  expect(ready.code).toMatch(/^[a-f0-9]{64}$/);
-  expect(ready.models).toBeGreaterThanOrEqual(49);
-}, 25000);
+test("prepareRelease validates version, blocks held models, and computes a verified 64-char review code", async () => {
+  const dir = makeTempRepo();
+  try {
+    await syncCollection(dir);
+    await expect(prepareRelease(dir, "bad-tag", { dryRun: true, skipGit: true })).rejects.toThrow();
+    const ready = await prepareRelease(dir, "v9.9.9", { dryRun: true, skipGit: true });
+    expect(ready.version).toBe("v9.9.9");
+    expect(ready.code).toMatch(/^[a-f0-9]{64}$/);
+    expect(ready.models).toBe(2);
+
+    // Removing one decision must block release readiness
+    const decisionsPath = join(dir, "rights/decisions.json");
+    const decisions = JSON.parse(readFileSync(decisionsPath, "utf8"));
+    delete decisions.stonehenge;
+    writeFileSync(decisionsPath, JSON.stringify(decisions, null, 2) + "\n");
+    await syncCollection(dir);
+    await expect(prepareRelease(dir, "v9.9.9", { dryRun: true, skipGit: true })).rejects.toThrow(
+      /blocked/i,
+    );
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
 
 test("autoApprovePending derives rights ledger entries from submitted rights.json with zero manual JSON", async () => {
   const dir = makeTempRepo();
