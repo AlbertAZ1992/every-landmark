@@ -1,0 +1,9 @@
+{
+  "origin": "An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library.",
+  "reuse": "No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+  "subject": "The bridge opened in 1932, built by Dorman Long under John Bradfield and Ralph Freeman, with pylons by Thomas Tait. They died in 1943, 1950 and 1954. Traffic, signs and lighting are omitted.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sydney_Harbour_Bridge"
+  ],
+  "requested": "download"
+}
