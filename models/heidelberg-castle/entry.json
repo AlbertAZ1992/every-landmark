@@ -1,0 +1,16 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "heidelberg-castle",
+  "revision": 1,
+  "kind": "study",
+  "city": "Heidelberg",
+  "country": "Germany",
+  "view": [
+    0.45,
+    0.42
+  ],
+  "authors": [
+    "hpppxl"
+  ],
+  "license": "MIT"
+}
