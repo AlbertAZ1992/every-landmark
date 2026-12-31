@@ -82,7 +82,10 @@ function pull(pr) {
     if (dir === "models" && id && regular.test(id)) kinds.add("Model · " + id);
     if (dir === "rights") kinds.add("Rights");
   }
-  const scope = kinds.size > 4 ? kinds.size + " models" : [...kinds].join(", ");
+  const partial = pr.changedFiles > pr.files.length;
+  const grouped = kinds.size > 4 && !kinds.has("Rights");
+  const listed = grouped ? kinds.size + " models" : [...kinds].join(", ");
+  const scope = partial ? "See all changed files in PR" : listed;
   const kind = (scope || "Project") + (pr.baseRefName === "community" ? "" : " (stacked)");
   const link = "[#" + pr.number + "](" + root + "/pull/" + pr.number + ")";
   return "- " + link + " · " + kind + " · " + nextStep(pr);

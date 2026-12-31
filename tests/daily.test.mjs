@@ -64,3 +64,13 @@ test("PR paths and titles cannot inject markdown or mentions", () => {
   expect(text).toContain("/pull/5");
   expect(text).not.toContain("@everyone");
 });
+
+test("a partial file listing never claims to count the whole batch", () => {
+  const files = Array.from({ length: 5 }, (_, i) => ({
+    path: "models/tower-" + i + "/entry.json",
+  }));
+  const pr = { number: 4, files, changedFiles: 133, statusCheckRollup: [] };
+  const text = summary(check([row]), { ...options, pulls: [pr] });
+  expect(text).toContain("See all changed files in PR");
+  expect(text).not.toContain("5 models");
+});
