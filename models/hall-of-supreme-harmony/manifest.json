@@ -1,0 +1,55 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Hall of Supreme Harmony",
+  "height": 37.0,
+  "signature": "Three golden-roofed halls in a row on white three-tiered terraces, the largest with a double roof in front.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hall_of_Supreme_Harmony",
+    "https://whc.unesco.org/en/list/439/"
+  ],
+  "estimates": [
+    "The published height is about 30 m above the square. This model is 37 m high with terrace and roof ornaments, which is estimated.",
+    "Terrace railings, stairs and roof figures are simplified.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24001,
+      "bytes": 1378388,
+      "sha256": "76408d9c638d9ae7a10d630dbb8e18c31dd8bdb8db140f68d0ade8d5fc49862b",
+      "min": [
+        -68.6500015258789,
+        0.0,
+        -131.5500030517578
+      ],
+      "max": [
+        68.6500015258789,
+        37.0,
+        131.5500030517578
+      ]
+    },
+    "far": {
+      "triangles": 5501,
+      "bytes": 279980,
+      "sha256": "592397e2ac3a6bdd8d001faaf72efe51f7fa101853d496c8daeb5b56641d3bf6",
+      "min": [
+        -68.6500015258789,
+        0.0,
+        -131.5500030517578
+      ],
+      "max": [
+        68.6500015258789,
+        37.0,
+        131.5500030517578
+      ]
+    }
+  }
+}
