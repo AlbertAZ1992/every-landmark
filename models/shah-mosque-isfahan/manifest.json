@@ -1,0 +1,55 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Shah Mosque",
+  "height": 52.0,
+  "signature": "A turquoise dome and twin minarets set at an angle to the entrance portal on the square.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Shah_Mosque_(Isfahan)",
+    "https://whc.unesco.org/en/list/115/"
+  ],
+  "estimates": [
+    "The dome height of 52 m follows the published figure. The main block is close to 100 by 130 m.",
+    "The tile work is reduced to a few flat blues. Side courts and small domes are approximate.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24000,
+      "bytes": 1400940,
+      "sha256": "3f6ea668a6f259c9f017b3fa7c075797f243660e24857ece84e8e5d9f9207839",
+      "min": [
+        -79.1583251953125,
+        0.0,
+        -84.29531860351562
+      ],
+      "max": [
+        79.1583251953125,
+        52.0,
+        84.29531860351562
+      ]
+    },
+    "far": {
+      "triangles": 5500,
+      "bytes": 309280,
+      "sha256": "40b0c341aa82d994420497cd6b3e85ba0c30db2fe1f932e2c56a663142f00aa7",
+      "min": [
+        -79.1583251953125,
+        0.0,
+        -84.29531860351562
+      ],
+      "max": [
+        79.1583251953125,
+        52.0,
+        84.29531860351562
+      ]
+    }
+  }
+}
