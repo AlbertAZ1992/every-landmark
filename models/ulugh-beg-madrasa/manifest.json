@@ -1,0 +1,55 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Ulugh Beg Madrasa",
+  "height": 35.0,
+  "signature": "A tall star-patterned portal between tiled minarets, in front of a square court.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Registan",
+    "https://whc.unesco.org/en/list/603/"
+  ],
+  "estimates": [
+    "No published dimensions were used. The size of about 59 by 87 m and 35 m in height is estimated.",
+    "Tile patterns are reduced to larger plain fields, and the backs of the portals are plain.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24000,
+      "bytes": 1278196,
+      "sha256": "28a82b511f5e248aaa5406d8444b8114c9a4e218739fd075e046cf4860f70f7b",
+      "min": [
+        -29.25,
+        0.0,
+        -43.599998474121094
+      ],
+      "max": [
+        29.25,
+        35.0,
+        43.599998474121094
+      ]
+    },
+    "far": {
+      "triangles": 5500,
+      "bytes": 301092,
+      "sha256": "7b7a2d3cbf1b8b94e56f4a133dbda128afc47b9bb378f0cc518a8fcc05df3fbe",
+      "min": [
+        -29.18964385986328,
+        0.0,
+        -43.5369987487793
+      ],
+      "max": [
+        29.18964385986328,
+        35.0,
+        43.599998474121094
+      ]
+    }
+  }
+}
