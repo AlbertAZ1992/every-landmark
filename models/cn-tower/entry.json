@@ -1,7 +1,7 @@
 {
   "schema": "everylandmark-package/0.1",
   "id": "cn-tower",
-  "revision": 1,
+  "revision": 2,
   "kind": "study",
   "city": "Toronto",
   "country": "Canada",
