@@ -1,0 +1,54 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Wat Arun",
+  "height": 82.0,
+  "signature": "A steep central spire covered in tiny ornaments, with four smaller ones at the corners of its terraces.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Wat_Arun"
+  ],
+  "estimates": [
+    "Published heights range from 66.8 to 86 m. This model uses 82 m.",
+    "The porcelain ornament is reduced to simple colored bands. Stairs and guardian figures are simplified.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24000,
+      "bytes": 1454872,
+      "sha256": "31dafa4fbb384c7901e5c466594faa8e6c4525725fc3e1dedfedda33ace80d59",
+      "min": [
+        -27.799999237060547,
+        0.0,
+        -27.299999237060547
+      ],
+      "max": [
+        27.700000762939453,
+        82.0,
+        27.309999465942383
+      ]
+    },
+    "far": {
+      "triangles": 5501,
+      "bytes": 328964,
+      "sha256": "dab4798e86a5ac7a8d624c0ea7c4b971111e6b989b8242d2e126fcfdf09b0738",
+      "min": [
+        -27.25,
+        0.0,
+        -26.809999465942383
+      ],
+      "max": [
+        27.25,
+        82.0,
+        26.809999465942383
+      ]
+    }
+  }
+}
