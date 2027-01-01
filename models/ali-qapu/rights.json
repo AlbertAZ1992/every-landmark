@@ -1,0 +1,10 @@
+{
+  "origin": "An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library.",
+  "reuse": "No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+  "subject": "The Safavid palace gate opened in 1597 and enlarged in the 17th century. The music room and wall paintings are not modeled. The design is out of copyright by age.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ali_Qapu",
+    "https://whc.unesco.org/en/list/115/"
+  ],
+  "requested": "download"
+}
