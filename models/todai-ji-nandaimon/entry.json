@@ -1,0 +1,16 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "todai-ji-nandaimon",
+  "revision": 1,
+  "kind": "study",
+  "city": "Nara",
+  "country": "Japan",
+  "view": [
+    0.5,
+    0.18
+  ],
+  "authors": [
+    "hpppxl"
+  ],
+  "license": "MIT"
+}

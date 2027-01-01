@@ -1,0 +1,56 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Tōdai-ji Nandaimon",
+  "height": 26.0,
+  "signature": "A great wooden gate with two sweeping roofs on rows of stepped bracket arms and huge round pillars.",
+  "sources": [
+    "https://www.todaiji.or.jp/en/information/nandaimon/",
+    "https://en.wikipedia.org/wiki/T%C5%8Ddai-ji",
+    "https://whc.unesco.org/en/list/870/"
+  ],
+  "estimates": [
+    "The height of 25.5 m above the plinth follows the temple’s figure. Width and depth are estimated.",
+    "Bracket arms and roof tiles are simplified.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24000,
+      "bytes": 1373208,
+      "sha256": "d85ab61b7946f6869f37f10cd3d14bc9722bd2e793a68be7d55cf8982c6d4130",
+      "min": [
+        -20.350000381469727,
+        0.0,
+        -11.300000190734863
+      ],
+      "max": [
+        20.350000381469727,
+        26.0,
+        11.300000190734863
+      ]
+    },
+    "far": {
+      "triangles": 5500,
+      "bytes": 281088,
+      "sha256": "dbe3fa9c7a1fe0ecf964eb44c15ad5f609adc751d60f152681256a485fb97244",
+      "min": [
+        -20.350000381469727,
+        0.0,
+        -11.300000190734863
+      ],
+      "max": [
+        20.350000381469727,
+        26.0,
+        11.300000190734863
+      ]
+    }
+  }
+}
