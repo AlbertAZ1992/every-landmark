@@ -1,0 +1,10 @@
+{
+  "origin": "An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library.",
+  "reuse": "No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+  "subject": "The mausoleum of Timur from 1403 to 1404, in its restored state. Inscriptions are reduced to plain shapes.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gur-e-Amir",
+    "https://whc.unesco.org/en/list/603/"
+  ],
+  "requested": "download"
+}
