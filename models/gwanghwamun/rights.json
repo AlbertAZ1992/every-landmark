@@ -1,0 +1,9 @@
+{
+  "origin": "An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library.",
+  "reuse": "No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+  "subject": "The main gate of Gyeongbokgung in the traditional wooden form restored in 2010. The signboard carries no lettering. The haetae statues and the modern street are omitted.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gwanghwamun"
+  ],
+  "requested": "download"
+}
