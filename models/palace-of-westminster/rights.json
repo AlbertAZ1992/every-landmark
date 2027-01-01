@@ -1,0 +1,10 @@
+{
+  "origin": "An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library.",
+  "reuse": "No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+  "subject": "The palace by Charles Barry and Augustus Pugin, built 1840 to 1876, shown as a whole. The library already has Elizabeth Tower as a single tower. Here it is only one end of the complex, in lower detail. No modern security buildings. The design is out of copyright by age.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Palace_of_Westminster",
+    "https://whc.unesco.org/en/list/426/"
+  ],
+  "requested": "download"
+}

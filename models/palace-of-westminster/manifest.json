@@ -1,0 +1,55 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Palace of Westminster",
+  "height": 105.0,
+  "signature": "A long Gothic river palace with the massive Victoria Tower at one end and the slim clock tower at the other.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Palace_of_Westminster",
+    "https://whc.unesco.org/en/list/426/"
+  ],
+  "estimates": [
+    "The two main towers follow published heights of 98.5 m and 96 m. The top of 105 m includes the flagstaff and is estimated.",
+    "Courtyards, roof turrets and the river terrace are simplified.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24001,
+      "bytes": 1172400,
+      "sha256": "235ca0ec6327d676376afe232e53d6dd9cf8805d98f967a7629b24fbdf6619bf",
+      "min": [
+        -144.15499877929688,
+        0.0,
+        -81.0
+      ],
+      "max": [
+        144.4499969482422,
+        105.0,
+        82.0
+      ]
+    },
+    "far": {
+      "triangles": 5501,
+      "bytes": 291160,
+      "sha256": "0915fe18e372e787b5d4d6ee52fcdf3f715d10eee4896496bf9fa4eb00d93aaa",
+      "min": [
+        -144.15499877929688,
+        0.0,
+        -81.0
+      ],
+      "max": [
+        144.23500061035156,
+        105.0,
+        82.0
+      ]
+    }
+  }
+}
