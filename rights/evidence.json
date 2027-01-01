@@ -1,4 +1,27 @@
 {
+  "ali-qapu": {
+    "digest": "7233f5d2764bf90967ff74f41ba904ed2bc64bfe701136ba992718fd09e53127",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "Ali Qapu",
+      "inception": [
+        1597
+      ],
+      "opened": [
+        1597
+      ],
+      "countries": [
+        "Q794"
+      ],
+      "architects": []
+    },
+    "route": "download",
+    "note": "The Safavid palace gate opened in 1597 and enlarged in the 17th century. The music room and wall paintings are not modeled. The design is out of copyright by age. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://en.wikipedia.org/wiki/Ali_Qapu",
+    "additional": [
+      "https://whc.unesco.org/en/list/115/"
+    ]
+  },
   "angkor-wat": {
     "digest": "da698b1ab6d1965b6131eabf8dcced51563177f86be2b35dcca80d4eb40d80f7",
     "checked": "2026-12-31",
@@ -55,6 +78,27 @@
       "https://eur-lex.europa.eu/eli/dir/2006/116/oj/eng"
     ]
   },
+  "bayon": {
+    "digest": "fae04ca7d467b4c3b39bdacd611b92999cf30a65dd1241edfc73a706fb3479a3",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "Bayon",
+      "inception": [
+        1190
+      ],
+      "opened": [],
+      "countries": [
+        "Q424"
+      ],
+      "architects": []
+    },
+    "route": "download",
+    "note": "The temple of the late 12th century built under Jayavarman VII. The bas-reliefs are not reproduced. The design is out of copyright by age. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://en.wikipedia.org/wiki/Bayon",
+    "additional": [
+      "https://whc.unesco.org/en/list/668/"
+    ]
+  },
   "belem-tower": {
     "digest": "14a6fe2dbe78ac4677be57f692a24f20871f20a88589cf5c2785529f098b3868",
     "qid": "Q215003",
@@ -87,6 +131,29 @@
       "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475-67089784",
       "https://whc.unesco.org/en/list/263/",
       "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1985-34475475-214566505"
+    ]
+  },
+  "bibi-khanym-mosque": {
+    "digest": "8873f1710640b2a9a96dbd4ed847ea5b3b456de005a52e946962dc53353d2a94",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "Bibi-Khanym Mosque",
+      "inception": [
+        1399
+      ],
+      "opened": [
+        1405
+      ],
+      "countries": [
+        "Q265"
+      ],
+      "architects": []
+    },
+    "route": "download",
+    "note": "The mosque of 1399 to 1405 in its partly reconstructed state. Inscriptions are reduced to plain bands. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://en.wikipedia.org/wiki/Bibi-Khanym_Mosque",
+    "additional": [
+      "https://whc.unesco.org/en/list/603/"
     ]
   },
   "blue-mosque": {
@@ -124,6 +191,33 @@
       "https://teftis.ktb.gov.tr/TR-263866/muzelerle-muzelere-bagli-birimlerde-ve-orenyerlerindeki-kultur-varliklarinin-film-ve-fotograflarinin-cekilmesi-mulaj-ve-kopyalarinin-cikarilmasi-hakkinda-yonetmelik.html",
       "https://www.diyanet.gov.tr/tr-TR/Kurumsal/Detay/35412/cumhurbaskani-erdogan-sultanahmet-camiinin-acilisini-gerceklestirdi"
     ]
+  },
+  "bran-castle": {
+    "digest": "6c4f3a19d264301e3974502b4e82c425b7c06f2f250f425660f705aa571794b6",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "Bran Castle",
+      "inception": [
+        1377
+      ],
+      "opened": [],
+      "countries": [
+        "Q218"
+      ],
+      "architects": [
+        {
+          "name": "Karel Liman",
+          "human": true,
+          "died": [
+            1929
+          ]
+        }
+      ]
+    },
+    "route": "preview",
+    "note": "The castle first documented in 1377, in its form after the restoration of the 1920s by Karel Liman. No film or vampire motifs are used. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://en.wikipedia.org/wiki/Bran_Castle",
+    "additional": []
   },
   "brandenburg-gate": {
     "digest": "e7b7ebb1cb2c70e7da7ae4095c703879629bfc359906acc60764447ad8819453",
@@ -173,6 +267,29 @@
       ]
     }
   },
+  "brihadisvara-temple": {
+    "digest": "dccf8161a7e6239a2663394e53ca9c7064cac7ab520a214538e990c677513efa",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "Brihadisvara Temple",
+      "inception": [
+        1003
+      ],
+      "opened": [
+        1010
+      ],
+      "countries": [
+        "Q668"
+      ],
+      "architects": []
+    },
+    "route": "download",
+    "note": "The Chola temple completed in 1010 under Rajaraja I. Sculpture, murals and inscriptions are not reproduced. The design is out of copyright by age. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://en.wikipedia.org/wiki/Brihadisvara_Temple,_Thanjavur",
+    "additional": [
+      "https://whc.unesco.org/en/list/250/"
+    ]
+  },
   "brooklyn-bridge": {
     "digest": "7ed7cf5b1e0ccbb2f907e8d89d6467cb245bd0353c8b12c020d695ab1a1bd111",
     "checked": "2026-12-30",
@@ -206,6 +323,42 @@
       ],
       "websites": []
     }
+  },
+  "buckingham-palace": {
+    "digest": "92c39741d5d17ef305f547f7627e5ceae63ae7b1248b9a2ea88a7c97f3879201",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "Buckingham Palace",
+      "inception": [
+        1847
+      ],
+      "opened": [
+        1913
+      ],
+      "countries": [
+        "Q145"
+      ],
+      "architects": [
+        {
+          "name": "Edward Blore",
+          "human": true,
+          "died": [
+            1879
+          ]
+        },
+        {
+          "name": "Aston Webb",
+          "human": true,
+          "died": [
+            1930
+          ]
+        }
+      ]
+    },
+    "route": "download",
+    "note": "The palace with Edward Blore’s east wing of 1847 to 1849 and Aston Webb’s facade of 1913. Webb died in 1930. Railings, forecourt, guards and royal emblems are omitted. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://en.wikipedia.org/wiki/Buckingham_Palace",
+    "additional": []
   },
   "cape-hatteras-light": {
     "digest": "9512eb23db9a86bc12d52221cb913d5b3448d9362d1dc253d72b2d9386cb0908",
@@ -256,9 +409,47 @@
       "websites": []
     }
   },
+  "chateau-frontenac": {
+    "digest": "8f3a78cc91a67b49719c263d239155449fcffd62da6fba4ee9433cc57b09d4e5",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "Château Frontenac",
+      "inception": [
+        1892
+      ],
+      "opened": [
+        1893
+      ],
+      "countries": [
+        "Q16"
+      ],
+      "architects": [
+        {
+          "name": "Bruce Price",
+          "human": true,
+          "died": [
+            1903
+          ]
+        },
+        {
+          "name": "William Sutherland Maxwell",
+          "human": true,
+          "died": [
+            1952
+          ]
+        }
+      ]
+    },
+    "route": "preview",
+    "note": "The hotel by Bruce Price, who died in 1903, with the tower by William Sutherland Maxwell, who died in 1952. The indoor pool wing of 1993 is not modeled as such. The building is used as a hotel, so no hotel name, logo or sign appears. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Frontenac",
+    "additional": [
+      "https://whc.unesco.org/en/list/300/"
+    ]
+  },
   "cn-tower": {
-    "digest": "535645ab2417fe830a2407fbf1c40f100a5bc8df39607bfe01714c82ae1a76e1",
-    "checked": "2026-12-31",
+    "digest": "a7b4d77f23c20610b94a438bee91517d0b3fc6c257eac972ecad6a2ac6808833",
+    "checked": "2027-01-01",
     "facts": {
       "name": "CN Tower",
       "inception": [
@@ -273,17 +464,14 @@
       "architects": []
     },
     "route": "preview",
-    "note": "Original procedural study submitted for display review. The two GLBs reproduce from the recipe. References inform dimensions and appearance only. No imported images, logos, textures or external meshes. The contributor did not request a download listing.",
-    "source": "https://github.com/AlbertAZ1992/every-landmark/blob/10c89185f556633726427fa6bd51c1ddcfba6851/models/cn-tower/LICENSE",
+    "note": "Original procedural study (revision 2) submitted for display review. Both GLBs reproduce from recipe.json. References inform dimensions and appearance only; no imported images, logos, textures or external meshes. Listed as a 3D preview without website downloads.",
+    "source": "https://github.com/AlbertAZ1992/every-landmark/blob/2525749d49549fc2d646e4a7a34224fe490f2c2f/models/cn-tower/LICENSE",
     "additional": [
       "https://github.com/AlbertAZ1992/every-landmark/pull/52",
+      "https://github.com/AlbertAZ1992/every-landmark/pull/56",
       "https://www.cntower.ca/plan-your-visit/at-the-tower/common-questions",
-      "https://www.cntower.ca/explore-the-tower",
-      "https://www.cntower.ca/media/2226/download",
       "https://www.cntower.ca/policies/image-use-policy",
-      "https://www.cntower.ca/media-and-commercial-use/commercial-use",
-      "https://ewh.ieee.org/reg/7/millennium/cntower/cntower_overview.html",
-      "https://eic-ici.ca/honours_award/cit12/CN.pdf"
+      "https://www.cntower.ca/media-and-commercial-use/commercial-use"
     ]
   },
   "cologne-cathedral": {
@@ -452,6 +640,118 @@
       "websites": []
     }
   },
+  "frauenkirche-dresden": {
+    "digest": "84dabcb63c503f7297f7b91849fca83309632ce7884478b142bb615a2e0f59b9",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "Frauenkirche",
+      "inception": [
+        1726
+      ],
+      "opened": [
+        1743
+      ],
+      "countries": [
+        "Q183"
+      ],
+      "architects": [
+        {
+          "name": "George Bähr",
+          "human": true,
+          "died": [
+            1738
+          ]
+        }
+      ]
+    },
+    "route": "preview",
+    "note": "The church by George Bähr, built 1726 to 1743 and rebuilt to his design from 1994 to 2005. The Luther monument is omitted. No logo or name mark of the foundation is used. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://en.wikipedia.org/wiki/Frauenkirche,_Dresden",
+    "additional": []
+  },
+  "frauenkirche-munich": {
+    "digest": "846495b97872816ff494e28f9aaaf5d3c039f5af274fee88af468a7da3b9f990",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "Frauenkirche",
+      "inception": [
+        1468
+      ],
+      "opened": [
+        1525
+      ],
+      "countries": [
+        "Q183"
+      ],
+      "architects": [
+        {
+          "name": "Jörg von Halsbach",
+          "human": true,
+          "died": [
+            1488
+          ]
+        }
+      ]
+    },
+    "route": "download",
+    "note": "The late Gothic cathedral by Jörg von Halsbach with tower domes of 1525. The design is out of copyright by age. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://en.wikipedia.org/wiki/Munich_Frauenkirche",
+    "additional": []
+  },
+  "gate-of-supreme-harmony": {
+    "digest": "762d81bf21f02f25c2ec56ae9c3086c85c11d22b58305ca0aac1f24269526335",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "Gate of Supreme Harmony",
+      "inception": [
+        1889
+      ],
+      "opened": [
+        1894
+      ],
+      "countries": [
+        "Q148"
+      ],
+      "architects": []
+    },
+    "route": "download",
+    "note": "The palace gate rebuilt by 1894 after a fire, with the side gates in the same line. The hall sign is not reproduced. The design is out of copyright by age. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://en.wikipedia.org/wiki/Gate_of_Supreme_Harmony",
+    "additional": [
+      "https://whc.unesco.org/en/list/439/"
+    ]
+  },
+  "gateway-arch": {
+    "digest": "d4881647e8cd7ae84d6ac7b962764ab031ad95b1d4c269c4b88c24946538dcf3",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "Gateway Arch",
+      "inception": [
+        1963
+      ],
+      "opened": [
+        1965
+      ],
+      "countries": [
+        "Q30"
+      ],
+      "architects": [
+        {
+          "name": "Eero Saarinen",
+          "human": true,
+          "died": [
+            1961
+          ]
+        }
+      ]
+    },
+    "route": "preview",
+    "note": "The arch designed by Eero Saarinen in 1947 and completed in 1965. United States copyright covers buildings only when they were created on or after 1 December 1990 or existed only as unpublished plans on that day. As the arch might also be seen as a sculptural monument, please look at this point. The circular on architectural works is linked. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://en.wikipedia.org/wiki/Gateway_Arch",
+    "additional": [
+      "https://www.copyright.gov/circs/circ41.pdf"
+    ]
+  },
   "geunjeongjeon": {
     "digest": "d87ed449db4474d069874afb00193ecc909dc3c58e2dca6acaab70ca51f89536",
     "qid": "Q10855678",
@@ -527,6 +827,71 @@
       "https://www.goldengate.org/exhibits/engineering-the-design/"
     ]
   },
+  "gur-e-amir": {
+    "digest": "50e0132bcc5ff04a7e2bbd07ea1aa786000ef42237ac553a7b33a2decf0ad551",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "Gur-e-Amir",
+      "inception": [
+        1403
+      ],
+      "opened": [
+        1404
+      ],
+      "countries": [
+        "Q265"
+      ],
+      "architects": []
+    },
+    "route": "download",
+    "note": "The mausoleum of Timur from 1403 to 1404, in its restored state. Inscriptions are reduced to plain shapes. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://en.wikipedia.org/wiki/Gur-e-Amir",
+    "additional": [
+      "https://whc.unesco.org/en/list/603/"
+    ]
+  },
+  "gwanghwamun": {
+    "digest": "43593aa94610f12a1003c3b4551137e3e489238124045dea3cf31e5c3c4c97e5",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "Gwanghwamun",
+      "inception": [
+        1395
+      ],
+      "opened": [
+        1865
+      ],
+      "countries": [
+        "Q884"
+      ],
+      "architects": []
+    },
+    "route": "download",
+    "note": "The main gate of Gyeongbokgung in the traditional wooden form restored in 2010. The signboard carries no lettering. The haetae statues and the modern street are omitted. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://en.wikipedia.org/wiki/Gwanghwamun",
+    "additional": []
+  },
+  "gyeonghoeru": {
+    "digest": "89d6844c88349c8cac9f5f1627e3a956784cd28e5e7964897bf55795da6269c4",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "Gyeonghoeru",
+      "inception": [
+        1867
+      ],
+      "opened": [
+        1867
+      ],
+      "countries": [
+        "Q884"
+      ],
+      "architects": []
+    },
+    "route": "download",
+    "note": "The royal pavilion as rebuilt in 1867 in the Gyeongbokgung palace. The design is out of copyright by age. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://en.wikipedia.org/wiki/Gyeonghoeru",
+    "additional": []
+  },
   "hagia-sophia": {
     "digest": "fb33a881bf0da3a800b3b1f807dcc1fc098b06f1f196360f1689039c77c7f417",
     "checked": "2026-12-31",
@@ -581,6 +946,58 @@
     ],
     "note": "Beijing’s park authority describes a round hall with three blue roof tiers. Check the rebuilt exterior separately from painted decoration. The study uses plain tiles and symbolic railings."
   },
+  "hall-of-supreme-harmony": {
+    "digest": "0f79a8c20157b5fc549c149541842e98f603bf7eacd81c71a77dadf903ce759c",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "Hall of Supreme Harmony",
+      "inception": [
+        1695
+      ],
+      "opened": [
+        1697
+      ],
+      "countries": [
+        "Q148"
+      ],
+      "architects": []
+    },
+    "route": "download",
+    "note": "The hall as last rebuilt from 1695 to 1697, together with the two halls behind it on the shared terrace. The carved ramp and the hall signs are not reproduced. The design is out of copyright by age. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://en.wikipedia.org/wiki/Hall_of_Supreme_Harmony",
+    "additional": [
+      "https://whc.unesco.org/en/list/439/"
+    ]
+  },
+  "heidelberg-castle": {
+    "digest": "2fcad68c55edb86f289a4cdf27ef5dbefb8185dd5e01ef0b0fb16a120615153d",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "Heidelberg Castle",
+      "inception": [
+        1214
+      ],
+      "opened": [
+        1900
+      ],
+      "countries": [
+        "Q183"
+      ],
+      "architects": [
+        {
+          "name": "Carl Schäfer",
+          "human": true,
+          "died": [
+            1908
+          ]
+        }
+      ]
+    },
+    "route": "download",
+    "note": "The palace ruined in 1689 and 1693, with the Friedrich Building restored by Carl Schäfer from 1897 to 1900. Facade statues are only hinted at. The design is out of copyright by age. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://en.wikipedia.org/wiki/Heidelberg_Castle",
+    "additional": []
+  },
   "himeji-keep": {
     "digest": "184c8170d263da941a28e90c30fa5446f4689ef83efd89507bcb0e17e0be5103",
     "checked": "2026-12-31",
@@ -603,6 +1020,35 @@
       "https://www.cric.or.jp/english/doc/LawOfJapan_202603.pdf#page=54"
     ]
   },
+  "hohenzollern-castle": {
+    "digest": "e98d4c24bfc8ac9950d5b8aab85ae351012ce687cdf6b5c39030aaba3df6b61e",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "Hohenzollern Castle",
+      "inception": [
+        1850
+      ],
+      "opened": [
+        1867
+      ],
+      "countries": [
+        "Q183"
+      ],
+      "architects": [
+        {
+          "name": "Friedrich August Stüler",
+          "human": true,
+          "died": [
+            1865
+          ]
+        }
+      ]
+    },
+    "route": "download",
+    "note": "The Gothic Revival castle by Friedrich August Stüler, built 1850 to 1867. Coats of arms and flags are omitted. The design is out of copyright by age. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://en.wikipedia.org/wiki/Hohenzollern_Castle",
+    "additional": []
+  },
   "holstentor": {
     "digest": "168c33bdf392bef428a15fa35fbd8239f826d3d4e5c634835c05396da735962e",
     "qid": "Q321229",
@@ -624,6 +1070,29 @@
     "additional": [
       "https://en.wikipedia.org/wiki/Holstentor",
       "https://eur-lex.europa.eu/eli/dir/2006/116/oj/eng"
+    ]
+  },
+  "humayuns-tomb": {
+    "digest": "8f94d8600aec01efe8834b28f9cdf15c826aa9718bb162b5124c4d79c9c66dbb",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "Humayun’s Tomb",
+      "inception": [
+        1565
+      ],
+      "opened": [
+        1572
+      ],
+      "countries": [
+        "Q668"
+      ],
+      "architects": []
+    },
+    "route": "download",
+    "note": "The Mughal tomb of 1565 to 1572 by Mirak Mirza Ghiyas and his son. The design is out of copyright by age. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://en.wikipedia.org/wiki/Humayun%27s_Tomb",
+    "additional": [
+      "https://whc.unesco.org/en/list/232/"
     ]
   },
   "independence-hall": {
@@ -707,6 +1176,29 @@
     "additional": [
       "https://en.wikipedia.org/wiki/Itsukushima_Shrine",
       "https://www.cric.or.jp/english/doc/LawOfJapan_202603.pdf#page=54"
+    ]
+  },
+  "kalan-mosque": {
+    "digest": "6bb08bbe68071c64cf0f64af3da98ad8f4fb888107182f2951e7fba5a852c00e",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "Kalan Mosque and Minaret",
+      "inception": [
+        1127
+      ],
+      "opened": [
+        1515
+      ],
+      "countries": [
+        "Q265"
+      ],
+      "architects": []
+    },
+    "route": "download",
+    "note": "The mosque completed in 1515 and the minaret of 1127. The Mir-i-Arab Madrasa opposite is omitted. The design is out of copyright by age. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://en.wikipedia.org/wiki/Po-i-Kalyan",
+    "additional": [
+      "https://whc.unesco.org/en/list/602/"
     ]
   },
   "lincoln-memorial": {
@@ -799,6 +1291,58 @@
       "https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html",
       "https://www.xuhui.gov.cn/xhda/xhda/xhbl/xhqz/2017/03/24/d_105517.html",
       "https://i.ifeng.com/c/8tggXGQkBFe"
+    ]
+  },
+  "meridian-gate": {
+    "digest": "94619428b5774ca9b3a4a05c51a877db76f93188e28521715a9cc820af38f0d5",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "Meridian Gate",
+      "inception": [
+        1420
+      ],
+      "opened": [
+        1420
+      ],
+      "countries": [
+        "Q148"
+      ],
+      "architects": []
+    },
+    "route": "download",
+    "note": "The southern entrance of the Forbidden City with its Five Phoenix Turrets. Signs and visitor barriers are omitted. The design is out of copyright by age. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://en.wikipedia.org/wiki/Meridian_Gate",
+    "additional": [
+      "https://whc.unesco.org/en/list/439/"
+    ]
+  },
+  "mont-saint-michel": {
+    "digest": "df8fff06eba3084aa51ed9aa1557d6106e822f86748a391f824d0fc4dbaa3e90",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "Mont-Saint-Michel",
+      "inception": [
+        1023
+      ],
+      "opened": [],
+      "countries": [
+        "Q142"
+      ],
+      "architects": [
+        {
+          "name": "Victor Petitgrand",
+          "human": true,
+          "died": [
+            1898
+          ]
+        }
+      ]
+    },
+    "route": "download",
+    "note": "The tidal island with its abbey of the 11th to 13th century and the village below. The spire and statue date from the 1890s. The bridge, car parks and signs are omitted. The design is out of copyright by age. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://en.wikipedia.org/wiki/Mont-Saint-Michel",
+    "additional": [
+      "https://whc.unesco.org/en/list/80/"
     ]
   },
   "notre-dame": {
@@ -912,6 +1456,68 @@
       "https://eur-lex.europa.eu/eli/dir/2006/116/oj/eng"
     ]
   },
+  "palace-of-westminster": {
+    "digest": "9206926c9b7b563b91a33fc2dfadd784189845720256f6cd2844aa4549523a6e",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "Palace of Westminster",
+      "inception": [
+        1840
+      ],
+      "opened": [
+        1876
+      ],
+      "countries": [
+        "Q145"
+      ],
+      "architects": [
+        {
+          "name": "Charles Barry",
+          "human": true,
+          "died": [
+            1860
+          ]
+        },
+        {
+          "name": "Augustus Pugin",
+          "human": true,
+          "died": [
+            1852
+          ]
+        }
+      ]
+    },
+    "route": "download",
+    "note": "The palace by Charles Barry and Augustus Pugin, built 1840 to 1876, shown as a whole. The library already has Elizabeth Tower as a single tower. Here it is only one end of the complex, in lower detail. No modern security buildings. The design is out of copyright by age. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://en.wikipedia.org/wiki/Palace_of_Westminster",
+    "additional": [
+      "https://whc.unesco.org/en/list/426/"
+    ]
+  },
+  "parthenon": {
+    "digest": "43f1fbe51fd673c668a8d13cc097bbc6c162b3e674c76234e31968b90206e66f",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "Parthenon",
+      "inception": [
+        -447
+      ],
+      "opened": [
+        -432
+      ],
+      "countries": [
+        "Q41"
+      ],
+      "architects": []
+    },
+    "route": "preview",
+    "note": "The temple of 447 to 432 BC as a ruin with completed gable outlines. Pediment sculpture, metopes and frieze figures are omitted, as are cranes and scaffolding. The design is ancient, but Greek law 4858/2021 regulates commercial depictions of monuments separately from copyright. A legal commentary is linked for review. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://whc.unesco.org/en/list/404/",
+    "additional": [
+      "https://en.wikipedia.org/wiki/Parthenon",
+      "https://www.ilnipinsider.com/2025/02/greek-monuments-in-advertising/"
+    ]
+  },
   "peace-tower": {
     "digest": "f85dc888f0b9b10864106c03b8df2f079d5d81347df56344bd876d5b254e0794",
     "qid": "Q3533602",
@@ -963,6 +1569,29 @@
     "source": "https://whc.unesco.org/en/list/326/",
     "additional": [
       "https://en.wikipedia.org/wiki/Al-Khazneh"
+    ]
+  },
+  "potala-palace": {
+    "digest": "b3c3fd15e0224cf242fb65418de0b99b664b193dede28e45cb2ab192c4e21fc8",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "Potala Palace",
+      "inception": [
+        1645
+      ],
+      "opened": [
+        1694
+      ],
+      "countries": [
+        "Q148"
+      ],
+      "architects": []
+    },
+    "route": "download",
+    "note": "The White Palace begun in 1645 and the Red Palace of 1690 to 1694. Religious objects and banners are omitted. The design is out of copyright by age. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://en.wikipedia.org/wiki/Potala_Palace",
+    "additional": [
+      "https://whc.unesco.org/en/list/707/"
     ]
   },
   "queen-victoria-building": {
@@ -1060,6 +1689,111 @@
       "https://eur-lex.europa.eu/eli/dir/2006/116/oj/eng"
     ]
   },
+  "sacre-coeur": {
+    "digest": "2f0a68c43e9f166fdb7660e77dfb881226491a0a51d317e3ad7e915bea8c6ded",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "Sacré-Cœur",
+      "inception": [
+        1875
+      ],
+      "opened": [
+        1914
+      ],
+      "countries": [
+        "Q142"
+      ],
+      "architects": [
+        {
+          "name": "Paul Abadie",
+          "human": true,
+          "died": [
+            1884
+          ]
+        },
+        {
+          "name": "Lucien Magne",
+          "human": true,
+          "died": [
+            1916
+          ]
+        }
+      ]
+    },
+    "route": "download",
+    "note": "The basilica designed by Paul Abadie, who died in 1884, and finished by several successors in 1914. The exterior only, without the interior mosaic of later date. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://en.wikipedia.org/wiki/Sacr%C3%A9-C%C5%93ur,_Paris",
+    "additional": []
+  },
+  "shah-mosque-isfahan": {
+    "digest": "2026b42ae96e471fb1ebef030fb37c43bfbfd03f83c93c1d61b6e7718ef2b7b3",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "Shah Mosque",
+      "inception": [
+        1611
+      ],
+      "opened": [
+        1629
+      ],
+      "countries": [
+        "Q794"
+      ],
+      "architects": []
+    },
+    "route": "download",
+    "note": "The mosque begun in 1611 under Ali Akbar Isfahani. Neighbouring buildings are omitted. Inscriptions are reduced to plain bands. The design is out of copyright by age. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://en.wikipedia.org/wiki/Shah_Mosque_(Isfahan)",
+    "additional": [
+      "https://whc.unesco.org/en/list/115/"
+    ]
+  },
+  "sheikh-lotfollah-mosque": {
+    "digest": "da24cb161570514f20d72e90cc2a26f525a2d71de64bd42f1ccc01123c586215",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "Sheikh Lotfollah Mosque",
+      "inception": [
+        1603
+      ],
+      "opened": [
+        1619
+      ],
+      "countries": [
+        "Q794"
+      ],
+      "architects": []
+    },
+    "route": "download",
+    "note": "The mosque of 1603 to 1619 by Muhammad Reza. Inscriptions are reduced to plain bands. The design is out of copyright by age. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://en.wikipedia.org/wiki/Sheikh_Lotfollah_Mosque",
+    "additional": [
+      "https://whc.unesco.org/en/list/115/"
+    ]
+  },
+  "sher-dor-madrasa": {
+    "digest": "f55b4a35e7427597bba5223d45e0d20df178686d57ba638e33ac1f1b1513d301",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "Sher-Dor Madrasa",
+      "inception": [
+        1619
+      ],
+      "opened": [
+        1636
+      ],
+      "countries": [
+        "Q265"
+      ],
+      "architects": []
+    },
+    "route": "download",
+    "note": "The madrasa of 1619 to 1636 on the Registan square. Inscriptions are reduced to plain bands. The design is out of copyright by age. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://en.wikipedia.org/wiki/Registan",
+    "additional": [
+      "https://whc.unesco.org/en/list/603/"
+    ]
+  },
   "songyue-pagoda": {
     "digest": "ba1d64dcbbf1c98acc9d7c088685c8d18bb0be64b3fbc4f1b7493d9eca9c989b",
     "checked": "2026-12-30",
@@ -1137,6 +1871,29 @@
       "https://en.wikipedia.org/wiki/St_Paul%27s_Cathedral",
       "https://en.wikipedia.org/wiki/Christopher_Wren",
       "https://www.gov.uk/copyright/how-long-copyright-lasts"
+    ]
+  },
+  "st-stephens-cathedral": {
+    "digest": "fbd51d113a5029a60d858489465111e00794624cf58c205a7048d6a2e172f26d",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "St. Stephen’s Cathedral",
+      "inception": [
+        1137
+      ],
+      "opened": [
+        1433
+      ],
+      "countries": [
+        "Q40"
+      ],
+      "architects": []
+    },
+    "route": "download",
+    "note": "The cathedral with its south tower finished in 1433. The roof was rebuilt after the fire of 1945 with the traditional pattern. The design is out of copyright by age. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://en.wikipedia.org/wiki/St._Stephen%27s_Cathedral,_Vienna",
+    "additional": [
+      "https://whc.unesco.org/en/list/1033/"
     ]
   },
   "statue-of-liberty": {
@@ -1257,6 +2014,49 @@
       "https://www.wipo.int/wipolex/en/legislation/details/22674"
     ]
   },
+  "sydney-harbour-bridge": {
+    "digest": "b4a9798746a40f89c5797fa76fb95a961320f8474613d7f201067574a05c21e4",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "Sydney Harbour Bridge",
+      "inception": [
+        1923
+      ],
+      "opened": [
+        1932
+      ],
+      "countries": [
+        "Q408"
+      ],
+      "architects": [
+        {
+          "name": "John Bradfield",
+          "human": true,
+          "died": [
+            1943
+          ]
+        },
+        {
+          "name": "Ralph Freeman",
+          "human": true,
+          "died": [
+            1950
+          ]
+        },
+        {
+          "name": "Thomas Tait",
+          "human": true,
+          "died": [
+            1954
+          ]
+        }
+      ]
+    },
+    "route": "preview",
+    "note": "The bridge opened in 1932, built by Dorman Long under John Bradfield and Ralph Freeman, with pylons by Thomas Tait. They died in 1943, 1950 and 1954. Traffic, signs and lighting are omitted. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://en.wikipedia.org/wiki/Sydney_Harbour_Bridge",
+    "additional": []
+  },
   "taj-mahal": {
     "digest": "4ec8d2afebeee16840c9c39d6b93884a224a1def907306d0c5e0bd1578057e41",
     "checked": "2026-12-31",
@@ -1286,6 +2086,53 @@
     "source": "https://whc.unesco.org/en/list/252/",
     "additional": [
       "https://en.wikipedia.org/wiki/Taj_Mahal"
+    ]
+  },
+  "tilya-kori-madrasa": {
+    "digest": "321e97f23a74240a72454f55536be198553574f27e4a058a0fc9752d7d07f596",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "Tilya-Kori Madrasa",
+      "inception": [
+        1646
+      ],
+      "opened": [
+        1660
+      ],
+      "countries": [
+        "Q265"
+      ],
+      "architects": []
+    },
+    "route": "download",
+    "note": "The madrasa and mosque of 1646 to 1660 on the Registan square, with the outer dome completed in the 20th century restoration. The gilded interior is not modeled. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://en.wikipedia.org/wiki/Registan",
+    "additional": [
+      "https://whc.unesco.org/en/list/603/"
+    ]
+  },
+  "todai-ji-nandaimon": {
+    "digest": "881075340e9174d5b9642dab6c905069860bc7f0d5d687c6eb6d7ebc2d7936fc",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "Tōdai-ji Nandaimon",
+      "inception": [
+        1199
+      ],
+      "opened": [
+        1203
+      ],
+      "countries": [
+        "Q17"
+      ],
+      "architects": []
+    },
+    "route": "download",
+    "note": "The Great South Gate completed in 1203. The guardian statues inside are not modeled. The temple is an active religious site, and I found no published rule about models of the gate. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://www.todaiji.or.jp/en/information/nandaimon/",
+    "additional": [
+      "https://en.wikipedia.org/wiki/T%C5%8Ddai-ji",
+      "https://whc.unesco.org/en/list/870/"
     ]
   },
   "toji-pagoda": {
@@ -1390,6 +2237,35 @@
       "https://ice.org.uk/what-is-civil-engineering/infrastructure-projects/tower-bridge"
     ]
   },
+  "ulm-minster": {
+    "digest": "36b96b1b0ef06f1e9c48b7ba4404ddf0ec5a945ad1961e65bc76439b07ffea79",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "Ulm Minster",
+      "inception": [
+        1377
+      ],
+      "opened": [
+        1890
+      ],
+      "countries": [
+        "Q183"
+      ],
+      "architects": [
+        {
+          "name": "August von Beyer",
+          "human": true,
+          "died": [
+            1899
+          ]
+        }
+      ]
+    },
+    "route": "download",
+    "note": "The Gothic church begun in 1377, with its spire completed in 1890. The design is out of copyright by age. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://en.wikipedia.org/wiki/Ulm_Minster",
+    "additional": []
+  },
   "us-capitol": {
     "digest": "ac6a3e6ff3bfb20bb775593ea2ea8d2cdee46cd954306136a1bfc5e1dd957762",
     "checked": "2026-12-30",
@@ -1416,6 +2292,42 @@
         "https://www.capitol.gov/"
       ]
     }
+  },
+  "victoria-memorial": {
+    "digest": "18aa6ae2b324004d9c04025ec9ef75429898154222079cf3ca69f4c1e25aa7f4",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "Victoria Memorial",
+      "inception": [
+        1901
+      ],
+      "opened": [
+        1911
+      ],
+      "countries": [
+        "Q145"
+      ],
+      "architects": [
+        {
+          "name": "Thomas Brock",
+          "human": true,
+          "died": [
+            1922
+          ]
+        },
+        {
+          "name": "Aston Webb",
+          "human": true,
+          "died": [
+            1930
+          ]
+        }
+      ]
+    },
+    "route": "download",
+    "note": "The memorial by Thomas Brock, unveiled in 1911 and completed in 1924. Brock died in 1922, so his sculpture is out of copyright. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://en.wikipedia.org/wiki/Victoria_Memorial,_London",
+    "additional": []
   },
   "washington-monument": {
     "digest": "2320471c259d3742f968028efc298ed5f071568e7192c9f23f01038b7d998123",
@@ -1472,6 +2384,60 @@
         "https://www.nps.gov/wamo/index.htm"
       ]
     }
+  },
+  "wat-arun": {
+    "digest": "33ab1087eb81232796e27a76e0bd14c12fee3deb7dd08285cc159cd177648f4a",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "Wat Arun",
+      "inception": [
+        1824
+      ],
+      "opened": [
+        1851
+      ],
+      "countries": [
+        "Q869"
+      ],
+      "architects": []
+    },
+    "route": "download",
+    "note": "The central prang completed in 1851 with its four satellite towers. The ordination hall and other temple buildings are omitted. The site is an active temple. The Thai monuments act is linked. I found no rule on models of buildings in it. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://en.wikipedia.org/wiki/Wat_Arun",
+    "additional": [
+      "https://www.wipo.int/wipolex/en/text/498636"
+    ]
+  },
+  "white-house": {
+    "digest": "2f44529a810bb1662bd47348d936d292cadaaf3f9994f52c9db99bca7d762074",
+    "checked": "2027-01-01",
+    "facts": {
+      "name": "White House",
+      "inception": [
+        1792
+      ],
+      "opened": [
+        1800
+      ],
+      "countries": [
+        "Q30"
+      ],
+      "architects": [
+        {
+          "name": "James Hoban",
+          "human": true,
+          "died": [
+            1831
+          ]
+        }
+      ]
+    },
+    "route": "download",
+    "note": "The residence by James Hoban with its porticos of 1824 and 1830. East Wing, West Wing, fences and security structures are omitted. No seal or flag is shown. An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library. No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+    "source": "https://whitehousehistory.org/press-room-old/white-house-dimensions",
+    "additional": [
+      "https://en.wikipedia.org/wiki/White_House"
+    ]
   },
   "white-tower": {
     "digest": "bd5747caac41cf6f9bd85719589fd367a30af1f656377ac4ec20ec97e383b8fd",

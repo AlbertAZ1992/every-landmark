@@ -113,13 +113,71 @@ for the license, creator credits and sources.
 | New York | Moscow | Amesbury |
 | [Near](../models/statue-of-liberty/near.glb) · [Far](../models/statue-of-liberty/far.glb) | [Near](../models/st-basils-cathedral/near.glb) · [Far](../models/st-basils-cathedral/far.glb) | [Near](../models/stonehenge/near.glb) · [Far](../models/stonehenge/far.glb) |
 
+## More in Europe & Türkiye
+
+| [Bran Castle](../models/bran-castle/) | [Buckingham Palace](../models/buckingham-palace/) | [Frauenkirche](../models/frauenkirche-dresden/) | [Frauenkirche](../models/frauenkirche-munich/) |
+| :---: | :---: | :---: | :---: |
+| [![Bran Castle](collection/bran-castle.webp)](../models/bran-castle/) | [![Buckingham Palace](collection/buckingham-palace.webp)](../models/buckingham-palace/) | [![Frauenkirche](collection/frauenkirche-dresden.webp)](../models/frauenkirche-dresden/) | [![Frauenkirche](collection/frauenkirche-munich.webp)](../models/frauenkirche-munich/) |
+| Bran | London | Dresden | Munich |
+| [Near](../models/bran-castle/near.glb) · [Far](../models/bran-castle/far.glb) | [Near](../models/buckingham-palace/near.glb) · [Far](../models/buckingham-palace/far.glb) | [Near](../models/frauenkirche-dresden/near.glb) · [Far](../models/frauenkirche-dresden/far.glb) | [Near](../models/frauenkirche-munich/near.glb) · [Far](../models/frauenkirche-munich/far.glb) |
+
+| [Heidelberg Castle](../models/heidelberg-castle/) | [Hohenzollern Castle](../models/hohenzollern-castle/) | [Mont-Saint-Michel](../models/mont-saint-michel/) | [Palace of Westminster](../models/palace-of-westminster/) |
+| :---: | :---: | :---: | :---: |
+| [![Heidelberg Castle](collection/heidelberg-castle.webp)](../models/heidelberg-castle/) | [![Hohenzollern Castle](collection/hohenzollern-castle.webp)](../models/hohenzollern-castle/) | [![Mont-Saint-Michel](collection/mont-saint-michel.webp)](../models/mont-saint-michel/) | [![Palace of Westminster](collection/palace-of-westminster.webp)](../models/palace-of-westminster/) |
+| Heidelberg | Bisingen | Le Mont-Saint-Michel | London |
+| [Near](../models/heidelberg-castle/near.glb) · [Far](../models/heidelberg-castle/far.glb) | [Near](../models/hohenzollern-castle/near.glb) · [Far](../models/hohenzollern-castle/far.glb) | [Near](../models/mont-saint-michel/near.glb) · [Far](../models/mont-saint-michel/far.glb) | [Near](../models/palace-of-westminster/near.glb) · [Far](../models/palace-of-westminster/far.glb) |
+
+| [Parthenon](../models/parthenon/) | [Sacré-Cœur](../models/sacre-coeur/) | [St. Stephen’s Cathedral](../models/st-stephens-cathedral/) | [Ulm Minster](../models/ulm-minster/) |
+| :---: | :---: | :---: | :---: |
+| [![Parthenon](collection/parthenon.webp)](../models/parthenon/) | [![Sacré-Cœur](collection/sacre-coeur.webp)](../models/sacre-coeur/) | [![St. Stephen’s Cathedral](collection/st-stephens-cathedral.webp)](../models/st-stephens-cathedral/) | [![Ulm Minster](collection/ulm-minster.webp)](../models/ulm-minster/) |
+| Athens | Paris | Vienna | Ulm |
+| [Near](../models/parthenon/near.glb) · [Far](../models/parthenon/far.glb) | [Near](../models/sacre-coeur/near.glb) · [Far](../models/sacre-coeur/far.glb) | [Near](../models/st-stephens-cathedral/near.glb) · [Far](../models/st-stephens-cathedral/far.glb) | [Near](../models/ulm-minster/near.glb) · [Far](../models/ulm-minster/far.glb) |
+
+| [Victoria Memorial](../models/victoria-memorial/) |
+| :---: |
+| [![Victoria Memorial](collection/victoria-memorial.webp)](../models/victoria-memorial/) |
+| London |
+| [Near](../models/victoria-memorial/near.glb) · [Far](../models/victoria-memorial/far.glb) |
+
+## More in Asia, Middle East & Oceania
+
+| [Ali Qapu](../models/ali-qapu/) | [Bayon](../models/bayon/) | [Bibi-Khanym Mosque](../models/bibi-khanym-mosque/) | [Brihadisvara Temple](../models/brihadisvara-temple/) |
+| :---: | :---: | :---: | :---: |
+| [![Ali Qapu](collection/ali-qapu.webp)](../models/ali-qapu/) | [![Bayon](collection/bayon.webp)](../models/bayon/) | [![Bibi-Khanym Mosque](collection/bibi-khanym-mosque.webp)](../models/bibi-khanym-mosque/) | [![Brihadisvara Temple](collection/brihadisvara-temple.webp)](../models/brihadisvara-temple/) |
+| Isfahan | Siem Reap | Samarkand | Thanjavur |
+| [Near](../models/ali-qapu/near.glb) · [Far](../models/ali-qapu/far.glb) | [Near](../models/bayon/near.glb) · [Far](../models/bayon/far.glb) | [Near](../models/bibi-khanym-mosque/near.glb) · [Far](../models/bibi-khanym-mosque/far.glb) | [Near](../models/brihadisvara-temple/near.glb) · [Far](../models/brihadisvara-temple/far.glb) |
+
+| [Gate of Supreme Harmony](../models/gate-of-supreme-harmony/) | [Gur-e-Amir](../models/gur-e-amir/) | [Gwanghwamun](../models/gwanghwamun/) | [Gyeonghoeru](../models/gyeonghoeru/) |
+| :---: | :---: | :---: | :---: |
+| [![Gate of Supreme Harmony](collection/gate-of-supreme-harmony.webp)](../models/gate-of-supreme-harmony/) | [![Gur-e-Amir](collection/gur-e-amir.webp)](../models/gur-e-amir/) | [![Gwanghwamun](collection/gwanghwamun.webp)](../models/gwanghwamun/) | [![Gyeonghoeru](collection/gyeonghoeru.webp)](../models/gyeonghoeru/) |
+| Beijing | Samarkand | Seoul | Seoul |
+| [Near](../models/gate-of-supreme-harmony/near.glb) · [Far](../models/gate-of-supreme-harmony/far.glb) | [Near](../models/gur-e-amir/near.glb) · [Far](../models/gur-e-amir/far.glb) | [Near](../models/gwanghwamun/near.glb) · [Far](../models/gwanghwamun/far.glb) | [Near](../models/gyeonghoeru/near.glb) · [Far](../models/gyeonghoeru/far.glb) |
+
+| [Hall of Supreme Harmony](../models/hall-of-supreme-harmony/) | [Humayun’s Tomb](../models/humayuns-tomb/) | [Kalan Mosque and Minaret](../models/kalan-mosque/) | [Meridian Gate](../models/meridian-gate/) |
+| :---: | :---: | :---: | :---: |
+| [![Hall of Supreme Harmony](collection/hall-of-supreme-harmony.webp)](../models/hall-of-supreme-harmony/) | [![Humayun’s Tomb](collection/humayuns-tomb.webp)](../models/humayuns-tomb/) | [![Kalan Mosque and Minaret](collection/kalan-mosque.webp)](../models/kalan-mosque/) | [![Meridian Gate](collection/meridian-gate.webp)](../models/meridian-gate/) |
+| Beijing | Delhi | Bukhara | Beijing |
+| [Near](../models/hall-of-supreme-harmony/near.glb) · [Far](../models/hall-of-supreme-harmony/far.glb) | [Near](../models/humayuns-tomb/near.glb) · [Far](../models/humayuns-tomb/far.glb) | [Near](../models/kalan-mosque/near.glb) · [Far](../models/kalan-mosque/far.glb) | [Near](../models/meridian-gate/near.glb) · [Far](../models/meridian-gate/far.glb) |
+
+| [Potala Palace](../models/potala-palace/) | [Shah Mosque](../models/shah-mosque-isfahan/) | [Sheikh Lotfollah Mosque](../models/sheikh-lotfollah-mosque/) | [Sher-Dor Madrasa](../models/sher-dor-madrasa/) |
+| :---: | :---: | :---: | :---: |
+| [![Potala Palace](collection/potala-palace.webp)](../models/potala-palace/) | [![Shah Mosque](collection/shah-mosque-isfahan.webp)](../models/shah-mosque-isfahan/) | [![Sheikh Lotfollah Mosque](collection/sheikh-lotfollah-mosque.webp)](../models/sheikh-lotfollah-mosque/) | [![Sher-Dor Madrasa](collection/sher-dor-madrasa.webp)](../models/sher-dor-madrasa/) |
+| Lhasa | Isfahan | Isfahan | Samarkand |
+| [Near](../models/potala-palace/near.glb) · [Far](../models/potala-palace/far.glb) | [Near](../models/shah-mosque-isfahan/near.glb) · [Far](../models/shah-mosque-isfahan/far.glb) | [Near](../models/sheikh-lotfollah-mosque/near.glb) · [Far](../models/sheikh-lotfollah-mosque/far.glb) | [Near](../models/sher-dor-madrasa/near.glb) · [Far](../models/sher-dor-madrasa/far.glb) |
+
+| [Sydney Harbour Bridge](../models/sydney-harbour-bridge/) | [Tilya-Kori Madrasa](../models/tilya-kori-madrasa/) | [Tōdai-ji Nandaimon](../models/todai-ji-nandaimon/) | [Wat Arun](../models/wat-arun/) |
+| :---: | :---: | :---: | :---: |
+| [![Sydney Harbour Bridge](collection/sydney-harbour-bridge.webp)](../models/sydney-harbour-bridge/) | [![Tilya-Kori Madrasa](collection/tilya-kori-madrasa.webp)](../models/tilya-kori-madrasa/) | [![Tōdai-ji Nandaimon](collection/todai-ji-nandaimon.webp)](../models/todai-ji-nandaimon/) | [![Wat Arun](collection/wat-arun.webp)](../models/wat-arun/) |
+| Sydney | Samarkand | Nara | Bangkok |
+| [Near](../models/sydney-harbour-bridge/near.glb) · [Far](../models/sydney-harbour-bridge/far.glb) | [Near](../models/tilya-kori-madrasa/near.glb) · [Far](../models/tilya-kori-madrasa/far.glb) | [Near](../models/todai-ji-nandaimon/near.glb) · [Far](../models/todai-ji-nandaimon/far.glb) | [Near](../models/wat-arun/near.glb) · [Far](../models/wat-arun/far.glb) |
+
 ## More in North America
 
-| [CN Tower](../models/cn-tower/) |
-| :---: |
-| [![CN Tower](collection/cn-tower.webp)](../models/cn-tower/) |
-| Toronto |
-| [Near](../models/cn-tower/near.glb) · [Far](../models/cn-tower/far.glb) |
+| [Château Frontenac](../models/chateau-frontenac/) | [CN Tower](../models/cn-tower/) | [Gateway Arch](../models/gateway-arch/) | [White House](../models/white-house/) |
+| :---: | :---: | :---: | :---: |
+| [![Château Frontenac](collection/chateau-frontenac.webp)](../models/chateau-frontenac/) | [![CN Tower](collection/cn-tower.webp)](../models/cn-tower/) | [![Gateway Arch](collection/gateway-arch.webp)](../models/gateway-arch/) | [![White House](collection/white-house.webp)](../models/white-house/) |
+| Québec City | Toronto | St. Louis | Washington, D.C. |
+| [Near](../models/chateau-frontenac/near.glb) · [Far](../models/chateau-frontenac/far.glb) | [Near](../models/cn-tower/near.glb) · [Far](../models/cn-tower/far.glb) | [Near](../models/gateway-arch/near.glb) · [Far](../models/gateway-arch/far.glb) | [Near](../models/white-house/near.glb) · [Far](../models/white-house/far.glb) |
 
 ## Working with a model
 

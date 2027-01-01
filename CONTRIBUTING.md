@@ -43,10 +43,21 @@ and restricted files out of the issue.
 
 ## Submit a model
 
-**Check permissions before uploading anything.** A public fork or pull request
-already distributes your files. For image-only requests or missing evidence, send
-public reference links in an issue. Follow the [rights guide](skills/everylandmark/references/rights.md)
-and include `rights.json` in each new or revised model folder.
+**Check permissions before uploading anything.** By submitting a pull request, you
+confirm that you created the contributed model files (or hold the rights to grant
+their stated license), that your `rights.json` declaration is accurate, and that
+you are responsible for third-party rights in your submission. A public fork or
+pull request already distributes your files. For image-only requests or missing
+evidence, send public reference links in an issue. Follow the
+[rights guide](skills/everylandmark/references/rights.md) and include
+`rights.json` in each new or revised model folder.
+
+EveryLandmark reserves the right to list a merged study as **3D preview only**
+(with website downloads disabled), place a model on hold, or remove a listing
+upon a rights dispute. Rights holders or contributors can request removal or
+correction at any time via [Report a correction](.github/ISSUE_TEMPLATE/correction.md)
+or by emailing [albertaz1992@gmail.com](mailto:albertaz1992@gmail.com) with the
+model ID, affected files and basis for the request.
 
 **Building from a name?** [Install the Skill](docs/install.md) and ask your agent
 to research the building, create a recipe and render both views. Review the shape

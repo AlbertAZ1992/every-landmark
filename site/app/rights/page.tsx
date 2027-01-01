@@ -56,8 +56,15 @@ export default function Rights() {
         <aside>
           <Shield size={20} trigger="parent" />{" "}
           <span>
-            The project checks files and sources before listing a download. This collection includes
-            AI-assisted reviews. A listing does not imply the building owner’s endorsement.{" "}
+            Contributors remain responsible for confirming rights in their submissions. The project
+            reviews files and sources before listing a download or 3D preview (including AI-assisted
+            reviews) and reserves the right to restrict or remove any listing. A listing does not
+            imply the building owner’s endorsement. Rights holders may request removal or correction
+            via{" "}
+            <a className="textLink" href="mailto:albertaz1992@gmail.com">
+              albertaz1992@gmail.com
+            </a>{" "}
+            or our correction form.{" "}
             <a className="textLink" href="../review.html">
               See an example →
             </a>
