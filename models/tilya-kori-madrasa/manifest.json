@@ -1,0 +1,55 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Tilya-Kori Madrasa",
+  "height": 33.0,
+  "signature": "A wide two-storey arcaded front around a central portal, with one turquoise dome set to the side.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Registan",
+    "https://whc.unesco.org/en/list/603/"
+  ],
+  "estimates": [
+    "No published dimensions were used. The size of about 79 by 74 m and 33 m in height is estimated.",
+    "Tile patterns are reduced to larger plain fields, and the backs of the portals are plain.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24000,
+      "bytes": 1195596,
+      "sha256": "2f2e07bffad679d7af108d86c7a410cae079ffc9bfa00779404105855e4aa498",
+      "min": [
+        -39.349998474121094,
+        0.0,
+        -36.900001525878906
+      ],
+      "max": [
+        39.349998474121094,
+        33.0,
+        36.900001525878906
+      ]
+    },
+    "far": {
+      "triangles": 5500,
+      "bytes": 296148,
+      "sha256": "bb40b4c2e189c41d95326a643ce5149464d3122a5c02ec35d1b8e0423c5bfa5d",
+      "min": [
+        -39.349998474121094,
+        0.0,
+        -36.900001525878906
+      ],
+      "max": [
+        39.349998474121094,
+        33.0,
+        36.900001525878906
+      ]
+    }
+  }
+}

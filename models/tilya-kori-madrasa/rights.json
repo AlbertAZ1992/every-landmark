@@ -1,0 +1,10 @@
+{
+  "origin": "An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library.",
+  "reuse": "No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+  "subject": "The madrasa and mosque of 1646 to 1660 on the Registan square, with the outer dome completed in the 20th century restoration. The gilded interior is not modeled.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Registan",
+    "https://whc.unesco.org/en/list/603/"
+  ],
+  "requested": "download"
+}
