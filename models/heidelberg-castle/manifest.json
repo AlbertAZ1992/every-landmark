@@ -1,0 +1,55 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Heidelberg Castle",
+  "height": 52.0,
+  "signature": "A red sandstone ruin of empty window walls and broken round towers around one restored gabled wing.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Heidelberg_Castle"
+  ],
+  "estimates": [
+    "Overall size and wall heights are estimated. The outline of ruined walls is approximate.",
+    "The split tower and its fallen piece are simplified shapes.",
+    "Terraces, gardens and the slope are omitted.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24000,
+      "bytes": 1423780,
+      "sha256": "84dc32765a0fb7a1d151e90ef573a1eba40c39faa738cf41b307bbb41a2ce1c4",
+      "min": [
+        -87.4531021118164,
+        0.0,
+        -81.0
+      ],
+      "max": [
+        87.4531021118164,
+        52.0,
+        81.0
+      ]
+    },
+    "far": {
+      "triangles": 5501,
+      "bytes": 348376,
+      "sha256": "aeb18c30625cf9ae849917bdc2cf2130d951b5d21a5ad21d61a3aa538f3283c8",
+      "min": [
+        -87.44495391845703,
+        0.0,
+        -81.0
+      ],
+      "max": [
+        87.4531021118164,
+        52.0,
+        81.0
+      ]
+    }
+  }
+}
