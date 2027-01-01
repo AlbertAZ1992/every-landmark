@@ -1,0 +1,54 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Gyeonghoeru",
+  "height": 22.0,
+  "signature": "A broad banquet hall with one sweeping hipped roof, raised on rows of plain stone pillars.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gyeonghoeru"
+  ],
+  "estimates": [
+    "The 48 stone pillars follow the published count. The size of about 37 by 38 m with its stone base is estimated.",
+    "Bracket sets, railings and painted ornament are simplified. The pond is omitted.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24000,
+      "bytes": 1270084,
+      "sha256": "28dc862ac1a525d886a73f05a43165e29bc34f9af25cfaba3695889cca6523f5",
+      "min": [
+        -18.25,
+        0.0,
+        -19.0
+      ],
+      "max": [
+        18.25,
+        22.0,
+        19.0
+      ]
+    },
+    "far": {
+      "triangles": 5500,
+      "bytes": 274700,
+      "sha256": "d5bc98be1ae77cda6212a2139f46a63e8ef85d5af5a4f216573df9f2167d866a",
+      "min": [
+        -18.25,
+        0.0,
+        -19.0
+      ],
+      "max": [
+        18.25,
+        22.0,
+        19.0
+      ]
+    }
+  }
+}
