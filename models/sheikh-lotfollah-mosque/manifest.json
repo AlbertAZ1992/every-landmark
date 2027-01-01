@@ -1,0 +1,55 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Sheikh Lotfollah Mosque",
+  "height": 32.0,
+  "signature": "A single cream-colored dome with dark vines, set off-centre behind a blue portal, with no minarets.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sheikh_Lotfollah_Mosque",
+    "https://whc.unesco.org/en/list/115/"
+  ],
+  "estimates": [
+    "The dome height of 32 m follows the published figure. The plan of about 35 by 40 m differs from the published 44 by 30 m.",
+    "The arabesques on the dome are simplified to a few flat shapes.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24000,
+      "bytes": 1380680,
+      "sha256": "c6edfbed002243bb1abbb44a158888379481dc5bec76269b356dd8db0d04a0a3",
+      "min": [
+        -17.5,
+        0.0,
+        -20.25
+      ],
+      "max": [
+        17.5,
+        32.0,
+        20.25
+      ]
+    },
+    "far": {
+      "triangles": 5500,
+      "bytes": 290152,
+      "sha256": "534aa4f921dfbfc5d23e7cbbee1fff4afada9ca02e6fc32c911038c242edc3ef",
+      "min": [
+        -17.5,
+        0.0,
+        -20.25
+      ],
+      "max": [
+        17.5,
+        32.0,
+        20.25
+      ]
+    }
+  }
+}
