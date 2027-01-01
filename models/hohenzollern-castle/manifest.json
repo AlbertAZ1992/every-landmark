@@ -1,0 +1,54 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Hohenzollern Castle",
+  "height": 62.0,
+  "signature": "A crown of slender towers and steep roofs packed inside a ring of bastions.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hohenzollern_Castle"
+  ],
+  "estimates": [
+    "No published overall dimensions were used. The size of about 111 by 75 m and 62 m in height is estimated.",
+    "Bastions, roof shapes and small turrets are approximate. The hill is omitted.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24001,
+      "bytes": 1231900,
+      "sha256": "d4a6dced7c776d95806d4aec1ab2ffbd0ec7526ba5033fdf5af03f0b9c0bfa67",
+      "min": [
+        -55.514286041259766,
+        0.0,
+        -37.32857131958008
+      ],
+      "max": [
+        55.514286041259766,
+        62.0,
+        37.32857131958008
+      ]
+    },
+    "far": {
+      "triangles": 5500,
+      "bytes": 289996,
+      "sha256": "ec660718e73024d8e25a80c16e134f1b7edbc77e8477fc38f6304846df7e5397",
+      "min": [
+        -55.514286041259766,
+        0.0,
+        -37.32857131958008
+      ],
+      "max": [
+        55.514286041259766,
+        62.0,
+        37.32857131958008
+      ]
+    }
+  }
+}
