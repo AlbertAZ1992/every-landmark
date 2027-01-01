@@ -1,0 +1,55 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Sydney Harbour Bridge",
+  "height": 141.0,
+  "signature": "A broad steel arch over a flat deck, held between two pairs of granite-faced pylons.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sydney_Harbour_Bridge"
+  ],
+  "estimates": [
+    "Published figures are 134 m for the height above water and 503 m for the main span. This model reaches 141 m with its aircraft beacon.",
+    "Only about 930 m of the 1,149 m total length are modeled, with the approach mostly on one side.",
+    "Truss members and hangers are simplified.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24000,
+      "bytes": 1222312,
+      "sha256": "337078fcac65896adf90ab56dca1202a166cf6751d71f500b351761ca544a5ec",
+      "min": [
+        -465.3949890136719,
+        0.0,
+        -32.0
+      ],
+      "max": [
+        465.3667297363281,
+        141.0,
+        32.0
+      ]
+    },
+    "far": {
+      "triangles": 5500,
+      "bytes": 341584,
+      "sha256": "683683c1e937ef7f39053429bfcb2fcee35cec7dc1b590e22c7738b2dfeb09fb",
+      "min": [
+        -465.0865478515625,
+        0.0,
+        -32.0
+      ],
+      "max": [
+        465.1203918457031,
+        141.0,
+        32.0
+      ]
+    }
+  }
+}
