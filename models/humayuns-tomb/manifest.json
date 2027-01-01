@@ -1,0 +1,55 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Humayun’s Tomb",
+  "height": 47.0,
+  "signature": "A white double dome over a red sandstone tomb with deep arches, standing on a wide arcaded platform.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Humayun%27s_Tomb",
+    "https://whc.unesco.org/en/list/232/"
+  ],
+  "estimates": [
+    "The height of 47 m follows the published figure. The platform is a little wider than the published 91 m.",
+    "Inlay lines, chhatris and platform arches are simplified. The gardens are omitted.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24000,
+      "bytes": 1242212,
+      "sha256": "9abf3a2c9219f69d3d529cb8cec3f851d340cd2c73f219bb1edf566ad79aab50",
+      "min": [
+        -49.04999923706055,
+        0.0,
+        -48.25
+      ],
+      "max": [
+        49.04999923706055,
+        47.0,
+        48.25
+      ]
+    },
+    "far": {
+      "triangles": 5501,
+      "bytes": 277044,
+      "sha256": "2215ea426c9154e6c18ec0700b835031cb470590d1e3029116ad721309cd7625",
+      "min": [
+        -49.04999923706055,
+        0.0,
+        -48.25
+      ],
+      "max": [
+        49.04999923706055,
+        47.0,
+        48.25
+      ]
+    }
+  }
+}
