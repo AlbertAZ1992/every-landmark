@@ -1,0 +1,55 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Potala Palace",
+  "height": 100.0,
+  "signature": "Sloping white walls rising in steps towards a dark red central block with golden roofs.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Potala_Palace",
+    "https://whc.unesco.org/en/list/707/"
+  ],
+  "estimates": [
+    "The published height is 119 m above the hill. This model is 100 m high and 376 m wide, both estimated.",
+    "Stairs, window rows and roofs are approximate. The hill itself is omitted.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24000,
+      "bytes": 1305216,
+      "sha256": "cb27d880f3129c8a6f54fdc5a9aa8330a8aa232761338abf8d376e7a29a64425",
+      "min": [
+        -186.76600646972656,
+        0.0,
+        -69.5665512084961
+      ],
+      "max": [
+        189.67999267578125,
+        100.0,
+        50.13199996948242
+      ]
+    },
+    "far": {
+      "triangles": 5500,
+      "bytes": 276052,
+      "sha256": "b668f0a86fd1e696e705babaf59f9a89745d67992a1c000c153451688335e3b6",
+      "min": [
+        -186.76600646972656,
+        0.0,
+        -69.5665512084961
+      ],
+      "max": [
+        189.67999267578125,
+        100.0,
+        50.07500076293945
+      ]
+    }
+  }
+}
