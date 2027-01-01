@@ -1,0 +1,55 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Kalan Mosque and Minaret",
+  "height": 47.0,
+  "signature": "A tapering brick minaret beside a long court ringed by rows of small domes, with one turquoise dome at the end.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Po-i-Kalyan",
+    "https://whc.unesco.org/en/list/602/"
+  ],
+  "estimates": [
+    "The mosque plan is close to the published 130 by 81 m. The minaret is 47 m high here, a little above the published 45.6 m.",
+    "The number of small domes and the brick patterns are simplified. The link between mosque and minaret is omitted.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24000,
+      "bytes": 1299820,
+      "sha256": "d755fd34819f6b6468630cb916c9454c25bbf41a26d04aed026fd5894348f0dd",
+      "min": [
+        -43.30000305175781,
+        0.0,
+        -70.36090850830078
+      ],
+      "max": [
+        43.30000305175781,
+        47.0,
+        70.36090850830078
+      ]
+    },
+    "far": {
+      "triangles": 5500,
+      "bytes": 284640,
+      "sha256": "67d131e9b13bed01236e54be81fff5860c5d1d9b7af3e9e23d9e7cc1b11ea493",
+      "min": [
+        -43.30000305175781,
+        0.0,
+        -70.36090850830078
+      ],
+      "max": [
+        43.30000305175781,
+        47.0,
+        70.26165771484375
+      ]
+    }
+  }
+}
