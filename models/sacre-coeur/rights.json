@@ -1,0 +1,9 @@
+{
+  "origin": "An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library.",
+  "reuse": "No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+  "subject": "The basilica designed by Paul Abadie, who died in 1884, and finished by several successors in 1914. The exterior only, without the interior mosaic of later date.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sacr%C3%A9-C%C5%93ur,_Paris"
+  ],
+  "requested": "download"
+}
