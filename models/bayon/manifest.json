@@ -1,0 +1,55 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Bayon",
+  "height": 43.0,
+  "signature": "A stone mountain of crowded towers with large calm faces looking in every direction.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bayon",
+    "https://whc.unesco.org/en/list/668/"
+  ],
+  "estimates": [
+    "The height of 43 m follows the published figure. The plan of about 114 by 122 m is estimated.",
+    "The faces are strongly simplified. Tower count and the state of the ruin are approximate.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24000,
+      "bytes": 1486456,
+      "sha256": "0f38698c056031dcaa1ee39a0b3ae98034937bdb72d6598442e29ff0d9e49409",
+      "min": [
+        -56.95000076293945,
+        0.0,
+        -60.849998474121094
+      ],
+      "max": [
+        56.95000076293945,
+        43.0,
+        60.849998474121094
+      ]
+    },
+    "far": {
+      "triangles": 5500,
+      "bytes": 319124,
+      "sha256": "646792fbef1e1bc8c432ff151096b06afcfbf4fa996b7d5c486de0b2988aefe6",
+      "min": [
+        -56.95000076293945,
+        0.0,
+        -60.849998474121094
+      ],
+      "max": [
+        56.95000076293945,
+        43.0,
+        60.849998474121094
+      ]
+    }
+  }
+}
