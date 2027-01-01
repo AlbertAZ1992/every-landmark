@@ -1,0 +1,9 @@
+{
+  "origin": "An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library.",
+  "reuse": "No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+  "subject": "The memorial by Thomas Brock, unveiled in 1911 and completed in 1924. Brock died in 1922, so his sculpture is out of copyright.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Victoria_Memorial,_London"
+  ],
+  "requested": "download"
+}

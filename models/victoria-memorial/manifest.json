@@ -1,0 +1,54 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Victoria Memorial",
+  "height": 25.0,
+  "signature": "A tall marble pylon with a gilded winged figure on top, above steps and basins.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Victoria_Memorial,_London"
+  ],
+  "estimates": [
+    "The height of 25 m follows the published figure.",
+    "The marble groups and the bronze figures are reduced to simple shapes.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 13024,
+      "bytes": 815036,
+      "sha256": "34d8736d80aa8864d0aab43131808c672f6ebfdca83ee273e9dfbb58d474002a",
+      "min": [
+        -13.0,
+        0.0,
+        -13.0
+      ],
+      "max": [
+        13.0,
+        25.0,
+        13.0
+      ]
+    },
+    "far": {
+      "triangles": 4130,
+      "bytes": 232072,
+      "sha256": "1193e02d4e6b499d72f14d4031db79eec65cc399ffa06fc2598acdca1705c1cb",
+      "min": [
+        -13.0,
+        0.0,
+        -13.0
+      ],
+      "max": [
+        13.0,
+        25.0,
+        13.0
+      ]
+    }
+  }
+}
