@@ -1,0 +1,54 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Gateway Arch",
+  "height": 192.0,
+  "signature": "A single slender steel arch, as wide as it is tall, with triangular legs that taper towards the top.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gateway_Arch"
+  ],
+  "estimates": [
+    "Height and width of 192 m follow the published figures.",
+    "The curve and the taper are approximate. Plate joints and the small windows at the top are simplified.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 1800,
+      "bytes": 129364,
+      "sha256": "3344384077ab21775d8984ced1449cab534be89033ff2fd6727e764e56c44639",
+      "min": [
+        -96.0999984741211,
+        0.0,
+        -8.0
+      ],
+      "max": [
+        96.0999984741211,
+        192.0,
+        8.0
+      ]
+    },
+    "far": {
+      "triangles": 1392,
+      "bytes": 101412,
+      "sha256": "467b835f4db35bde98b2669a4fae180d119262356e296628cc08d504b8094332",
+      "min": [
+        -96.0999984741211,
+        0.0,
+        -8.0
+      ],
+      "max": [
+        96.0999984741211,
+        192.0,
+        8.0
+      ]
+    }
+  }
+}

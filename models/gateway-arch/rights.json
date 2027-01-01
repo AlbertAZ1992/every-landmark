@@ -1,0 +1,10 @@
+{
+  "origin": "An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library.",
+  "reuse": "No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+  "subject": "The arch designed by Eero Saarinen in 1947 and completed in 1965. United States copyright covers buildings only when they were created on or after 1 December 1990 or existed only as unpublished plans on that day. As the arch might also be seen as a sculptural monument, please look at this point. The circular on architectural works is linked.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gateway_Arch",
+    "https://www.copyright.gov/circs/circ41.pdf"
+  ],
+  "requested": "download"
+}
